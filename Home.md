@@ -1,0 +1,1 @@
+Welcome to the d2bot-with-kolbot wiki!
