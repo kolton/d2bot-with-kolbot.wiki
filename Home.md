@@ -1,4 +1,4 @@
-Welcome to the d2bot-with-kolbot wiki!
+wiki test
 
 [test 1 page](https://github.com/kolton/d2bot-with-kolbot/wiki/Test-1)
 
