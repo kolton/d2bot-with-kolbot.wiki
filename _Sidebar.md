@@ -1,11 +1,11 @@
 **Table of contents:**
 
-1. Getting started
+*1. Getting started*
 
 - Installing d2bot# with kolbot
 - Basic Configuration
 
-2. Guides
+*2. Guides*
 
 - D2Bot#
 - Kolbot out of game config
