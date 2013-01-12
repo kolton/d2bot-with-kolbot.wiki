@@ -1,8 +1,8 @@
-# Kolbot Wiki
+# Kolbot Wiki #
 
 ***
 
-## Getting started
+## Getting started ##
 
 - Installing d2bot# with kolbot
 - Configuration guide
