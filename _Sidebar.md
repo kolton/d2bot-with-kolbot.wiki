@@ -1,1 +1,1 @@
-this is a sidebar
+Table of contents:
