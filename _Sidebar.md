@@ -28,4 +28,4 @@
 
 - D2Bot# features
 - Kolbot features
-- How MrSithSquirrel's alcohol problem affects others
+- [How MrSithSquirrel's alcohol problem affects others](https://github.com/kolton/d2bot-with-kolbot/wiki/How-MrSithSquirrel%27s-alcohol-problem-affects-others)
