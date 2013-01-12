@@ -11,20 +11,20 @@
 - Kolbot out of game config
 - Kolbot ingame config
 
-3. Advanced systems
+*3. Advanced systems*
 
 - Gambling System
 - Torch System
 - AutoMule and TorchMule
 
-4. Special scripts details
+*4. Special scripts details*
 
 - AutoBaal
 - Wakka
 - OrgTorch
 - Follower
 
-5. About
+*5. About*
 
 - D2Bot# features
 - Kolbot features
