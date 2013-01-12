@@ -1,1 +1,1 @@
-[Home](https://github.com/kolton/d2bot-with-kolbot/wiki)|[D2BS](http://www.d2bs.org/)
+[Home](https://github.com/kolton/d2bot-with-kolbot/wiki)  |  [D2BS](http://www.d2bs.org/)
