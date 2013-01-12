@@ -1,26 +1,31 @@
 **Table of contents:**
 
 1. Getting started
+
 Installing d2bot# with kolbot
 Basic Configuration
 
 2. Guides
+
 D2Bot#
 Kolbot out of game config
 Kolbot ingame config
 
 3. Advanced systems
+
 Gambling System
 Torch System
 AutoMule and TorchMule
 
 4. Special scripts details
+
 AutoBaal
 Wakka
 OrgTorch
 Follower
 
 5. About
+
 D2Bot# features
 Kolbot features
 How MrSithSquirrel's alcohol problem affects others
