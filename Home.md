@@ -6,8 +6,8 @@
 
 ## Guides
 - D2Bot#
-- Kolbot out of game config
-- Kolbot ingame config
+- Kolbot Starter config
+- Kolbot Character config
 
 ## Advanced systems
 - Gambling System
