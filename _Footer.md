@@ -1,1 +1,1 @@
-qq
+[Home](https://github.com/kolton/d2bot-with-kolbot/wiki)
