@@ -1,3 +1,5 @@
+*This is an example. Not a real wiki.*
+
 ## Getting started
 - Installing d2bot# with kolbot
 - Basic Configuration
