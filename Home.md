@@ -20,6 +20,9 @@
 - OrgTorch
 - Follower
 
+## Misc guides
+- Using 3dfx glide with D2Bot & kolbot
+
 ## About
 - D2Bot# features
 - Kolbot features

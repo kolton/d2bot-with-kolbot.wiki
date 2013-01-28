@@ -20,7 +20,10 @@
  - OrgTorch
  - Follower
 
-*5. About*  
+*5. Misc guides*
+- Using 3dfx glide with D2Bot & kolbot
+
+*6. About*  
  - D2Bot# features
  - Kolbot features
  - [How MrSithSquirrel's alcohol problem affects others](https://github.com/kolton/d2bot-with-kolbot/wiki/How-MrSithSquirrel%27s-alcohol-problem-affects-others)
