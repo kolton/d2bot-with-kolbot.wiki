@@ -21,7 +21,7 @@
  - Follower
 
 *5. Misc guides*
-- Using 3dfx glide with D2Bot & kolbot
+- Using 3dfx glide wrapper with D2Bot & kolbot
 
 *6. About*  
  - D2Bot# features
