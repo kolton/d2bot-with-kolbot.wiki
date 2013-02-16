@@ -1,5 +1,3 @@
-[09:57] <+MrSithSquirrel> im a fag'
-
 [09:50] <+MrSithSquirrel> Nah i drunk m,y box
 
 [10:14] <+MrSithSquirrel> I wrote my custom 99 scritpts when i was off my face  
