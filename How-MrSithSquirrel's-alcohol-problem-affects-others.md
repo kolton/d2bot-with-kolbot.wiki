@@ -1,4 +1,4 @@
-[09:57] <+MrSithSquirrel> Expain fro drunk ol sithy'
+[09:57] <+MrSithSquirrel> im a fag'
 
 [09:50] <+MrSithSquirrel> Nah i drunk m,y box
 
