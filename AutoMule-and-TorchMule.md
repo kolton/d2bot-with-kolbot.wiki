@@ -28,6 +28,6 @@ The names of each sub-entry must be different ("Mule1" and "Mule2" in the exampl
 Different sub-entries may use the the same mule profile.
 
 ## Torch Muling
-TorchMule is used in conjunction with **OrgTorch** script to mule exclusively Hellfire Torch unique charms.  
+TorchMule is used in conjunction with a profile running **OrgTorch** script to mule exclusively Hellfire Torch unique charms.  
 Configuration is the same as with AutoMule, but you edit **TorchMules** sub-entries in AutoMule.js instead of Mules.  
 It is not recommended to mix torch mule accounts with regular automule accounts. They may use the same mule profile.
