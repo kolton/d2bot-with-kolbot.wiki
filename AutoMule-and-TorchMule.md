@@ -12,7 +12,7 @@ Save the changes.
 Click OK. You're done.
 
 **Notes:**  
-You must have at least 2 CD Keys to use kolbot AutoMule.
+You must have at least 2 CD Keys to use kolbot AutoMule.  
 **Never use RD Blocker** on a mule profile, as it won't be able to switch accounts!  
 The mule profile is **automatically started and stopped** so you don't need to do that yourself.      
 You can test muling by running one of the _enabledProfiles_ and pressing **Numpad 5** when in game.
