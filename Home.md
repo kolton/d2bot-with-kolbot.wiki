@@ -12,7 +12,7 @@
 ## Advanced systems
 - Gambling System
 - Torch System
-- AutoMule and TorchMule
+- [AutoMule and TorchMule](https://github.com/kolton/d2bot-with-kolbot/wiki/AutoMule-and-TorchMule)
 
 ## Special scripts details
 - AutoBaal
