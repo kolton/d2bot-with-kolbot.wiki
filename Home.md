@@ -1,4 +1,4 @@
-*This is an example. Not a real wiki.*
+*This wiki is still in early development.*
 
 ## Getting started
 - Installing d2bot# with kolbot
