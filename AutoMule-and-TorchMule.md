@@ -4,11 +4,11 @@
 
 ## AutoMule
 1. Open and configure **AutoMule.js** found in **kolbot/libs** folder
-![](http://i.imgur.com/w0OzEaY.png)
+![](https://raw.github.com/wiki/kolton/d2bot-with-kolbot/images/mule1.png)
 Save the changes.
-2. Open **D2Bot#** and click **Add Profile** icon ![](http://i.imgur.com/sH7sVVl.png)
+2. Open **D2Bot#** and click **Add Profile** icon ![](hhttps://raw.github.com/wiki/kolton/d2bot-with-kolbot/images/mule2.png)
 3. Input _Profile Name_, _Diablo Path_ and use **D2BotMule.dbj** as _Entry Script_. Optionally add some CD Keys.
-![](http://i.imgur.com/62SfzHj.png)  
+![](https://raw.github.com/wiki/kolton/d2bot-with-kolbot/images/mule3.png)  
 Click OK. You're done.
 
 **Notes:**  
@@ -23,7 +23,7 @@ The Mules object can take multiple sub-entries which are separated by a comma.
 This makes it possible to use AutoMule on multiple realms or create custom muling rules (ie. which profile will use which mule).
 
 Example config for muling on two realms:
-![](http://i.imgur.com/DsRrZ4U.png)
+![](https://raw.github.com/wiki/kolton/d2bot-with-kolbot/images/mule4.png)
 The names of each sub-entry must be different ("Mule1" and "Mule2" in the example).  
 Different sub-entries may use the the same mule profile.
 
