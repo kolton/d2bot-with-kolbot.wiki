@@ -6,7 +6,7 @@
 1. Open and configure **AutoMule.js** found in **kolbot/libs** folder
 ![](https://raw.github.com/wiki/kolton/d2bot-with-kolbot/images/mule1.png)
 Save the changes.
-2. Open **D2Bot#** and click **Add Profile** icon ![](hhttps://raw.github.com/wiki/kolton/d2bot-with-kolbot/images/mule2.png)
+2. Open **D2Bot#** and click **Add Profile** icon ![](https://raw.github.com/wiki/kolton/d2bot-with-kolbot/images/mule2.png)
 3. Input _Profile Name_, _Diablo Path_ and use **D2BotMule.dbj** as _Entry Script_. Optionally add some CD Keys.
 ![](https://raw.github.com/wiki/kolton/d2bot-with-kolbot/images/mule3.png)  
 Click OK. You're done.
