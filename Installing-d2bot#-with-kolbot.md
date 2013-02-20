@@ -12,9 +12,11 @@ You will have see the folders named **trunk** and **branches**
 
 Branches will be merged with master once they're tested and stable enough for general use.
 
-Alternatively, you can download the bot directly as .zip file by going to https://github.com/kolton/d2bot-with-kolbot and clicking the ZIP icon (This method isn't recommended because it's harder to get future updates). ![](https://raw.github.com/wiki/kolton/d2bot-with-kolbot/images/inst3.png)
+**Alternatively**, you can download the bot directly as .zip file by going to https://github.com/kolton/d2bot-with-kolbot and clicking the ZIP icon (This method isn't recommended because it's harder to get future updates).  
+![](https://raw.github.com/wiki/kolton/d2bot-with-kolbot/images/inst3.png)
 
-The following runtimes are required for the bot to run properly:  
+
+**The following runtimes are required for the bot to run properly**:  
 * [Microsoft Visual C++ 2008 SP1 Redistributable Package (x86)](http://www.microsoft.com/en-us/download/details.aspx?id=5582)
 * [Microsoft .NET Framework 3.5](http://www.microsoft.com/en-us/download/details.aspx?id=21)
 * [Microsoft .NET Framework 4 (Web Installer)](http://www.microsoft.com/en-us/download/details.aspx?id=17851)
