@@ -15,7 +15,7 @@
 - [AutoMule and TorchMule](https://github.com/kolton/d2bot-with-kolbot/wiki/AutoMule-and-TorchMule)
 
 ## Special scripts details
-- Team MFing
+- [Team MFing](https://github.com/kolton/d2bot-with-kolbot/wiki/Team-MFing)
 - AutoBaal
 - Wakka
 - OrgTorch
