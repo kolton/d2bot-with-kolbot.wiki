@@ -11,3 +11,5 @@ _**Helper**_
 _Special note about Diablo and Baal runs_  
 - The MFHelper script will end if the leader enters Throne of Destruction or Chaos Sanctuary.  
 That's because it's better to run the appropriate helper/leech script for Diablo/Baal after the MFHelper script.
+
+<a href="https://www.youtube.com/watch?v=QmI45Kramo8" target="_blank">Team MF in action</a> demonstrating Andariel, Duriel, Mephisto and Izual scripts.
