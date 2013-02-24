@@ -1,4 +1,4 @@
-MFHelper script allows multiple characters to do the same boss/area runs in sync.  
+**MFHelper **script allows multiple characters to do the same boss/area runs in sync.  
 The leader will open a town portal and give commands to the helpers. Because it uses town portals, it's possible for walking characters to run the same bosses as teleporting characters.
 
 # Character Configuration
