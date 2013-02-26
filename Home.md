@@ -23,6 +23,7 @@
 
 ## Misc guides
 - Using 3dfx glide wrapper with D2Bot & kolbot
+- Setting proxy server on your friends router
 
 ## About
 - D2Bot# features
