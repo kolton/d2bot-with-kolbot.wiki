@@ -27,7 +27,7 @@ D2BotLead (this is the main starter file!):
 	GameDoesNotExistTimeout: 30 // Seconds to wait before cancelling the 'Game does not exist.' screen
 };
         var ChannelConfig = {
-	/* Override default values for JoinChannel, FirstJoinMessage, AnnounceGames and AfterGameMessage per profile
+/* Override default values for JoinChannel, FirstJoinMessage, AnnounceGames and AfterGameMessage per profile
 		It's possible to override any number of these options (you don't have to put all of them)
 
 		**** DO NOT EDIT ANYTHING INSIDE THIS COMMENT BLOCK ***
@@ -57,8 +57,6 @@ D2BotLead (this is the main starter file!):
 			AfterGameMessage: ["follow my runs or die", "seriously, you'll die"]
 		}
 	*/
-
 	// Add your lines here
-
 
 };
