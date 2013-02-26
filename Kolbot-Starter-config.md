@@ -127,3 +127,50 @@ Passwords: ["game1pw", "game2pw", "game3pw"], // List of game passwords. Each ar
 JoinDelay is in seconds, it's the time to wait between receiving the message and clicking the join button
 FriendListQuery determines whether to check your friend list and how often to check it
 
+
+        var StarterConfig = {
+	JoinChannel: "", // Name of the channel to join
+	FirstJoinMessage: "", // Message to say when first joining a channel, usually ".login"
+	ChatActionsDelay: 2, // Seconds to wait in lobby before entering a channel
+
+	// D2BotChannel settings
+	Games: [""], // List of games to look for. Example: Games: ["some baal-", "chaos run-"],
+	Passwords: [""], // List of game passwords. Each array in Games array should have a matching element in Passwords. Use "" for blank pw.
+	JoinDelay: 5, // Seconds to wait between announcement and clicking join
+	FriendListQuery: 0, // Seconds between "/f l" retries. 0 = disable
+
+	SwitchKeyDelay: 0, // Seconds to wait before switching a used/banned key or after realm down
+
+	CrashDelay: 60, // Seconds to wait after a d2 window crash
+	RealmDownDelay: 10, // Minutes to wait after getting Realm Down message
+	UnableToConnectDelay: 5, // Minutes to wait after Unable To Connect message
+	CDKeyInUseDelay: 5, // Minutes to wait before connecting again if CD-Key is in use. SwitchKeys overrides this!
+	ConnectingTimeout: 20, // Seconds to wait before cancelling the 'Connecting...' screen
+	PleaseWaitTimeout: 10, // Seconds to wait before cancelling the 'Please Wait...' screen
+	WaitInLineTimeout: 60, // Seconds to wait before cancelling the 'Waiting in Line...' screen
+	GameDoesNotExistTimeout: 5 // Seconds to wait before cancelling the 'Game does not exist.' screen
+        };
+
+        // Advanced config - you don't have to edit this unless you need some of the features provided
+        var AdvancedConfig = {
+	/* Features: Override channel for each profile, Override join delay for each profile
+
+	* Format *:
+		"Profile Name": {JoinDelay: number_of_seconds}
+	or
+		"Profile Name": {JoinChannel: "channel name"}
+	or
+		"Profile Name": {JoinChannel: "channel name", JoinDelay: number_of_seconds}
+
+	* Example * (don't edit this - it's just an example):
+
+		"MyProfile1": {JoinDelay: 3},
+		"MyProfile2": {JoinChannel: "some channel"},
+		"MyProfile3": {JoinChannel: "some other channel", JoinDelay: 11}
+
+	*/
+
+	// Put your lines under this one. Multiple entries are separated by commas. No comma after the last one.
+
+	"Test": {JoinChannel: "op nnqry", JoinDelay: 3}
+        };
