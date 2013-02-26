@@ -67,7 +67,7 @@ D2BotFollow (join games made by another profile on the same computer):
 D2BotFollow is used to join games between players on the same computer
 
 
-var StarterConfig = {
+        var StarterConfig = {
 	JoinChannel: "", // Name of the channel to join
 	FirstJoinMessage: "", // Message to say when first joining a channel, usually ".login"
 	ChatActionsDelay: 2, // Seconds to wait in lobby before entering a channel
@@ -83,9 +83,9 @@ var StarterConfig = {
 	PleaseWaitTimeout: 30, // Seconds to wait before cancelling the 'Please Wait...' screen
 	WaitInLineTimeout: 60, // Seconds to wait before cancelling the 'Waiting in Line...' screen
 	GameDoesNotExistTimeout: 30 // Seconds to wait before cancelling the 'Game does not exist.' screen
-};
+        };
 
-/* Join game settings
+        /* Join game settings
 	Format: "leader's profile": ["leecher 1 profile", "leecher 2 profile", ...]
 	If you want everyone to join the same leader, use "leader's profile": ["all"]
 	NOTE: Use PROFILE names (profile matches window title), NOT character/account names
@@ -94,19 +94,19 @@ var StarterConfig = {
 		var JoinSettings = {
 			"lead1": ["follow1", "follow2"],
 			"lead2": ["follow3", "follow4"]
-		};
-*/
+	};
+        */
 
-var JoinSettings = {
+        var JoinSettings = {
 	"Leader": ["Leecher"]
-};
+        };
 
-// Advanced config - you don't have to edit this unless you need some of the features provided
-var AdvancedConfig = {
+        // Advanced config - you don't have to edit this unless you need some of the features provided
+        var AdvancedConfig = {
 	/* Features: Override join delay for each profile
 
 	* Format *:
-		"Profile Name": {JoinDelay: number_of_seconds}
+	"Profile Name": {JoinDelay: number_of_seconds}
 
 	* Example * (don't edit this - it's just an example):
 		"MyProfile1": {JoinDelay: 3},
