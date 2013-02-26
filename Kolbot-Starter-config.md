@@ -1,5 +1,8 @@
 There are currently 4 starters for you to choose from: D2BotLead, D2BotFollow, D2BotChannel, D2BotMap
 
+D2BotLead (this is the main starter file!):
+
+
         var StarterConfig = {
         MinGameTime: 120, // Minimum game length in seconds. If a game is ended too soon, the rest of the time is waited in the lobby
         PingQuitDelay: 30, // Time in seconds to wait in lobby after quitting due to high ping
