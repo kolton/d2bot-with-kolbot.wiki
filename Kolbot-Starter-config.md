@@ -25,38 +25,37 @@ D2BotLead (this is the main starter file!):
 	PleaseWaitTimeout: 10, // Seconds to wait before cancelling the 'Please Wait...' screen
 	WaitInLineTimeout: 60, // Seconds to wait before cancelling the 'Waiting in Line...' screen
 	GameDoesNotExistTimeout: 30 // Seconds to wait before cancelling the 'Game does not exist.' screen
-};
+        };  
         var ChannelConfig = {
-/* Override default values for JoinChannel, FirstJoinMessage, AnnounceGames and AfterGameMessage per profile
-		It's possible to override any number of these options (you don't have to put all of them)
+        /* Override default values for JoinChannel, FirstJoinMessage, AnnounceGames and AfterGameMessage per profile
+	It's possible to override any number of these options (you don't have to put all of them)
 
-		**** DO NOT EDIT ANYTHING INSIDE THIS COMMENT BLOCK ***
+	**** DO NOT EDIT ANYTHING INSIDE THIS COMMENT BLOCK ***
 
-		Format:
+	Format:
 
-		"Profile Name": {
-			JoinChannel: "channel name", -OR- ["channel 1", "channel 2"],
-			FirstJoinMessage: "first message", -OR- ["join msg 1", "join msg 2"],
-			AnnounceGames: true,
-			AfterGameMessage: "message after a finished run" -OR- ["msg 1", msg 2"]
-		}
+	"Profile Name": {
+	JoinChannel: "channel name", -OR- ["channel 1", "channel 2"],
+	FirstJoinMessage: "first message", -OR- ["join msg 1", "join msg 2"],
+	AnnounceGames: true,
+	AfterGameMessage: "message after a finished run" -OR- ["msg 1", msg 2"]
+	}
 
-		Multiple entries are separated by a comma
+	Multiple entries are separated by a comma
 
-		Examples:
+	Examples:
 
-		"Profile 1": {
-			JoinChannel: "my channel",
-			FirstJoinMessage: ".login",
-			AnnounceGames: true,
-			AfterGameMessage: "follow my runs or die"
-		},
-		"Profile 2": {
-			JoinChannel: ["channel 1", "channel 2"],
-			FirstJoinMessage: [".login", "^login"],
-			AfterGameMessage: ["follow my runs or die", "seriously, you'll die"]
-		}
+	"Profile 1": {
+	JoinChannel: "my channel",
+	FirstJoinMessage: ".login",
+	AnnounceGames: true,
+	AfterGameMessage: "follow my runs or die"
+	},
+	"Profile 2": {
+	JoinChannel: ["channel 1", "channel 2"],
+	FirstJoinMessage: [".login", "^login"],
+	AfterGameMessage: ["follow my runs or die", "seriously, you'll die"]
+	}
 	*/
-	// Add your lines here
-
-};
+	// Add your lines here  
+        };  
