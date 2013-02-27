@@ -1,5 +1,5 @@
 ##### There are currently 4 starters for you to choose from: D2BotLead, D2BotFollow, D2BotChannel, D2BotMap
-##### D2BotLead is the starter that you use to create games. It can announce games in channels when used for public runs.
+##### 1. D2BotLead is the starter that you use to create games. It can announce games in channels when used for public runs.
 
 
         var StarterConfig = {
@@ -59,7 +59,7 @@
 	// Add your lines here  
         };
 
-#####D2BotFollow is used to join games between players on the same computer
+#####2. D2BotFollow is used to join games between players on the same computer
 
 
         var StarterConfig = {
@@ -110,7 +110,7 @@
 
 	// Put your lines under this one. Multiple entries are separated by commas. No comma after the last one.
 
-#####D2BotChannel is used to join games from both channel announcements and friend list announcements
+#####3. D2BotChannel is used to join games from both channel announcements and friend list announcements
 games are in the following format: 
 #####Games: ["game1-", "game2-", "game3-"], // List of games to look for. Example: Games: ["some baal-", "chaos run-"],
 
@@ -172,4 +172,4 @@ FriendListQuery determines whether to check your friend list and how often to ch
 	"Test": {JoinChannel: "op nnqry", JoinDelay: 3}
         };
 
-D2BotMap several tools to help the player - potion use, chicken, Diablo clone stop, map reveal
+#####4. D2BotMap several tools to help the player - potion use, chicken, Diablo clone stop, map reveal
