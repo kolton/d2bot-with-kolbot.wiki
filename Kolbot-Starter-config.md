@@ -1,5 +1,5 @@
 ##### There are currently 4 starters for you to choose from: D2BotLead, D2BotFollow, D2BotChannel, D2BotMap
- D2BotLead is the starter that you use to create games. It can announce games in channels when used for public runs.
+##### D2BotLead is the starter that you use to create games. It can announce games in channels when used for public runs.
 
 
         var StarterConfig = {
@@ -59,9 +59,7 @@
 	// Add your lines here  
         };
 
-D2BotFollow (join games made by another profile on the same computer):
-
-D2BotFollow is used to join games between players on the same computer
+#####D2BotFollow is used to join games between players on the same computer
 
 
         var StarterConfig = {
@@ -112,14 +110,9 @@ D2BotFollow is used to join games between players on the same computer
 
 	// Put your lines under this one. Multiple entries are separated by commas. No comma after the last one.
 
-
-D2BotChannel (join games from friend list or channel announcements):
-
-D2BotChannel is used to join games from both channel announcements and friend list announcements
+#####D2BotChannel is used to join games from both channel announcements and friend list announcements
 games are in the following format: 
-
-
-Games: ["game1-", "game2-", "game3-"], // List of games to look for. Example: Games: ["some baal-", "chaos run-"],
+#####Games: ["game1-", "game2-", "game3-"], // List of games to look for. Example: Games: ["some baal-", "chaos run-"],
 
 each game name in the array has its corresponding password in the passwords array, use "" for no password
 
