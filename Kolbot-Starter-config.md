@@ -181,3 +181,5 @@ FriendListQuery determines whether to check your friend list and how often to ch
 
 	"Test": {JoinChannel: "op nnqry", JoinDelay: 3}
         };
+
+D2BotMap several tools to help the player - potion use, chicken, Diablo clone stop, map reveal
