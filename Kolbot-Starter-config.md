@@ -1,8 +1,5 @@
-### There are currently 4 starters for you to choose from: D2BotLead, D2BotFollow, D2BotChannel, D2BotMap
-
-### D2BotLead (this is the main starter file!):
-
-### D2BotLead is the starter that you use to create games. It can announce games in channels when used for public runs.
+##### There are currently 4 starters for you to choose from: D2BotLead, D2BotFollow, D2BotChannel, D2BotMap
+ D2BotLead is the starter that you use to create games. It can announce games in channels when used for public runs.
 
 
         var StarterConfig = {
