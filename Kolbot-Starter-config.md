@@ -113,9 +113,9 @@
 #####3. D2BotChannel is used to join games from both channel announcements and friend list announcements
 #####games are in the following format: 
 #####Games: ["game1-", "game2-", "game3-"], // List of games to look for. Example: Games: ["some baal-", #####"chaos run-"],
-#####each game name in the array has its corresponding password in the passwords array, use "" for no password
+#####each game name in the array has its corresponding password in the passwords array, use "" for no #####password
 #####Passwords: ["game1pw", "game2pw", "game3pw"], // List of game passwords. Each array in Games array #####should have a matching element in Passwords. Use "" for blank pw.
-#####JoinDelay is in seconds, it's the time to wait between receiving the message and clicking the join button
+#####JoinDelay is in seconds, it's the time to wait between receiving the message and clicking the join #####button
 #####FriendListQuery determines whether to check your friend list and how often to check it
 
 
