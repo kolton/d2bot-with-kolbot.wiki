@@ -32,7 +32,7 @@ Now we will install srelay to run our proxy
 /jffs/srelay -c /etc/srelay.conf -i :2020 -a n -t  
 iptables -I INPUT -i vlan1 -s xx.xxx.xx.xx/32 -p tcp --dport 2020 -j ACCEPT  
 
-where xx.xxx.xx.xx is ip of YOUR computer that you use for KOLBOT  
+**### where xx.xxx.xx.xx is ip of YOUR computer that you use for KOLBOT  **
 ### **!!!It's for your protection that only you can access your proxy!!!  **
 
 
