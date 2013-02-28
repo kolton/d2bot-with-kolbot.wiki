@@ -20,6 +20,21 @@ Enjoy Tomato
 
 ![TOMATO](http://strony.aster.pl/filipek/KOLBOT/Tomato.jpg)
 
+Now we will install srelay to run our proxy    
+1. Go to Administration/JFFS2 and enable jffs filesystem on your router   
+2. Unzip the file "srelay" and copy it to /jffs directory on your router  
+3. Execute:  
+#cd /jffs  
+#chown root:root ./srelay  
+#chmod 755 ./srelay  
+4. Through the Tomato's UI add the following lines in Administration->Scripts-> Firewall    
+
+/jffs/srelay -c /etc/srelay.conf -i :2020 -a n -t  
+iptables -I INPUT -i vlan1 -s xx.xxx.xx.xx/32 -p tcp --dport 2020 -j ACCEPT  
+
+where xx.xxx.xx.xx is ip of YOUR computer that you use for KOLBOT it's for protection that only you can access your proxy!!!  
+
+
 
 
     
