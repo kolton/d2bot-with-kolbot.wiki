@@ -8,5 +8,6 @@ What we need have our FREE proxy?
 
  
 As an example i'll use Linksys WRT-54G router from my work. It's a really good choice, very stable , you configure it once and that's all, you can forget about it.  
-Firstable we need to upgrade our firmware. I recommend Tomato. Very friendly interface with lot's of possibilities. You can download the latest stable firmware from [http://www.polarcloud.com/tomato](http://www.polarcloud.com/tomato)  BE CAREFUL and DOWNLOAD appropriate firmware! It must be comatible with your ROUTER  
+Firstable we need to upgrade our firmware. I recommend Tomato. Very friendly interface with lot's of possibilities. You can download the latest stable firmware from [http://www.polarcloud.com/tomato](http://www.polarcloud.com/tomato)  
+# *****BE CAREFUL and DOWNLOAD appropriate firmware! It must be comatible with your ROUTER***  **
     
