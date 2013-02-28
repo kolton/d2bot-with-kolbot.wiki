@@ -11,10 +11,10 @@ As an example i'll use Linksys WRT-54G router from my work. It's a really good c
 Firstable we need to upgrade our firmware. I recommend Tomato. Very friendly interface with lot's of possibilities. You can download the latest stable firmware from [http://www.polarcloud.com/tomato](http://www.polarcloud.com/tomato)
 ### ******BE CAREFUL and DOWNLOAD appropriate firmware! It must be compatible with your ROUTER!******
 After you download file you have 4 more steps to do :  
-1. Log in to your router in your browser. The default URL is http://192.168.1.1/.
-2. Click the Administration tab, then Firmware Upgrade.
-3. Select and upload the correct firmware for your router.
-4. Tak a break and wait for about 2 minutes while the firmware is uploaded & flashed.
+1. Log in to your router in your browser. The default URL is http://192.168.1.1/.  
+2. Click the Administration tab, then Firmware Upgrade.  
+3. Select and upload the correct firmware for your router.  
+4. Tak a break and wait for about 2 minutes while the firmware is uploaded & flashed.  
   
 Enjoy Tomato
 
