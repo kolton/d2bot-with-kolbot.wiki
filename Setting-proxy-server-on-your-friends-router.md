@@ -3,6 +3,9 @@ Here is a little guide on how to easily use proxy to play more than 4 characters
 What we need have proxy?  
 1. router with possibility to install alternative firmware such as Tomato, DD-WRT, etc. owned by yor friends, neigbours, parents, girlfriend('s) ):  
 2. ISP with permanent ip  
-3. 
+3. Proxifier  
+4. Kolbot your personal best bot system :)
+
  
-Linksys WRT-54g router from work would be here an example how you can do it  
+As an example i'll use Linksys WRT-54G router from my work. It's a really good choice, very stable , you configure it once and that's all, you can forget about it.  
+    
