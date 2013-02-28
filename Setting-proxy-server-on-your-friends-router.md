@@ -16,6 +16,7 @@ After you download file you have 4 more steps to do :
 3. Select and upload the correct firmware for your router.
 4. Tak a break and wait for about 2 minutes while the firmware is uploaded & flashed.
   
+Enjoy Tomato
 
 
     
