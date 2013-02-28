@@ -8,4 +8,7 @@ What we need have our FREE proxy?
 
  
 As an example i'll use Linksys WRT-54G router from my work. It's a really good choice, very stable , you configure it once and that's all, you can forget about it.  
+Firstable we need to upgrade our firmware. I recommend Tomato. Very friendly interface with lot's of possibilities like Socks5 proxy
+When you have WRT-54G visit 
+ 
     
