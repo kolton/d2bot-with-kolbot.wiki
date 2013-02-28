@@ -35,7 +35,7 @@ iptables -I INPUT -i vlan1 -s xx.xxx.xx.xx/32 -p tcp --dport 2020 -j ACCEPT
 ### **where xx.xxx.xx.xx is ip of YOUR computer that you use for KOLBOT  **
 ### **!!!It's for your protection that only you can access your proxy!!!  **
 
-![TOMATO1](http://strony.aster.pl/filipek/KOLBOT/Tomato.jpg)
+![TOMATO1](http://strony.aster.pl/filipek/KOLBOT/Tomato1.jpg)
 
 
 
