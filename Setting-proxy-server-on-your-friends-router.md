@@ -26,8 +26,7 @@ Now we will install srelay to run our proxy
 3. Execute:  
 > cd /jffs  
 > chown root:root ./srelay  
- chmod 755 ./srelay 
-
+> chmod 755 ./srelay 
 
 4. Through the Tomato's UI add the following lines in Administration->Scripts-> Firewall    
 
