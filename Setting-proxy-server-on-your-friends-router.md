@@ -71,7 +71,7 @@ Some general rules concerning routers
 
 
 
-Here are some useful links woth of seeing especially about REAVER (it's a must)  
+Here are some useful links worth of seeing especially about REAVER (it's a must)  
 [Tomato](http://www.polarcloud.com/tomato)  
 [SRELAY](http://www.linksysinfo.org/index.php?threads/a-socks-proxy-server-for-tomato.23898/)  
 [Reaver](https://code.google.com/p/reaver-wps/)  
