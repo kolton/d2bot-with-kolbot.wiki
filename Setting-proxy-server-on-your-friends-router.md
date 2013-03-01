@@ -2,6 +2,7 @@
 
 What we need to have our FREE proxy?  
 1. router with possibility to install alternative firmware such as Tomato, DD-WRT, etc. owned by yor friends, neigbours, parents, girlfriend('s) :}  
+[Here you can check if it is possible to UPGRADE your router](http://www.dd-wrt.com/site/support/router-database)      
 2. ISP with permanent, public IP  ( it can be dynamic but can't be changed to often, for example mine IP can be changed after 6 months, but it doesn't have to) 
 3. Proxifier  
 4. Kolbot your best bot system :)
