@@ -1,8 +1,8 @@
 ### Here is a little guide on how to easily use FREE proxy to play more than 4 characters in one game
 
-What we need have our FREE proxy?  
+What we need to have our FREE proxy?  
 1. router with possibility to install alternative firmware such as Tomato, DD-WRT, etc. owned by yor friends, neigbours, parents, girlfriend('s) :}  
-2. ISP with permanent ip  
+2. ISP with permanent, public IP  ( it can be dynamic but can't be changed to often, for example mine IP can be changed after 6 months, but it doesn't have to) 
 3. Proxifier  
 4. Kolbot your best bot system :)
 
@@ -36,7 +36,9 @@ iptables -I INPUT -i vlan1 -s xx.xxx.xx.xx/32 -p tcp --dport 2020 -j ACCEPT
 ### **!!!It's for your protection that only you can access your proxy!!!  **
 
 ![TOMATO2](http://strony.aster.pl/filipek/KOLBOT/Tomato2.jpg)
-
-
-
+  
+Now it's just a piece of cake.In your diablo folder copy "game.exe" to "game1.exe". Run proxifier and add proxy server port number depends on what you set. in this example it's 2020
+![TOMATO3](http://strony.aster.pl/filipek/KOLBOT/proxy.jpg)  
+Now you need to add some rules  
+![TOMATO4](http://strony.aster.pl/filipek/KOLBOT/proxy1.jpg)
     
