@@ -59,10 +59,10 @@ Some general rules concerning Routers
 4.
 
 
-Here are some useful links 
-[Tomato](http://www.polarcloud.com/tomato)
-[SRELAY](http://www.linksysinfo.org/index.php?threads/a-socks-proxy-server-for-tomato.23898/)
-[Reaver]
-[Backtrack]
-[Aircrack-ng]
-[Janoweb]     
+Here are some useful links   
+[Tomato](http://www.polarcloud.com/tomato)  
+[SRELAY](http://www.linksysinfo.org/index.php?threads/a-socks-proxy-server-for-tomato.23898/)  
+[Reaver](https://code.google.com/p/reaver-wps/)  
+[Backtrack](http://www.backtrack-linux.org/)  
+[Aircrack-ng](http://www.aircrack-ng.org/)  
+[Janoweb](http://www.janoweb.net)       
