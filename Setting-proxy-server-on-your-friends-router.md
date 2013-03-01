@@ -37,8 +37,14 @@ iptables -I INPUT -i vlan1 -s xx.xxx.xx.xx/32 -p tcp --dport 2020 -j ACCEPT
 
 ![TOMATO2](http://strony.aster.pl/filipek/KOLBOT/Tomato2.jpg)
   
-Now it's just a piece of cake.In your diablo folder copy "game.exe" to "game1.exe". Run proxifier and add proxy server port number depends on what you set. in this example it's 2020
+Now it's just a piece of cake. In your diablo folder copy "game.exe" to "game1.exe".  
+Run proxifier and add proxy server port number depends on what you set. In this example it's 2020   
+
 ![TOMATO3](http://strony.aster.pl/filipek/KOLBOT/proxy.jpg)  
-Now you need to add some rules  
+  
+Now you need to add some rules. For example game.exe must be run directly and game1.exe via proxy.  
+  
 ![TOMATO4](http://strony.aster.pl/filipek/KOLBOT/proxy1.jpg)
+
+
     
