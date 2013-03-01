@@ -50,5 +50,11 @@ And last thing to do is to change in kolbot manager Diablo path from game.exe to
 
 ![TOMATO5](http://strony.aster.pl/filipek/KOLBOT/kolbot.jpg)
 
+#That's all now you can enjoy your proxy!  
 
+Some general rules concerning Routers   
+1. Try to use LAN when possible   
+2. NEVER use WEP only WPA,WPA2 with pass longer then 12 marks (don't use words)
+3. Disable WPS or better buy a router without it. For reaver it takes about 2-10 h to break pin code
+4.
     
