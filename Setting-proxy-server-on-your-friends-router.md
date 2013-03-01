@@ -14,11 +14,12 @@ After you download file you have 4 more steps to do :
 1. Log in to your router in your browser. The default URL is http://192.168.1.1/.  
 2. Click the Administration tab, then Firmware Upgrade.  
 3. Select and upload the correct firmware for your router.  
-4. Tak a break and wait for about 2 minutes while the firmware is uploaded & flashed.  
+4. Take a break and wait for about 2 minutes while the firmware is uploaded & flashed.  
   
 Enjoy Tomato
 
 ![TOMATO](http://strony.aster.pl/filipek/KOLBOT/Tomato.jpg)
+  
 
 Now we will install srelay to run our proxy    
 1. Go to Administration/JFFS2 and enable jffs filesystem on your router   
@@ -35,27 +36,35 @@ iptables -I INPUT -i vlan1 -s xx.xxx.xx.xx/32 -p tcp --dport 2020 -j ACCEPT
 ### **where xx.xxx.xx.xx is ip of YOUR computer that you use for KOLBOT  **
 ### **!!!It's for your protection that only you can access your proxy!!!  **
 
+  
 ![TOMATO2](http://strony.aster.pl/filipek/KOLBOT/Tomato2.jpg)
   
+    
 Now it's just a piece of cake.  
 In your diablo folder copy "game.exe" to "game1.exe".  
 Run proxifier and add proxy server port number depends on what you set.  
 In this example it's 2020     
 
-![TOMATO3](http://strony.aster.pl/filipek/KOLBOT/proxy.jpg)  
   
+![TOMATO3](http://strony.aster.pl/filipek/KOLBOT/proxy.jpg)  
+ 
+   
 Now you need to add some rules.  
 For example game.exe must be run directly and game1.exe via proxy.  
-  
+
+    
 ![TOMATO6](http://strony.aster.pl/filipek/KOLBOT/proxy2.jpg)
 
+  
 And last thing to do is to change in kolbot manager Diablo path from game.exe to game1.exe( if you want this profile to be run via proxy)  
 
-![TOMATO5](http://strony.aster.pl/filipek/KOLBOT/kolbot.jpg)
 
+![TOMATO5](http://strony.aster.pl/filipek/KOLBOT/kolbot.jpg)
+  
+  
 #That's all now you can enjoy your proxy!  
 
-Some general rules concerning Routers   
+Some general rules concerning routers   
 1. Try to use LAN when possible and turn off Wifi if you don't use it at all 
 2. NEVER use WEP(5-20 min to break it ) only WPA,WPA2 with pass longer then 12 marks (don't use words)    
 3. Disable WPS or better buy a router without it. For reaver it takes about 2-10 h to break pin code and to get to your WLAN even when your WPA2 pass is very strong  
