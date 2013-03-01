@@ -44,7 +44,11 @@ Run proxifier and add proxy server port number depends on what you set. In this 
   
 Now you need to add some rules. For example game.exe must be run directly and game1.exe via proxy.  
   
-![TOMATO4](http://strony.aster.pl/filipek/KOLBOT/proxy1.jpg)
+![TOMATO6](http://strony.aster.pl/filipek/KOLBOT/proxy2.jpg)
+
+And last thing to do is to change in kolbot manager Diablo path from game.exe to game1.exe( if you want this profile to be run via proxy)  
+
+![TOMATO5](http://strony.aster.pl/filipek/KOLBOT/kolbot.jpg)
 
 
     
