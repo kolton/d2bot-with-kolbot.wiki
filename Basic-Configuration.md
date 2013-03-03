@@ -13,7 +13,11 @@ Passsword - Password to created games, set blank for public games
 Client info - mark as visible if u want to see window, Location is coordinates of your window  
 Key list - list of your keys  
 Difficulty - improtant for "Leader" creating games  
-Realm - you can choose Realm here: East,West,Europe,Asia  
-  
+Realm - you can choose Realm here: East, West, Europe, Asia  
+Mode - Single player or Battle.net 
+Parameters - special parameters  
+1. -w
+1. -L
+1.   
     
 
