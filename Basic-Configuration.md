@@ -6,8 +6,10 @@ Run D2Bot.exe and choose ADD.
   
 Profile name - name of your d2 window, very important for further settings  
 Account - put here your account  
-Password - password toy your account  
-Character - it's name of your character that you want to play    
-Game info - for "Leader" i't name of the game that he will create  
+Password - password to your account  
+Character - it's name of your character that you want to play from your account    
+Game info - for "Leader" it's name of the game that he will create, not important for leechers.    
 Passsword - Password to created games, set blank for public games  
+Client info -- mark as visible if u want to see window, Location is coordinates of your window  
+    
 
