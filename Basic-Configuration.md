@@ -1,6 +1,6 @@
 After installation now you can start to configure your bot.  
 Run D2Bot.exe  
-Buttons  
+####Buttons####  
 Start - This will start a highlighted (selected) profile, you may select multiple profiles and it will start them       
 Stop - This will stop a highlighted (selected) profile, you may select multiple profiles and it will stop them    
 Edit - This will open a profile editor for already created profiles  
@@ -11,7 +11,18 @@ Show - This will show all running profiles (windows)
 Hide - This will hide all profiles (windows)    
 Duplicate - This will create a copy of a profile  
 Save - this will save the current run info on all the profiles
-    
+Note: all buttons are responsive to multiple profile selections, you do not have to select 1 at a time.  
+
+####Task Bar####
+File: Start ALL // this will start all profiles  
+File: Stop ALL // this will stop all profiles  
+File: Save // this will save the current run info on all profiles  
+
+Tools: Start Hidden // this will start d2 completely hidden, you won't even notice that you are botting!  
+Tools: Hide All // this will hide all currently visible d2's started from d2bot#  
+Tools: Show All // this will un-hide all d2's started form d2bot#  
+Tools: Edit // Same as above  
+Tools: Add // Save as above      
   
     
 ![Manager](http://strony.aster.pl/filipek/KOLBOT/Manager.jpg)  
