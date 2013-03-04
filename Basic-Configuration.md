@@ -29,7 +29,7 @@ Note: all buttons are responsive to multiple profile selections, you do not have
     
 ![Manager](http://strony.aster.pl/filipek/KOLBOT/Manager.jpg)  
   
-Now choose ADD button and fill all gaps. Apply settings.    
+Now choose ADD button and fill all gaps.    
   
 ###Profile Editor###
 
@@ -57,9 +57,27 @@ note: do not use -title and do not use -cachefix
 **Key Name** - you can put d2key.mpq files here or raw keys  
 **RAM Reset** -   
 **Runs/Key** -  This is how many runs before d2 will load a new cdkey  
-**Enable Rd Blocker** - prevents from getting realm down  
-**Enable Scheduler** - enables scheduler you can decide when to start stop your bot  
+**Enable Rd Blocker** - prevents from getting realm down  **( DON'T SET FOR AUTOMULE !!!)**
+**Enable Scheduler** - enables scheduler you can decide when to start stop your bot    
+   
+Now apply all your settings.  
+
+###Main Window of Manager###  
+**Profile** -   
+**Status** - 
+**Runs** - 
+**Chickens** - 
+**Deaths** -  
+**Crashes** -  
+**Restarts** - 
+**Key** -      
  
+ 
+
+
+ 
+Console
+
    
 
  
