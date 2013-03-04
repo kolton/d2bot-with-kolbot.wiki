@@ -1,5 +1,5 @@
 After installation now you can start to configure your bot.  
-##Part1 "Kolbot Manager"##
+##Part1                         "Kolbot Manager"##
 
 If you Run D2Bot.exe for the first time please examine all settings
 
