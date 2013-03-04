@@ -85,7 +85,8 @@ Now you just run your profile. Start your leader.Bot will login into your accoun
 
 ![Game](http://strony.aster.pl/filipek/KOLBOT/game.jpg)  
 
-Now you just follow messages on the screen.You need to push "Home" and "Space" to create your bot configuration file.  
+Now you just follow messages on the screen.You need to push "Home" and "Space" to create your bot configuration file. All configuration will be stored in \d2bs\kolbot\libs\nameofyourcharacter.characterclass.js  
+It's strongly recomennded to use Notepad++ to edit files.    
 
 
  
