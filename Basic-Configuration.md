@@ -81,6 +81,14 @@ Now apply all your settings.
 **Key Wizard** - you can manage all your keys assigned to each profile , check conflicts, keys in use, realm down etc.  
   
 ##Part 2 "Running your bot for the first time"##
+Now you just run your profile. Start your leader.Bot will login into your account and create game.
+
+![Game](http://strony.aster.pl/filipek/KOLBOT/game.jpg)  
+
+Now you just follow messages on the screen.You need to push "Home" and "Space" to create your bot configuration file.  
+
+
+ 
 
 
 
