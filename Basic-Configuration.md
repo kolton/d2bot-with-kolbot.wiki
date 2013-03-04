@@ -57,7 +57,7 @@ note: do not use -title and do not use -cachefix
 **Key Name** - you can put d2key.mpq files here or raw keys  
 **RAM Reset** -   
 **Runs/Key** -  This is how many runs before d2 will load a new cdkey  
-**Enable Rd Blocker** - prevents from getting realm down  **( DON'T SET FOR AUTOMULE !!!)**
+**Enable Rd Blocker** - prevents from getting realm down  **( DON'T SET FOR AUTOMULE !!!)**  
 **Enable Scheduler** - enables scheduler you can decide when to start stop your bot    
    
 Now apply all your settings.  
