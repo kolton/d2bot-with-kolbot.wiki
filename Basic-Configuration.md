@@ -92,7 +92,11 @@ Now you just run your profile. Start your leader with D2BotLead.dbj as a entry s
 
 Now you just follow messages on the screen. You need to push "Home" and "Space" to create your bot configuration file.  
 All configuration will be stored in \d2bs\kolbot\libs\nameofyourcharacter.characterclass.js  
-**Note:It's strongly recommended to use Notepad++ to edit files.**    
+**Note:It's strongly recommended to use Notepad++ to edit files.**
+
+Now you must stop profile and edit your character config file.
+[**Kolbot Character config**](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Character-config)
+     
 
 
  
