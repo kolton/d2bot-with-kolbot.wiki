@@ -1,5 +1,5 @@
 After installation now you can start to configure your bot.  
-##Part1 Kolbot Manager##
+##Part1 "Kolbot Manager"##
 
 If you Run D2Bot.exe for the first time please examine all settings
 
@@ -80,7 +80,9 @@ Now apply all your settings.
 **Char Viewer** - you can check your characters items here from Automule or Mulelog    
 **Key Wizard** - you can manage all your keys assigned to each profile , check conflicts, keys in use, realm down etc.  
   
-##Part 2 Running your bot for the first time##  
+##Part 2 "Running your bot for the first time"##
+
+
 
    
 
