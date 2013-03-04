@@ -1,4 +1,6 @@
 After installation now you can start to configure your bot.  
+##Part1##
+
 Run D2Bot.exe  
 ###Buttons###
 **Start** - This will start a highlighted (selected) profile, you may select multiple profiles and it will start them       
