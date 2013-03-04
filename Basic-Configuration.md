@@ -21,8 +21,8 @@ Note: all buttons are responsive to multiple profile selections, you do not have
 **File: System Tray** - Hide manager to tray   
 **Tools: Show All** - this will un-hide all d2's started form d2bot# (CTRL + Y)    
 **Tools: Hide All** - this will hide all currently visible d2's started from d2bot# (CTRL + H)        
-**Tools: Response Time**  - this will hide all currently visible d2's started from d2bot#  
-**Tools: Load Delay** - this will un-hide all d2's started form d2bot#  
+**Tools: Response Time**  - time 
+**Tools: Load Delay** -   
 **Tools: Start Hidden** - this will start d2 completely hidden, you won't even notice that you are botting!    
 **Tools: Debug Mode** - Default it should be disabled. It's for advanced users testing feature requests.    
   
@@ -63,7 +63,7 @@ note: do not use -title and do not use -cachefix
 Now apply all your settings.  
 
 ###Main Window###
-**Profile** -  name of your profile (and window) 
+**Profile** -  name of your profile (and window)   
 **Status** - time and name of currently running game, info about creating or joining game  
 **Runs** - number of runs already done  
 **Chickens** - number of chickens of your bot  
@@ -71,8 +71,11 @@ Now apply all your settings.
 **Crashes** -  number of crashes of D2BS  
 **Restarts** - number of restarts of your profile    
 **Key** - a key currently used by your bot       
-**Console** - 
-
+**Console** - all info u get there like time of finished game, experienced earned, ETA, chicken, death, high ping etc.      
+**Item Viewer** - all picked item you can see here
+**Char Viewer** - you can check your characters items here from Automule or Mulelog  
+**Key Wizard** - you can manage all your keys assigned to each profile , check conflicts, keys in use, realm down etc.  
+  
    
 
  
