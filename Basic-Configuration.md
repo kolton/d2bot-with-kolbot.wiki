@@ -10,8 +10,8 @@ Run D2Bot.exe
 **Show** - This will show all running profiles (windows)   
 **Hide** - This will hide all profiles (windows)    
 **Duplicate** - This will create a copy of a profile  
-**Save** - this will save the current run info on all the profiles
-Note: all buttons are responsive to multiple profile selections, you do not have to select 1 at a time.  
+**Save** - this will save the current run info on all the profiles  
+**Note: all buttons are responsive to multiple profile selections, you do not have to select 1 at a time.**  
 
 ###Task Bar###
 **File: Start ALL** - this will start all profiles  
@@ -21,8 +21,8 @@ Note: all buttons are responsive to multiple profile selections, you do not have
 **File: System Tray** - Hide manager to tray   
 **Tools: Show All** - this will un-hide all d2's started form d2bot# (CTRL + Y)    
 **Tools: Hide All** - this will hide all currently visible d2's started from d2bot# (CTRL + H)        
-**Tools: Response Time**  - time 
-**Tools: Load Delay** -   
+**Tools: Response Time**  - response time  between 10-30 seconds 
+**Tools: Load Delay** - delay between 100-1000 ms of each profile to load  
 **Tools: Start Hidden** - this will start d2 completely hidden, you won't even notice that you are botting!    
 **Tools: Debug Mode** - Default it should be disabled. It's for advanced users testing feature requests.    
   
