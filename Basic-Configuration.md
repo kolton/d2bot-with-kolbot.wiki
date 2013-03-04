@@ -24,7 +24,7 @@ Tools: Hide All - this will hide all currently visible d2's started from d2bot# 
 Tools: Response Time  - this will hide all currently visible d2's started from d2bot#  
 Tools: Load Delay - this will un-hide all d2's started form d2bot#  
 Tools: Start Hidden - this will start d2 completely hidden, you won't even notice that you are botting!    
-Tools: Debug Mode -     
+Tools: Debug Mode - Default it should be disabled. It's for advanced users testing feature requests.    
   
     
 ![Manager](http://strony.aster.pl/filipek/KOLBOT/Manager.jpg)  
