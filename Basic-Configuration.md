@@ -2,29 +2,29 @@ After installation now you can start to configure your bot.
 Run D2Bot.exe  
 ####Buttons####
 **Start** - This will start a highlighted (selected) profile, you may select multiple profiles and it will start them       
-Stop - This will stop a highlighted (selected) profile, you may select multiple profiles and it will stop them    
-Edit - This will open a profile editor for already created profiles  
-Add IRC -   
-Add - This will open a a new profile for you to edit    
-Delete - This will delete a profile  
-Show - This will show all running profiles (windows)   
-Hide - This will hide all profiles (windows)    
-Duplicate - This will create a copy of a profile  
-Save - this will save the current run info on all the profiles
+**Stop** - This will stop a highlighted (selected) profile, you may select multiple profiles and it will stop them    
+**Edit** - This will open a profile editor for already created profiles  
+**Add IRC** -   
+**Add** - This will open a a new profile for you to edit    
+**Delete** - This will delete a profile  
+**Show** - This will show all running profiles (windows)   
+**Hide** - This will hide all profiles (windows)    
+**Duplicate** - This will create a copy of a profile  
+**Save** - this will save the current run info on all the profiles
 Note: all buttons are responsive to multiple profile selections, you do not have to select 1 at a time.  
 
 ####Task Bar####
-File: Start ALL - this will start all profiles  
-File: Stop ALL - this will stop all profiles  
-File: Save - this will save the current run info on all profiles  
-File: Exit - close manager and all profiles    
-File: System Tray - Hide manager to tray   
-Tools: Show All - this will un-hide all d2's started form d2bot# (CTRL + Y)    
-Tools: Hide All - this will hide all currently visible d2's started from d2bot# (CTRL + H)        
-Tools: Response Time  - this will hide all currently visible d2's started from d2bot#  
-Tools: Load Delay - this will un-hide all d2's started form d2bot#  
-Tools: Start Hidden - this will start d2 completely hidden, you won't even notice that you are botting!    
-Tools: Debug Mode - Default it should be disabled. It's for advanced users testing feature requests.    
+**File: Start ALL** - this will start all profiles  
+**File: Stop ALL** - this will stop all profiles  
+**File: Save** - this will save the current run info on all profiles  
+**File: Exit** - close manager and all profiles    
+**File: System Tray** - Hide manager to tray   
+**Tools: Show All** - this will un-hide all d2's started form d2bot# (CTRL + Y)    
+**Tools: Hide All** - this will hide all currently visible d2's started from d2bot# (CTRL + H)        
+**Tools: Response Time**  - this will hide all currently visible d2's started from d2bot#  
+**Tools: Load Delay** - this will un-hide all d2's started form d2bot#  
+**Tools: Start Hidden** - this will start d2 completely hidden, you won't even notice that you are botting!    
+**Tools: Debug Mode** - Default it should be disabled. It's for advanced users testing feature requests.    
   
     
 ![Manager](http://strony.aster.pl/filipek/KOLBOT/Manager.jpg)  
@@ -32,18 +32,18 @@ Tools: Debug Mode - Default it should be disabled. It's for advanced users testi
 Now choose ADD button and fill all gaps.  
 ####Profile Editor####
 
-Profile name - name of your d2 window, essential for further settings  
-Account - put here your bot account  
-Password - put here password to your bot account  
-Character - the character you want to bot (case sensitive)   
-Game info - prefix for game, if you are a leecher it does not matter      
-Passsword - game password, if you are a leecher it does not matter    
-Client info - mark as visible if u want to see window, Location is coordinates of your window  
-Key list - list of your keys  
-Difficulty - Hell, Nightmare, Norm, if you are a leecher it does not matter    
-Realm - you can choose Realm here: East, West, Europe, Asia  
-Mode - Single player or Battle.net   
-Parameters - For all profiles, you should use -w (unless you want to bot / load in full screen).   
+**Profile name** - name of your d2 window, essential for further settings  
+**Account** - put here your bot account  
+**Password** - put here password to your bot account  
+**Character** - the character you want to bot (case sensitive)   
+**Game info** - prefix for game, if you are a leecher it does not matter      
+**Password** - game password, if you are a leecher it does not matter    
+**Client Info** - mark as visible if u want to see window, Location is coordinates of your window  
+**Key List** - list of your keys  
+**Difficulty** - Hell, Nightmare, Norm, if you are a leecher it does not matter    
+**Realm** - you can choose Realm here: East, West, Europe, Asia  
+**Mode** - Single player or Battle.net   
+**Parameters** - For all profiles, you should use -w (unless you want to bot / load in full screen).   
 -direct -txt  
 -ns  
 -lq  
@@ -51,13 +51,13 @@ Parameters - For all profiles, you should use -w (unless you want to bot / load 
 -L Loader only  
 example: -w -ns -lq  
 note: do not use -title and do not use -cachefix  
-Diablo Path - Choose any diablo 2 file, this can be game.exe game1.exe etc... you can use multiple game.exe's from the same d2 folder (incase you are using proxy)  
-Entry Script - This is your starter file, unless you are using something custom, choose D2BotLead or D2BotFollow, D2Botchannel, D2BotMap  
-Key Name - you can put d2key.mpq files here or raw keys  
-RAM Reset -   
-Runs/Key -  
-Enable Rd BLocker -  
-Enable Scheduler -  
+**Diablo Path** - Choose any diablo 2 file, this can be game.exe game1.exe etc... you can use multiple game.exe's from the same d2 folder (incase you are using proxy)  
+**Entry Script** - This is your starter file, unless you are using something custom, choose D2BotLead or D2BotFollow, D2Botchannel, D2BotMap  
+**Key Name** - you can put d2key.mpq files here or raw keys  
+**RAM Reset** -   
+**Runs/Key** -  
+**Enable Rd BLocker** -  
+**Enable Scheduler** -  
    
 
  
