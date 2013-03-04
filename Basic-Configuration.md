@@ -29,6 +29,9 @@ Tools: Debug Mode - Default it should be disabled. It's for advanced users testi
     
 ![Manager](http://strony.aster.pl/filipek/KOLBOT/Manager.jpg)  
   
+Now choose ADD button.
+####Profile Editor####
+
 Profile name - name of your d2 window, very important for further settings  
 Account - put here your account  
 Password - password to your account  
