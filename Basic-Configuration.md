@@ -62,7 +62,7 @@ note: do not use -title and do not use -cachefix
    
 Now apply all your settings.  
 
-###Main Window of Manager###  
+###Main Window###
 **Profile** -  name of your profile (and window) 
 **Status** - time and name of currently running game, info about creating or joining game  
 **Runs** - number of runs already done  
