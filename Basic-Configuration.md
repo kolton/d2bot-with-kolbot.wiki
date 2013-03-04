@@ -72,8 +72,8 @@ Now apply all your settings.
 **Restarts** - number of restarts of your profile    
 **Key** - a key currently used by your bot       
 **Console** - all info u get there like time of finished game, experienced earned, ETA, chicken, death, high ping etc.      
-**Item Viewer** - all picked item you can see here
-**Char Viewer** - you can check your characters items here from Automule or Mulelog  
+**Item Viewer** - all picked item you can see here  
+**Char Viewer** - you can check your characters items here from Automule or Mulelog    
 **Key Wizard** - you can manage all your keys assigned to each profile , check conflicts, keys in use, realm down etc.  
   
    
