@@ -19,11 +19,12 @@ File: Stop ALL - this will stop all profiles
 File: Save - this will save the current run info on all profiles  
 File: Exit - close manager and all profiles    
 File: System Tray - Hide manager to tray   
-Tools: Start Hidden - this will start d2 completely hidden, you won't even notice that you are botting!  
-Tools: Hide All - this will hide all currently visible d2's started from d2bot#  
-Tools: Show All - this will un-hide all d2's started form d2bot#  
-Tools: Edit - Same as above  
-Tools: Add - Save as above      
+Tools: Show All - this will un-hide all d2's started form d2bot# (CTRL + Y)    
+Tools: Hide All - this will hide all currently visible d2's started from d2bot# (CTRL + H)        
+Tools: Response Time  - this will hide all currently visible d2's started from d2bot#  
+Tools: Load Delay - this will un-hide all d2's started form d2bot#  
+Tools: Start Hidden - this will start d2 completely hidden, you won't even notice that you are botting!    
+Tools: Debug Mode -     
   
     
 ![Manager](http://strony.aster.pl/filipek/KOLBOT/Manager.jpg)  
