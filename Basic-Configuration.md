@@ -42,7 +42,7 @@ Client info - mark as visible if u want to see window, Location is coordinates o
 Key list - list of your keys  
 Difficulty - Hell, Nightmare, Norm, if you are a leecher it does not matter    
 Realm - you can choose Realm here: East, West, Europe, Asia  
-Mode - Single player or Battle.net 
+Mode - Single player or Battle.net   
 Parameters - For all profiles, you should use -w (unless you want to bot / load in full screen).   
 -direct -txt  
 -ns  
