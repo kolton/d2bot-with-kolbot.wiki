@@ -32,19 +32,24 @@ Tools: Debug Mode - Default it should be disabled. It's for advanced users testi
 Now choose ADD button.
 ####Profile Editor####
 
-Profile name - name of your d2 window, very important for further settings  
-Account - put here your account  
-Password - password to your account  
-Character - it's name of your character that you want to play from your account    
-Game info - for "Leader" it's name of the game that he will create, not important for "Leechers".    
-Passsword - Password to created games, set blank for public games  
+Profile name - name of your d2 window, essential for further settings  
+Account - put here your bot account  
+Password - put here password to your bot account  
+Character - the character you want to bot (case sensitive)   
+Game info - prefix for game, if you are a leecher it does not matter      
+Passsword - game password, if you are a leecher it does not matter    
 Client info - mark as visible if u want to see window, Location is coordinates of your window  
 Key list - list of your keys  
-Difficulty - improtant for "Leader" creating games  
+Difficulty - Hell, Nightmare, Norm, if you are a leecher it does not matter    
 Realm - you can choose Realm here: East, West, Europe, Asia  
 Mode - Single player or Battle.net 
-Parameters - special parameters  
-1. -w
-1. -L
-1.   
+Parameters - For all profiles, you should use -w (unless you want to bot / load in full screen).   
+-direct -txt  
+-ns  
+-lq  
+-skiptobnet  
+example: -w -ns -lq  
+note: do not use -title and do not use -cachefix  
+  
+
     
