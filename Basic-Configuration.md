@@ -51,7 +51,7 @@ Now choose ADD button and fill all gaps.
 -skiptobnet  
 -L Loader only  
 example: -w -ns -lq  
-**note: do not use -title and do not use -cachefix**  
+**Note: do not use -title and do not use -cachefix**  
 **Diablo Path** - Choose any diablo 2 file, this can be game.exe game1.exe etc... you can use multiple game.exe's from the same d2 folder (incase you are using proxy)  
 **Entry Script** - This is your starter file, unless you are using something custom, choose D2BotLead or D2BotFollow, D2Botchannel, D2BotMap  
 **Key Name** - you can put d2key.mpq files here or raw keys  
