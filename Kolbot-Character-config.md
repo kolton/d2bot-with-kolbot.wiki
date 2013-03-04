@@ -4,5 +4,5 @@ To edit file use notepad++
 ![Notepad](http://strony.aster.pl/filipek/KOLBOT/notepad.jpg)  
 
   
-Now u need to change line 17 to be true to start boss/area scripts  
-Scripts.UserAddon = true; 
+Now u need to change line 17 to be false to start boss/area scripts  
+`Scripts.UserAddon = false;` 
