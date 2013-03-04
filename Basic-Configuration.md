@@ -29,7 +29,7 @@ Tools: Debug Mode - Default it should be disabled. It's for advanced users testi
     
 ![Manager](http://strony.aster.pl/filipek/KOLBOT/Manager.jpg)  
   
-Now choose ADD button.
+Now choose ADD button and fill all gaps.  
 ####Profile Editor####
 
 Profile name - name of your d2 window, essential for further settings  
