@@ -21,7 +21,7 @@ Run D2Bot.exe
 **File: System Tray** - Hide manager to tray   
 **Tools: Show All** - this will un-hide all d2's started form d2bot# (CTRL + Y)    
 **Tools: Hide All** - this will hide all currently visible d2's started from d2bot# (CTRL + H)        
-**Tools: Response Time**  - response time  between 10-30 seconds 
+**Tools: Response Time**  - response time  between 10-30 seconds   
 **Tools: Load Delay** - delay between 100-1000 ms of each profile to load  
 **Tools: Start Hidden** - this will start d2 completely hidden, you won't even notice that you are botting!    
 **Tools: Debug Mode** - Default it should be disabled. It's for advanced users testing feature requests.    
