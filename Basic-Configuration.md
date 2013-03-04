@@ -29,7 +29,8 @@ Note: all buttons are responsive to multiple profile selections, you do not have
     
 ![Manager](http://strony.aster.pl/filipek/KOLBOT/Manager.jpg)  
   
-Now choose ADD button and fill all gaps.  
+Now choose ADD button and fill all gaps. Apply settings.    
+  
 ####Profile Editor####
 
 **Profile name** - name of your d2 window, essential for further settings  
