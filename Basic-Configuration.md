@@ -63,20 +63,15 @@ note: do not use -title and do not use -cachefix
 Now apply all your settings.  
 
 ###Main Window of Manager###  
-**Profile** -   
-**Status** - 
-**Runs** - 
-**Chickens** - 
-**Deaths** -  
-**Crashes** -  
-**Restarts** - 
-**Key** -      
- 
- 
-
-
- 
-Console
+**Profile** -  name of your profile (and window) 
+**Status** - time and name of currently running game, info about creating or joining game  
+**Runs** - number of runs already done  
+**Chickens** - number of chickens of your bot  
+**Deaths** -  number of deaths of your bot :(  
+**Crashes** -  number of crashes of D2BS  
+**Restarts** - number of restarts of your profile    
+**Key** - a key currently used by your bot       
+**Console** - 
 
    
 
