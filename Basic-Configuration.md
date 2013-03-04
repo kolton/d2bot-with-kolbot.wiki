@@ -55,9 +55,10 @@ note: do not use -title and do not use -cachefix
 **Entry Script** - This is your starter file, unless you are using something custom, choose D2BotLead or D2BotFollow, D2Botchannel, D2BotMap  
 **Key Name** - you can put d2key.mpq files here or raw keys  
 **RAM Reset** -   
-**Runs/Key** -  
-**Enable Rd BLocker** -  
-**Enable Scheduler** -  
+**Runs/Key** -  This is how many runs before d2 will load a new cdkey  
+**Enable Rd Blocker** - prevents from getting realm down  
+**Enable Scheduler** - enables scheduler you can decide when to start stop your bot  
+ 
    
 
  
