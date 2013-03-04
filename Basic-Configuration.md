@@ -79,6 +79,12 @@ Now apply all your settings.
 **Item Viewer** - all picked item you can see here  
 **Char Viewer** - you can check your characters items here from Automule or Mulelog    
 **Key Wizard** - you can manage all your keys assigned to each profile , check conflicts, keys in use, realm down etc.  
+
+How to reorder your profiles?  
+Drag and drop them to where you want them to go!  
+Right Click Profile  
+
+
   
 ##Part 2 "Running your bot for the first time"##
 Now you just run your profile. Start your leader with D2BotLead.dbj as a entry script. Bot will login into your account and create game.
