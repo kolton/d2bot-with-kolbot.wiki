@@ -46,12 +46,12 @@ Now choose ADD button and fill all gaps.
 **Mode** - Single player or Battle.net   
 **Parameters** - For all profiles, you should use -w (unless you want to bot / load in full screen).   
 -direct -txt  
--ns  
--lq  
+-ns (no sounds)   
+-lq  (low quality)  
 -skiptobnet  
 -L Loader only  
 example: -w -ns -lq  
-note: do not use -title and do not use -cachefix  
+**note: do not use -title and do not use -cachefix**  
 **Diablo Path** - Choose any diablo 2 file, this can be game.exe game1.exe etc... you can use multiple game.exe's from the same d2 folder (incase you are using proxy)  
 **Entry Script** - This is your starter file, unless you are using something custom, choose D2BotLead or D2BotFollow, D2Botchannel, D2BotMap  
 **Key Name** - you can put d2key.mpq files here or raw keys  
