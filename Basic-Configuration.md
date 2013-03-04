@@ -13,7 +13,7 @@ Run D2Bot.exe
 **Save** - this will save the current run info on all the profiles
 Note: all buttons are responsive to multiple profile selections, you do not have to select 1 at a time.  
 
-####Task Bar####
+###Task Bar###
 **File: Start ALL** - this will start all profiles  
 **File: Stop ALL** - this will stop all profiles  
 **File: Save** - this will save the current run info on all profiles  
@@ -31,7 +31,7 @@ Note: all buttons are responsive to multiple profile selections, you do not have
   
 Now choose ADD button and fill all gaps. Apply settings.    
   
-####Profile Editor####
+###Profile Editor###
 
 **Profile name** - name of your d2 window, essential for further settings  
 **Account** - put here your bot account  
