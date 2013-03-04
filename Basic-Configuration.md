@@ -1,13 +1,17 @@
 After installation now you can start to configure your bot.  
-Run D2Bot.exe
+Run D2Bot.exe  
 Buttons  
-Start - This will start a highlighted (selected) profile, you may select multiple profiles and it will start them     
-Stop - This will stop a highlighted (selected) profile, you may select multiple profiles and it will stop them  
+Start - This will start a highlighted (selected) profile, you may select multiple profiles and it will start them       
+Stop - This will stop a highlighted (selected) profile, you may select multiple profiles and it will stop them    
 Edit - This will open a profile editor for already created profiles  
-Add - This will open a a new profile for you to edit  
-Duplicate - This will create a copy of a profile  
+Add IRC -   
+Add - This will open a a new profile for you to edit    
 Delete - This will delete a profile  
-Save - this will save the current run info on all the profiles  
+Show - This will show all running profiles (windows)   
+Hide - This will hide all profiles (windows)    
+Duplicate - This will create a copy of a profile  
+Save - this will save the current run info on all the profiles
+    
   
     
 ![Manager](http://strony.aster.pl/filipek/KOLBOT/Manager.jpg)  
