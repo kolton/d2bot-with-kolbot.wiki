@@ -7,6 +7,6 @@ To edit file use notepad++
 Now u need to change line 17 to be false to start boss/area scripts  
 `Scripts.UserAddon = false;`
 
-Now you can choose which script or scripts you want to run for example:
+Now you can choose which script or scripts you want to run for example:  
 `Scripts.UndergroundPassage = false;  
 Scripts.Coldcrow = false;` 
