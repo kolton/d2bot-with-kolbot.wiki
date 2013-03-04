@@ -80,9 +80,8 @@ Now apply all your settings.
 **Char Viewer** - you can check your characters items here from Automule or Mulelog    
 **Key Wizard** - you can manage all your keys assigned to each profile , check conflicts, keys in use, realm down etc.  
 
-How to reorder your profiles?  
-Drag and drop them to where you want them to go!  
-Right Click Profile  
+How to reorder your profiles? - Drag and drop them to where you want them to go!    
+Right Click Profile - and check what you can choose. :0
 
 
   
