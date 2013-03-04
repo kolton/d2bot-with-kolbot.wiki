@@ -80,6 +80,8 @@ Now apply all your settings.
 **Char Viewer** - you can check your characters items here from Automule or Mulelog    
 **Key Wizard** - you can manage all your keys assigned to each profile , check conflicts, keys in use, realm down etc.  
   
+##Part 2 Running your bot for the first time##  
+
    
 
  
