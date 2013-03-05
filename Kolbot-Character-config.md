@@ -38,7 +38,20 @@ Town and Potion settings are easy to figure out, just read carefuly notes.
 Next very important part of your settings is Chicken that prevents your character from death. Under  designated percent of life your player will exit game. Be careful lowest settings can be painful for your experience (XP) in hell, because chicken it's not always 100% safe due to many circumstances like poor servers,low life of character, etc.  
   
 ##Inventory##
-     
+Config.Inventory[0] = [0,0,0,0,0,0,0,0,0,0];  
+
+Config.Inventory[1] = [0,0,0,0,0,0,0,0,0,0];  
+
+Config.Inventory[2] = [0,0,0,0,0,0,0,0,0,0];  
+
+Config.Inventory[3] = [0,0,0,0,0,0,0,0,0,0];  
+
+
+
+	 * 0 = item is locked and won't be moved. If item occupies more than one slot, ALL of those slots must be set to 0 to lock it in place.
+	 * Put 0s where your torch, annihilus and everything else you want to KEEP is.
+	 * 1 = item is unlocked and will be dropped, stashed or sold.
+	 * If you don't change the default values, the bot won't stash items.     
 
 
 ##General Configuration##
