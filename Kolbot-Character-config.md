@@ -8,7 +8,8 @@ By default script **UserAddon.js** is enabled. It's for manual play.
 - Allows you to see more information about items, NPCs and players by placing the cursor over them.  
 - Shows item level, items in sockets, classid, code and magic item prefix/suffix numbers.  
 - Shows monster's classid, HP percent and resistances.  
-- Shows other players' gear.         
+- Shows other players' gear.  
+         
 To start botting you need to disable script **UserAddon.js**, to do it change line 17 to **false**. Now you can start boss/area scripts  
 `Scripts.UserAddon = false;`  
 To run other scripts change them to **true**, read carefully all notes and follow instructions.  
