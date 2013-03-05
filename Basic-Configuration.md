@@ -5,7 +5,7 @@ If you Run D2Bot.exe for the first time please examine all settings
 
 
 ###Buttons###
-**Start** - This will start a highlighted (selected) profile, you may select multiple profiles and it will start them       
+- **Start** - This will start a highlighted (selected) profile, you may select multiple profiles and it will start them       
 **Stop** - This will stop a highlighted (selected) profile, you may select multiple profiles and it will stop them    
 **Edit** - This will open a profile editor for already created profiles  
 **Add IRC** -   
