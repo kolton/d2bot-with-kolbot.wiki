@@ -13,7 +13,6 @@ By default script **UserAddon.js** is enabled. It's for manual play.
 - Shows other players' gear.  
          
 To start botting you need to disable script **UserAddon.js**, to do it change line 17 to **false**. Now you can start boss/area scripts  
-  
 `Scripts.UserAddon = false;`  
 
   
