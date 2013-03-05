@@ -1,21 +1,21 @@
 ### Here is a little guide on how to easily use FREE proxy to play more than 4 characters in one game
 
 What we need to have our FREE proxy?  
-1. router with possibility to install alternative firmware such as Tomato, DD-WRT, etc. owned by yor friends, neigbours, parents, girlfriend('s) :}  
+- 1. router with possibility to install alternative firmware such as Tomato, DD-WRT, etc. owned by yor friends, neigbours, parents, girlfriend('s) :}  
 [Here you can check if it is possible to UPGRADE your router](http://www.dd-wrt.com/site/support/router-database)      
-2. ISP with permanent, public IP  ( it can be dynamic but can't be changed to often, for example mine IP can be changed after 6 months, but it doesn't have to) 
-3. Proxifier  
-4. Kolbot your best bot system :)
+- 2. ISP with permanent, public IP  ( it can be dynamic but can't be changed to often, for example mine IP can be changed after 6 months, but it doesn't have to) 
+- 3. Proxifier  
+- 4. Kolbot your best bot system :)
 
  
 As an example i'll use Linksys WRT-54G router from my work. It's a really good choice, very stable , you configure it once and that's all, you can forget about it.  
 Firstable we need to upgrade our firmware. I recommend Tomato. Very friendly interface with lot's of possibilities. You can download the latest stable firmware from [http://www.polarcloud.com/tomato](http://www.polarcloud.com/tomato)
 ### ******BE CAREFUL and DOWNLOAD appropriate firmware! It must be compatible with your ROUTER!******
 After you download file you have 4 more steps to do :  
-1. Log in to your router in your browser. The default URL is http://192.168.1.1/.  
-2. Click the Administration tab, then Firmware Upgrade.  
-3. Select and upload the correct firmware for your router.  
-4. Take a break and wait for about 2 minutes while the firmware is uploaded & flashed.  
+- 1. Log in to your router in your browser. The default URL is http://192.168.1.1/.  
+- 2. Click the Administration tab, then Firmware Upgrade.  
+- 3. Select and upload the correct firmware for your router.  
+- 4. Take a break and wait for about 2 minutes while the firmware is uploaded & flashed.  
   
 Enjoy Tomato
 
