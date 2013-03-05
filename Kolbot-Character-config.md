@@ -22,8 +22,7 @@ As you probaly already noticed some scripts can be done with leader and leecher 
 This very useful option gives you many possibilities how to run your bot.  
 For magic finding team (MF) you can use MF Leader/Helper [more info here](https://github.com/kolton/d2bot-with-kolbot/wiki/Team-MFing) or scripts with leader leecher option like for example Tristram, Travincal. All leechers option you can find in **leeching section**.To set it up properly your leader runs for example  
 `Scripts.Tristram = true;  
-  
-Config.Tristram.PortalLeech = true; // Set to true to open a portal for leechers.`  
+  Config.Tristram.PortalLeech = true; // Set to true to open a portal for leechers.`  
    
 
 
