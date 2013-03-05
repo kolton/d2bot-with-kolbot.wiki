@@ -24,12 +24,12 @@ For magic finding team (MF) you can use MF Leader/Helper [more info here](https:
 `Scripts.Tristram = true;`  
 `Config.Tristram.PortalLeech = true; // Set to true to open a portal for leechers.`  
  For leecher you skip to **leeching section** and   
-`Scripts.TristramLeech = true;` 
-   
-
-
-
+`Scripts.TristramLeech = true;`  
+In **special script** section you can find additonal scripts with extra features like wp getter, gambling, questing, enchant etc. Take a closer look and check what you like.  
+  
 ##Chicken Inventory Settings##
+This is a very important part of your settings. Chicken is to prevent your character from death. Under  designated percent of life your player will exit game. Be careful lowest settings can be painful for your experience (XP) in hell, because chicken it's not always 100% safe due to many circumstances like poor servers,low life of character, etc.    
+
 
 ##General Configuration##
 
