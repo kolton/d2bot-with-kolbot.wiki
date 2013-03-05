@@ -7,7 +7,7 @@
 ## Guides
 - D2Bot#
 - Kolbot Starter config
-- Kolbot Character config
+- [Kolbot Character config](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Character-config)
 
 ## Advanced systems
 - Gambling System
