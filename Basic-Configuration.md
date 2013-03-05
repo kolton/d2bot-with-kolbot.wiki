@@ -92,7 +92,7 @@ Now you just run your profile. Start your leader with D2BotLead.dbj as a entry s
 ![Game](http://strony.aster.pl/filipek/KOLBOT/game.jpg)  
 
 Now you just follow messages on the screen. You need to push "Home" and "Space" to create your bot configuration file.  
-All configuration will be stored in \d2bs\kolbot\libs\nameofyourcharacter.characterclass.js  
+All configuration will be stored in \d2bs\kolbot\libs\config\nameofyourcharacter.characterclass.js  
 **Note:It's strongly recommended to use Notepad++ to edit files.**
 
 Now you must stop profile and edit your character config file.
