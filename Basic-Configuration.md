@@ -49,37 +49,37 @@ Now choose ADD button and fill all gaps.
 - **Realm** - you can choose Realm here: East, West, Europe, Asia  
 - **Mode** - Single player or Battle.net   
 - **Parameters** - For all profiles, you should use -w (unless you want to bot / load in full screen).   
-- -direct -txt  
-- -ns (no sounds)   
-- -lq  (low quality)  
-- -skiptobnet  
-- -L Loader only  
-- -ftj    
+-direct -txt  
+-ns (no sounds)   
+-lq  (low quality)  
+-skiptobnet  
+-L Loader only  
+-ftj prevents from Fail to join    
 example: -w -ns -lq  
 **Note: do not use -title and do not use -cachefix**  
-**Diablo Path** - Choose any diablo 2 file, this can be game.exe game1.exe etc... you can use multiple game.exe's from the same d2 folder (incase you are using proxy)  
-**Entry Script** - This is your starter file, unless you are using something custom, choose D2BotLead or D2BotFollow, D2Botchannel, D2BotMap  
-**Key Name** - you can put d2key.mpq files here or raw keys  
-**RAM Reset** -   
-**Runs/Key** -  This is how many runs before d2 will load a new cdkey  
-**Enable Rd Blocker** - prevents from getting realm down  **( Disable for AUTOMULE !!!)**  
-**Enable Scheduler** - enables scheduler you can decide when to start stop your bot    
+- **Diablo Path** - Choose any diablo 2 file, this can be game.exe game1.exe etc... you can use multiple game.exe's from the same d2 folder (incase you are using proxy)  
+- **Entry Script** - This is your starter file, unless you are using something custom, choose D2BotLead or D2BotFollow, D2Botchannel, D2BotMap  
+- **Key Name** - you can put d2key.mpq files here or raw keys  
+- **RAM Reset** - KOLTON IT'S FOR YOU TO ADD   
+- **Runs/Key** -  This is how many runs before d2 will load a new cdkey  
+- **Enable Rd Blocker** - prevents from getting realm down  **( Disable for AUTOMULE !!!)**  
+- **Enable Scheduler** - enables scheduler you can decide when to start stop your bot    
    
 Now apply all your settings.  
 
 ###Main Window###
-**Profile** -  name of your profile (and window)   
-**Status** - time and name of currently running game, info about creating or joining game  
-**Runs** - number of runs already done  
-**Chickens** - number of chickens of your bot  
-**Deaths** -  number of deaths of your bot :(  
-**Crashes** -  number of crashes of D2BS  
-**Restarts** - number of restarts of your profile    
-**Key** - a key currently used by your bot       
-**Console** - all info u get there like time of finished game, experienced earned, ETA, chicken, death, high ping etc.      
-**Item Viewer** - all picked item you can see here  
-**Char Viewer** - you can check your characters items here from Automule or Mulelog    
-**Key Wizard** - you can manage all your keys assigned to each profile , check conflicts, keys in use, realm down etc.  
+- **Profile** -  name of your profile (and window)   
+- **Status** - time and name of currently running game, info about creating or joining game  
+- **Runs** - number of runs already done  
+- **Chickens** - number of chickens of your bot  
+- **Deaths** -  number of deaths of your bot :(  
+- **Crashes** -  number of crashes of D2BS  
+- **Restarts** - number of restarts of your profile    
+- **Key** - a key currently used by your bot       
+- **Console** - all info u get there like time of finished game, experienced earned, ETA, chicken, death, high ping etc.      
+- **Item Viewer** - all picked item you can see here  
+- **Char Viewer** - you can check your characters items here from Automule or Mulelog    
+- **Key Wizard** - you can manage all your keys assigned to each profile , check conflicts, keys in use, realm down etc.  
 
 How to reorder your profiles? - Drag and drop them to where you want them to go!    
 Right Click Profile - and check what you can choose. :0
