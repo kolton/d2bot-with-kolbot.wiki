@@ -25,7 +25,7 @@ As you probaly already noticed some scripts can be done with leader and leecher 
 
 ##General Configuration##
 
-##Cubing,Gambling##
+##Cubing Gambling##
 
 ##Attack Patterns##
 
