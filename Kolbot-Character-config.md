@@ -18,6 +18,18 @@ To run other scripts change them to **true**, read carefully all notes and follo
 
 
 ##Leader/Leecher Settings##
-As you probaly already noticed some scripts can be done with leader and leecher or even more leechers.  
+As you probaly already noticed some scripts can be done with leader and leecher or even more leechers.
+
+
+##Chicken Inventory Settings##
+
+##General Configuration##
+
+##Cubing,Gambling##
+
+##Attack Patterns##
+
+
+  
 
   
