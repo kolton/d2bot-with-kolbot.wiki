@@ -1,6 +1,6 @@
 ##Basic Start##
 
-Your Character config file can be found in \d2bs\kolbot\libs\  
+Your Character config file can be found in \d2bs\kolbot\libs\config\  
 To edit file use notepad++ 
 
 ![Notepad](http://strony.aster.pl/filipek/KOLBOT/notepad.jpg)  
