@@ -47,7 +47,9 @@ Next very important part of your settings is Chicken that prevents your characte
 - 1 = item is unlocked and will be dropped, stashed or sold.  
 - If you don't change the default values, the bot won't stash items.       
 
-
+##Pickit##
+All pickit files are stored in d2bs/kolbot/pickit/
+There are several files to choose, you can also create and add yor own or just edit standard files.
 ##General Configuration##
 
 ##Cubing Gambling##
