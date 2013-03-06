@@ -82,12 +82,24 @@ Now decide what you want to gamble and activate it.
 `//Config.GambleItems.push(522); // Ring` **DISABLED**  
   
 for more items check libs/NTItemAlias.dbl  
-Don't set stop gold amount to low if you use MiniShopBot can fail buy. 
+Don't set stop gold amount to low if you use MiniShopBot can fail buy.   
 Gambling can be used a Gambling System. More info about [Gambling System](link)  
 
   
 
 ##Cubing Config##
+All recipes are available in Templates/Cubing.txt  
+To enable script make it true.  
+`Config.Cubing =true; // Set to true to enable cubing.`  
+
+For example if u want to collect perfects skulls change 
+`//Config.Recipes.push([Recipe.Gem, 600]); // perfect skull`
+to  
+   
+`Config.Recipes.push([Recipe.Gem, 600]); // perfect skull`  
+
+All ingredients will be auto-picked, for classids check libs/NTItemAlias.dbl 
+
 
 ##Runeword Config##
 
