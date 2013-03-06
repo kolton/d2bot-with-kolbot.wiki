@@ -77,6 +77,11 @@ To enable script make it true.
 `Config.Gamble = true;`  
 You have to set amount of gold when your bot starts to gamble and when it should stop.  
 Your start amount of gold is stash and character.  
+Now decide what you want to gamble and activate it.  
+`Config.GambleItems.push(520); // Amulet` **ENABLED**  
+`//Config.GambleItems.push(522); // Ring` **DISABLED**  
+  
+for more items check libs/NTItemAlias.dbl  
 Don't set stop gold amount to low if you use MiniShopBot can fail buy. 
 Gambling can be used a Gambling System. More info about [Gambling System](link)  
 
