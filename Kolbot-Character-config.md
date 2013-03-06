@@ -72,6 +72,14 @@ Other option is to identify your drop at field.To activitate it just enable this
 `Config.FieldID = true; // Identify items in the field instead of going to town.` 
 
 ##Gambling Config##
+Gamble is a source of awesome items worth of tryin after lvl 88 (classic).  
+To enable script make it true.  
+`Config.Gamble = true;`  
+You have to set amount of gold when your bot starts to gamble and when it should stop.  
+Your start amount of gold is stash and character.  
+Don't set stop gold amount to low if you use MiniShopBot can lead to failed buy.  
+
+  
 
 ##Cubing Config##
 
