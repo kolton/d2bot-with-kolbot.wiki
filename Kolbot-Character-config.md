@@ -123,11 +123,29 @@ Keep lines follow pickit format and any given runeword is tested vs ALL lines so
 ##General Config##
 Here you can set if you want to invite to party, accept invitation or ignore and play alone.  
 `Config.PublicMode = 0; // 1 = invite, 2 = accept, 0 = disable. If Config.Leader is set, the bot will only accept invites from leader.`  
+  
 To blacklist hostile players so they don't get invited to party you have to enable script.  
 `Config.ShitList = true;`  
-  
+
+Default minimum time of game is set to 60 seconds. You can change it to what you want by changing number of seconds. The max game time is set to infinity, to force your bot to leave game after desired number of seconds changed 0 to what you like.
+example: to finish game after 2 minutes = 120 seconds  
+`Config.MaxGameTime = 120;`  
+Here you can also configure your ping settings in two ways
+example:  
+`Config.PingQuit = [{Ping: 600, Duration: 10}, {Ping: 1500, Duration: 0}];`  
+
+First condition is that bot will quit if your ping will be higher than 600 for 10 seconds, second condition is that will quit when ping is higher then 1500.  
+Rest of settings are self-explanatory   
 
 ##Shrine Scanner##
+Shrine Scanner scans for shrines while moving. Put the shrine types in order of priority (from highest to lowest). For a list of types, see d2bs\kolbot\sdk\Shrines.txt
+example:
+`Config.ScanShrines = [15,12,13,];`
+where  
+- 12 skill shrine  
+- 13 mana recharge shrine  
+- 15 experience shrine  
+
 
 ##MF Switch##
 
