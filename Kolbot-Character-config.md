@@ -166,9 +166,11 @@ Now you have some possibilities depending on what you want like chicken to town,
 ##DClone Config##
 
 ##Monster Skip Config#
-Here you can set what kind of monster you would like to skip. For example if you play classic cold sorceress, you have to skip all cold immunes.  
+Here you can set what kind of monster you would like to skip.  
+For example if you play classic cold sorceress, you have to skip all cold immunes.  
 example:  
 `Config.SkipImmune = ["cold"];`  
+You can also skip monsters with **"Aura"** and **"Enchant"**, with exactly similiar way like for **"Immune"**. 
  
 ##Attack Config##
 
