@@ -5,7 +5,7 @@ To edit file use notepad++
 
 ![Notepad](http://strony.aster.pl/filipek/KOLBOT/notepad.jpg)  
 
-**To set up everythink correctly  you need to understand two simple commands used to configure everything!**  
+**!!!NOTE: To set up everything correctly  you need to understand two simple commands used to configure!!!**  
 - first is **true** or **false** (case sensitive)  
 example  
 `Scripts.Coldcrow = false;` **DISABLED**  
