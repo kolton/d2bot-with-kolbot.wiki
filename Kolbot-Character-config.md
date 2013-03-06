@@ -5,6 +5,13 @@ To edit file use notepad++
 
 ![Notepad](http://strony.aster.pl/filipek/KOLBOT/notepad.jpg)  
 
+TO set up everythink correctly  you need to understand two simple commands used to configure.
+- first is **true** or **false** (case sensitive)  
+example  
+`Scripts.Coldcrow = false;` **DISABLED**  
+`Scripts.BoneAsh = true;` **ENABLED**  
+-   
+
 Config file contains already lot's of explanations, please read them carefuly.
 By default script **UserAddon.js** is enabled. It's for manual play.  
 - Allows you to see more information about items, NPCs and players by placing the cursor over them.  
