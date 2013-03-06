@@ -173,6 +173,9 @@ example:
 You can also skip monsters with **"Aura"** and **"Enchant"**, with exactly similiar way like for **"Immune"**. 
  
 ##Attack Config##
+Attack patterns depends on you build and type of character.   
+You can find some example settings in d2bs\kolbot\libs\config\Templates\Attacks.txt.  
+ 
 
 
   
