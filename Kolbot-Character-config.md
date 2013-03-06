@@ -99,7 +99,7 @@ Gambling can be used a Gambling System. More info about [Gambling System](link)
   
 
 ##Cubing Config##
-All recipes are available in Templates/Cubing.txt  
+All recipes are available in d2bs\kolbot\libs\config\Templates\Cubing.txt.    
 To enable script make it true.  
 `Config.Cubing =true; // Set to true to enable cubing.`  
 
@@ -109,13 +109,14 @@ to
    
 `Config.Recipes.push([Recipe.Gem, 600]); // perfect skull`  
 
-All ingredients will be auto-picked, for classids check libs/NTItemAlias.dbl 
+All ingredients will be auto-picked, for classids check d2bs\kolbot\libs\NTItemAlias.dbl 
 
 
 ##Runeword Config##
 To enable script make it true.  
 `Config.MakeRunewords = true; // Set to true to enable runeword making/rerolling`  
-All recipes are available in Templates/Runewords.txt.  
+  
+All recipes are available in d2bs\kolbot\libs\config\Templates\Runewords.txt.  
 **!!!NOTE!!! enhanced damage and enhanced defense on runewords are broken in the core right now**  
 Keep lines follow pickit format and any given runeword is tested vs ALL lines so you don't need to repeat them.  
 
