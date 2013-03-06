@@ -173,8 +173,11 @@ example:
 You can also skip monsters with **"Aura"** and **"Enchant"**, with exactly similiar way like for **"Immune"**. 
  
 ##Attack Config##
-Attack patterns depends on you build and type of character.   
+Attack patterns depends on your build and type of character.   
 You can find some example settings in d2bs\kolbot\libs\config\Templates\Attacks.txt.  
+If you would like to attack Unique/SuperUnique monsters first when clearing you have to change this script to true.  
+`Config.BossPriority = true;`  
+ 
  
 
 
