@@ -77,7 +77,8 @@ To enable script make it true.
 `Config.Gamble = true;`  
 You have to set amount of gold when your bot starts to gamble and when it should stop.  
 Your start amount of gold is stash and character.  
-Don't set stop gold amount to low if you use MiniShopBot can fail buy.  
+Don't set stop gold amount to low if you use MiniShopBot can fail buy. 
+Gambling can be used a Gambling System. More info about [Gambling System](link)  
 
   
 
