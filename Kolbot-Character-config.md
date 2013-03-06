@@ -138,13 +138,13 @@ First condition is that bot will quit if your ping will be higher than 600 for 1
 Rest of settings are self-explanatory   
 
 ##Shrine Scanner##
-Shrine Scanner scans for shrines while moving. Put the shrine types in order of priority (from highest to lowest). For a list of types, see d2bs\kolbot\sdk\Shrines.txt
-example:
+Shrine Scanner scans for shrines while moving. Put the shrine types in order of priority (from highest to lowest). For a list of types, see d2bs\kolbot\sdk\Shrines.txt  
+example:  
 `Config.ScanShrines = [15,12,13,];`
 where  
 - 12 skill shrine  
-- 13 mana recharge shrine  
-- 15 experience shrine  
+- 13 mana recharge shrine (end of **Config.ScanShrines** - lowest priority_  
+- 15 experience shrine  (begining of **Config.ScanShrines** - highest priority)
 
 
 ##MF Switch##
