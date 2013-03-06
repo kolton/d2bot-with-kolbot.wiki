@@ -102,6 +102,11 @@ All ingredients will be auto-picked, for classids check libs/NTItemAlias.dbl
 
 
 ##Runeword Config##
+To enable script make it true.  
+`Config.MakeRunewords = true; // Set to true to enable runeword making/rerolling`  
+All recipes are available in Templates/Runewords.txt.  
+**!!!NOTE!!! enhanced damage and enhanced defense on runewords are broken in the core right now**  
+Keep lines follow pickit format and any given runeword is tested vs ALL lines so you don't need to repeat them.  
 
 ##General Config##
 
