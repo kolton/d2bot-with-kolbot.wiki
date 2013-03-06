@@ -239,3 +239,5 @@ Multiple entries are separated by commas like so:
 
 `"ShopConfig": ["Shopper1", "Shopper2", "Shopper3", "Shopper4"],`  
 `"Leecher": ["Leech 1", "Leech 2", "Leech 3"]`
+
+***
