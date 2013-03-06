@@ -92,9 +92,9 @@ All recipes are available in Templates/Cubing.txt
 To enable script make it true.  
 `Config.Cubing =true; // Set to true to enable cubing.`  
 
-For example if u want to collect perfects skulls change 
+For example if u want to collect perfects skulls change   
 `//Config.Recipes.push([Recipe.Gem, 600]); // perfect skull`
-to  
+to    
    
 `Config.Recipes.push([Recipe.Gem, 600]); // perfect skull`  
 
