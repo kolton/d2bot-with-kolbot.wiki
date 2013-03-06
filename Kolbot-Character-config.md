@@ -123,6 +123,9 @@ Keep lines follow pickit format and any given runeword is tested vs ALL lines so
 ##General Config##
 Here you can set if you want to invite to party, accept invitation or ignore and play alone.  
 `Config.PublicMode = 0; // 1 = invite, 2 = accept, 0 = disable. If Config.Leader is set, the bot will only accept invites from leader.`  
+To blacklist hostile players so they don't get invited to party you have to enable script.  
+`Config.ShitList = true;`  
+  
 
 ##Shrine Scanner##
 
