@@ -70,6 +70,10 @@ Some info about pickit and it's compatibility
 
 ##Fastmod Config##
 
+##Anti-hostile Config##
+
+##DClone Config##
+
 
 ##Attack Patterns##
 
