@@ -5,12 +5,12 @@ To edit file use notepad++
 
 ![Notepad](http://strony.aster.pl/filipek/KOLBOT/notepad.jpg)  
 
-TO set up everythink correctly  you need to understand two simple commands used to configure.
+**T0 set up everythink correctly  you need to understand two simple commands used to configure.**  
 - first is **true** or **false** (case sensitive)  
 example  
 `Scripts.Coldcrow = false;` **DISABLED**  
 `Scripts.BoneAsh = true;` **ENABLED**  
-- second is to comment out something,to do it put **//** in front of that line  
+- second is to comment out something, to do it put  **//** in front of that line  
 example  
 `//Config.Recipes.push([Recipe.Gem, 560]); // perfect amethyst`  **DISABLED**    
 `Config.Recipes.push([Recipe.Gem, 565]); // perfect topaz`       **ENABLED**  
