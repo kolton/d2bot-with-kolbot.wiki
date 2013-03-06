@@ -50,7 +50,7 @@ Next very important part of your settings is Chicken that prevents your characte
 
 ##Pickit##
 All pickit files are stored in d2bs/kolbot/pickit/
-There are several files to choose, you can also create and add yor own or just edit standard files.
+There are several files to choose, you can also create and add your own or just edit these files.
 - classic.nip  
 - follower.nip  
 - gold.nip  
@@ -65,6 +65,11 @@ Link to some pickit that users want to share.
 Some info about pickit and it's compatibility
  
 ##Item Identification Settings##
+If you don't want to use Id Tome you can always try with Cain to id your items.  
+`Config.CainID.Enable = true; // Identify items at Cain`  
+
+Other option is to identify your drop at field.To activitate it just enable this script.  
+`Config.FieldID = true; // Identify items in the field instead of going to town.` 
 
 ##Gambling Config##
 
