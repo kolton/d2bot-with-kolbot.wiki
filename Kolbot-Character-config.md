@@ -177,6 +177,14 @@ Attack patterns depends on your build and type of character.
 You can find some example settings in d2bs\kolbot\libs\config\Templates\Attacks.txt.  
 If you would like to attack Unique/SuperUnique monsters first when clearing you have to change this script to true.  
 `Config.BossPriority = true;`  
+
+You can decide what kind of monster you want to attack by Clear.Type.  
+`Config.ClearType = 0xF;`  
+
+- 0xF = skip normal,  
+- 0x7 = champions/bosses,  
+- 0 = all  
+
  
  
 
