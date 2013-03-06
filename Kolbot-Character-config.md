@@ -33,8 +33,9 @@ For magic finding team (MF) you can use MF Leader/Helper [more info here](https:
   
 In **special script** section you can find additonal scripts with extra features like wp getter, gambling, questing, enchant etc. Take a closer look and check what you like.  
   
-##Potion Chicken Settings##
+##Town Potion Settings##
 Town and Potion settings are easy to figure out, just read carefuly notes.
+##Chicken##
 Next very important part of your settings is Chicken that prevents your character from death. Under  designated percent of life your player will exit game. Be careful lowest settings can be painful for your experience (XP) in hell, because chicken it's not always 100% safe due to many circumstances like poor servers,low life of character, etc.  
   
 ##Inventory##
@@ -74,8 +75,9 @@ Some info about pickit and it's compatibility
 
 ##DClone Config##
 
+##DClone Config#
 
-##Attack Patterns##
+##Attack Config##
 
 
   
