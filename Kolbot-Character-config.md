@@ -206,7 +206,7 @@ For example, disabling dodge for Mephisto script would look like this:
 
 Multiple properties can be changed like this:
 
-`Scripts.Mephisto = {Dodge: false, TownHP: 60, MFSwitchPercent: 25}`
+`Scripts.Mephisto = {Dodge: false, TownHP: 60, MFSwitchPercent: 25};`
 
 The changes will revert back when the script ends.
 
