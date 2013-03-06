@@ -10,13 +10,13 @@ TO set up everythink correctly  you need to understand two simple commands used 
 example  
 `Scripts.Coldcrow = false;` **DISABLED**  
 `Scripts.BoneAsh = true;` **ENABLED**  
-- second is to comment out something,to do it put // in front of that line  
+- second is to comment out something,to do it put **//** in front of that line  
 example  
 `//Config.Recipes.push([Recipe.Gem, 560]); // perfect amethyst`  **DISABLED**    
 `Config.Recipes.push([Recipe.Gem, 565]); // perfect topaz`       **ENABLED**  
  
 
-Config file contains already lot's of explanations, please read them carefuly.
+Character config file already contains lot's of explanations, please read them carefuly.  
 By default script **UserAddon.js** is enabled. It's for manual play.  
 - Allows you to see more information about items, NPCs and players by placing the cursor over them.  
 - Shows item level, items in sockets, classid, code and magic item prefix/suffix numbers.  
