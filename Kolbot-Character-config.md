@@ -192,7 +192,7 @@ You can decide what kind of monster you want to attack by Clear.Type.
 
 # Advanced options
 
-## Script-specific override  
+## Script-specific config override  
 Every option belonging to the Config object can be overridden for each individual script.  
 Format:  
 
