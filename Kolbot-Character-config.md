@@ -147,7 +147,6 @@ where
 - 15 experience shrine  (begining of **Config.ScanShrines** - highest priority)  
 
 ##MF Switch## not for classic  
-
 When you want to swap a weapon for MF you have to set on what Boss life % to switch weapons at. Set to 0 to disable. You have also to set a MF weapon slot.  
 
 ##Fastmod Config##
