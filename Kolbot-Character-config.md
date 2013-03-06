@@ -112,7 +112,7 @@ to
 All ingredients will be auto-picked, for classids check d2bs\kolbot\libs\NTItemAlias.dbl 
 
 
-##Runeword Config##
+##Runeword Config## not for classic
 To enable script make it true.  
 `Config.MakeRunewords = true; // Set to true to enable runeword making/rerolling`  
   
@@ -143,12 +143,11 @@ example:
 `Config.ScanShrines = [15,12,13,];`
 where  
 - 12 skill shrine  
-- 13 mana recharge shrine (end of **Config.ScanShrines** - lowest priority_  
-- 15 experience shrine  (begining of **Config.ScanShrines** - highest priority)
+- 13 mana recharge shrine (end of **Config.ScanShrines** - lowest priority)    
+- 15 experience shrine  (begining of **Config.ScanShrines** - highest priority)  
 
-
-##MF Switch##
-
+##MF Switch## not for classic
+When you want to swap a weapon for MF you have to set on what Boss life % to switch weapons at. Set to 0 to disable. You have also to set a MF weapon slot.  
 
 ##Fastmod Config##
 
