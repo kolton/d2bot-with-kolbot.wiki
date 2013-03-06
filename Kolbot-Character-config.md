@@ -158,7 +158,11 @@ to enable it set to 2
   
   
 ##Anti-hostile Config##
-
+In this section you can defend your bot against hostile players that want to kill you or ruin your game.  
+You enable script by setting to true.    
+`Config.AntiHostile = true; // Enable anti-hostile`  
+Now you have some possibilities depending on what you want like chicken to town, exit game or try to kill hostile player when spotted.  
+  
 ##DClone Config##
 
 ##Monster Skip Config#
