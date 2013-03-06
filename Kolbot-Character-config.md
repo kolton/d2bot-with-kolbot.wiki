@@ -51,10 +51,25 @@ Next very important part of your settings is Chicken that prevents your characte
 All pickit files are stored in d2bs/kolbot/pickit/
 There are several files to choose, you can also create and add yor own or just edit standard files.
 Link to some pickit that users want to share.
-Some info about pickit and it's compatibility 
-##General Configuration##
+Some info about pickit and it's compatibility
+ 
+##Item Identification Settings##
 
-##Cubing Gambling##
+##Gambling Config##
+
+##Cubing Config##
+
+##Runeword Config##
+
+##General Config##
+
+##Shrine Scanner##
+
+##MF Switch##
+
+
+##Fastmod Config##
+
 
 ##Attack Patterns##
 
