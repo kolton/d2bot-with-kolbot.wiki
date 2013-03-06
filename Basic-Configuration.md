@@ -33,7 +33,7 @@ If you Run D2Bot.exe for the first time please examine all settings
     
 ![Manager](http://strony.aster.pl/filipek/KOLBOT/Manager.jpg)  
   
-Now choose ADD button and fill all gaps.    
+Choose ADD button and fill all gaps.    
   
 ###Profile Editor###
 
@@ -87,15 +87,15 @@ Right Click Profile - and check what you can choose. :0
 
   
 ##Part 2 "Running your bot for the first time"##
-Now you just run your profile. Start your leader with D2BotLead.dbj as a entry script. Bot will login into your account and create game.
+Run your profile. Start your leader with D2BotLead.dbj as a entry script. Bot will login into your account and create game.
 
 ![Game](http://strony.aster.pl/filipek/KOLBOT/game.jpg)  
 
-Now you just follow messages on the screen. You need to push "Home" and "Space" to create your bot configuration file.  
+Now just follow messages on the screen. You need to push "Home" and "Space" to create your bot configuration file.  
 All configuration will be stored in \d2bs\kolbot\libs\config\nameofyourcharacter.characterclass.js  
 **Note:It's strongly recommended to use Notepad++ to edit files.**
 
-Now you must stop profile and edit your character config file.
+After you done stop profile and edit your character config file.
 [**Kolbot Character config**](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Character-config)
      
 
