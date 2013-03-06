@@ -190,10 +190,52 @@ You can decide what kind of monster you want to attack by Clear.Type.
 - 0x7 = champions/bosses,  
 - 0 = all  
 
- 
- 
+# Advanced options
 
+## Script-specific override  
+Every option belonging to the Config object can be overridden for each individual script.  
+Format:  
 
-  
+`Scripts.SomeScript = {changed_properties};`
 
-  
+`true` is replaced by an object containing the properties you wish to change.
+The properties are listed **without** "Config." in front of them.  
+For example, disabling dodge for Mephisto script would look like this:
+
+`Scripts.Mephisto = {Dodge: false};`
+
+Multiple properties can be changed like this:
+
+`Scripts.Mephisto = {Dodge: false, TownHP: 60, MFSwitchPercent: 25}`
+
+The changes will revert back when the script ends.
+
+## Character config filename options
+There's several ways to name a character config file.  List in order of priority (formats higher in the list will override lower ones):
+
+1. **Custom Config** (see below)
+2. **Class.Profile.js** - Profile matches D2Bot# profile. This makes it possible to assign different configs to the same character. Just make 2 profiles that use the same character and 2 character config in this format.  
+_Examples_: Paladin.MFer.js, Paladin.Rusher.js
+3. **Realm.Class.Charname.js** - This is used when botting on multiple realms with same character name.  
+_Examples_: Europe.Sorceress.MyChar.js, USEast.Sorceress.MyChar.js
+4. **Class.Charname.js** - This is the default format.  
+_Examples_: Sorceress.MyChar.js, Druid.Sorceress.MyOtherChar.js
+5. **Profile.js** - Similar to 1 but without Class prefix. This is used for generic characters where class doesn't matter (Follower, Wakka, AutoBaal etc.).  
+_Examples_: Follower1.js, Follower2.js
+
+## Custom Config
+Custom Config allows you to specify which profile(s) will use which config file.  
+You can do this by editing **_CustomConfig.js**  
+The format is:  
+
+`"Config_Filename_Without_Extension": ["array", "of", "profiles"]`
+
+This means we can make groups of profiles run from certain character configs. For example, ShopBot profiles don't need individual profiles, so we can do something like this:
+
+`"ShopConfig": ["Shopper1", "Shopper2", "Shopper3", "Shopper4"]`
+
+This will make all 4 profiles run off the same character config - ShopConfig.js  
+Multiple entries are separated by commas like so:    
+
+`"ShopConfig": ["Shopper1", "Shopper2", "Shopper3", "Shopper4"],`  
+`"Leecher": ["Leech 1", "Leech 2", "Leech 3"]`
