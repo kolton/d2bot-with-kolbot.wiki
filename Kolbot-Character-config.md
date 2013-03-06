@@ -75,7 +75,7 @@ Some info about pickit and it's compatibility
 
 ##DClone Config##
 
-##DClone Config#
+##Monster Skip Config#
 
 ##Attack Config##
 
