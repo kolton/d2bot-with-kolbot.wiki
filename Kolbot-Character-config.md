@@ -27,11 +27,11 @@ For magic finding team (MF) you can use MF Leader/Helper [more info here](https:
 `Config.Tristram.PortalLeech = true; // Set to true to open a portal for leechers.`  
 
   
- For leecher you skip to **leeching section** and   
+ For leecher you skip to **leeching section** and set  
 `Scripts.TristramLeech = true;`  
 
-  
-In **special script** section you can find additonal scripts with extra features like wp getter, gambling, questing, enchant etc. Take a closer look and check what you like.  
+##Special Scripts##  
+In **special scripts** section you can find additonal scripts with extra features like wp getter, gambling, questing, enchant etc. Take a closer look and check what you like.  
   
 ##Town Potion Settings##
 Town and Potion settings are easy to figure out, just read carefuly notes.
@@ -77,7 +77,7 @@ To enable script make it true.
 `Config.Gamble = true;`  
 You have to set amount of gold when your bot starts to gamble and when it should stop.  
 Your start amount of gold is stash and character.  
-Don't set stop gold amount to low if you use MiniShopBot can lead to failed buy.  
+Don't set stop gold amount to low if you use MiniShopBot can fail buy.  
 
   
 
