@@ -151,7 +151,12 @@ where
 When you want to swap a weapon for MF you have to set on what Boss life % to switch weapons at. Set to 0 to disable. You have also to set a MF weapon slot.  
 
 ##Fastmod Config##
-
+While warden is off it's safe to use fastmod or full packet casting. Using packet casting, it should technically cast as fast as possible by your connection, this means that fastmod would not affect you if you are using full packet casting.  
+Full packet casting removes animation form attacks and teleportations.  
+to enable it set to 2  
+`Config.PacketCasting = 2; // 0 = disable, 1 = packet teleport, 2 = full packet casting.`  
+  
+  
 ##Anti-hostile Config##
 
 ##DClone Config##
