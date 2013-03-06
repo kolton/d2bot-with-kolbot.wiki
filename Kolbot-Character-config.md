@@ -51,6 +51,16 @@ Next very important part of your settings is Chicken that prevents your characte
 ##Pickit##
 All pickit files are stored in d2bs/kolbot/pickit/
 There are several files to choose, you can also create and add yor own or just edit standard files.
+- classic.nip  
+- follower.nip  
+- gold.nip  
+- keyorg.nip  
+- kolton.nip  
+- LLD.nip  
+- pots.nip  
+- shopbot.nip  
+- test.nip  
+
 Link to some pickit that users want to share.
 Some info about pickit and it's compatibility
  
