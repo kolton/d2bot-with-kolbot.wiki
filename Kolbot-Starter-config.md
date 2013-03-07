@@ -16,7 +16,8 @@ Second part is very crucial and the most important. In this example we will set 
 `AnnounceGames: true, // Default value`  
 `AfterGameMessage: "One more game and i'm done", // Default message after a finished game. Can be an array of messages`  
 
-After these settings your starter for leader is already working. Here are some additional settings worth of seeing.  
+After these settings your starter for leader is already working. You can start your profile!  
+Here are some additional settings worth of seeing.  
 
 `SwitchKeyDelay: 0, // Seconds to wait before switching a used/banned key or after realm down`  
 `CrashDelay: 10, // Seconds to wait after a d2 window crash`  
@@ -28,7 +29,46 @@ After these settings your starter for leader is already working. Here are some a
 `PleaseWaitTimeout: 10, // Seconds to wait before cancelling the 'Please Wait...' screen`  
 `WaitInLineTimeout: 60, // Seconds to wait before cancelling the 'Waiting in Line...' screen`  
 `GameDoesNotExistTimeout: 30 // Seconds to wait before cancelling the 'Game does not exist.' screen`  
-  
+
+Here starts part for more advanced users when few profiles that are creating games join other channels and have seperate settings. You can also make a copy of **D2BotLead** and change only basic settings and add as  starter for other profile.  
+
+`var ChannelConfig = {  
+`/* Override default values for JoinChannel, FirstJoinMessage, AnnounceGames and AfterGameMessage per`  
+`profile`  
+`It's possible to override any number of these options (you don't have to put all of them)`  
+`**** DO NOT EDIT ANYTHING INSIDE THIS COMMENT BLOCK ***`  
+                 `Format:
+
+		"Profile Name": {
+			JoinChannel: "channel name", -OR- ["channel 1", "channel 2"],
+			FirstJoinMessage: "first message", -OR- ["join msg 1", "join msg 2"],
+			AnnounceGames: true,
+			AfterGameMessage: "message after a finished run" -OR- ["msg 1", msg 2"]
+		}
+
+		Multiple entries are separated by a comma
+
+		Examples:
+
+		"Profile 1": {
+			JoinChannel: "my channel",
+			FirstJoinMessage: ".login",
+			AnnounceGames: true,
+			AfterGameMessage: "follow my runs or die"
+		},
+		"Profile 2": {
+			JoinChannel: ["channel 1", "channel 2"],
+			FirstJoinMessage: [".login", "^login"],
+			AfterGameMessage: ["follow my runs or die", "seriously, you'll die"]
+		}
+	*/
+
+	// Add your lines here
+
+
+};
+
+   
 
 
 - **D2BotFollow,**  
