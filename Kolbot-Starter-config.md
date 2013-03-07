@@ -41,8 +41,8 @@ Here starts part for more advanced users when few profiles that are creating gam
 		`"Profile 2": {`  
 			`JoinChannel: ["channel 1", "channel 2"],`  
 			`FirstJoinMessage: [".login", "^login"],`  
-			`AfterGameMessage: ["follow my runs or die", "seriously, you'll die"]`  
-		`}`  
+			AfterGameMessage: ["follow my runs or die", "seriously, you'll die"]  
+		}  
 	*/  
 	// Add your lines here`    
 
