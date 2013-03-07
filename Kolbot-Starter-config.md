@@ -118,14 +118,12 @@ Here are some additional setting for more experienced users.
 
 
 - **D2BotChannel,** is used to join games from both channel announcements and friend list announcements. That means that you can use this starter when want to join games that are runned on other computer. 
+    
 
-
-     var StarterConfig = {
+  var StarterConfig = {
 	JoinChannel: "", // Name of the channel to join
 	FirstJoinMessage: "", // Message to say when first joining a channel, usually ".login"
 	ChatActionsDelay: 2, // Seconds to wait in lobby before entering a channel
-
-
   
 - **D2BotMap.**  
      
