@@ -138,7 +138,8 @@ Now we have to set what games we are seeking, for example **"Kolbot Baal-"**. If
 
 	SwitchKeyDelay: 0, // Seconds to wait before switching a used/banned key or after realm down 
 
-Then we have some settings that you don't have to change at all.  
+Then we have some settings that you don't have to change at all. Your D2BotChannel starter already works.  
+  
 
     CrashDelay: 60, // Seconds to wait after a d2 window crash
 	RealmDownDelay: 10, // Minutes to wait after getting Realm Down message
