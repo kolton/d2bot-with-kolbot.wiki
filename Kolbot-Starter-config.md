@@ -66,7 +66,7 @@ Now is some part less important and you shouldn't have to change here anything.
 	GameDoesNotExistTimeout: 30 // Seconds to wait before cancelling the 'Game does not exist.' screen
 
 Now goes the most important part. Here we set which profile of leecher follows leaders profile. in this example our leader is profile named **LeaderKolton** and we have two profiles of leechers **LeecherDentist** and **ANYLeecher**.  
- 
+![LEADER](http://strony.aster.pl/filipek/KOLBOT/Starter.jpg)   
 
 
  
