@@ -8,13 +8,13 @@
 `CharacterDifference: 99, // Character level difference. Set to false to disable character difference.`    
 `ChatActionsDelay: 2, // Seconds to wait in lobby before entering a channel`  
 
-Second part is very crucial and the most important. In this example we will set our channel to **"KOLBOT"** and our first message would be **"HELLO"** and our leader will announce his games and his last message after game is done will be **"One more game and i'm done"**.   
+Second part is very crucial and the most important. In this example we will set our channel to **"KOLBOT"** and our first message would be **"HELLO"** and our leader will announce his games and his last message after game is done will be **"One more game and I'm done"**.   
   
 `// ChannelConfig can override these options for individual profiles.`  
 `JoinChannel: "KOLBOT", // Default channel. Can be an array of channels - ["channel 1", "channel 2"]`
 `FirstJoinMessage: "HELLO", // Default join message. Can be an array of messages`  
 `AnnounceGames: true, // Default value`  
-`AfterGameMessage: "One more game and i'm done", // Default message after a finished game. Can be an array of messages`  
+`AfterGameMessage: "One more game and I'm done", // Default message after a finished game. Can be an array of messages`  
 
 After these settings your starter for leader is already working. You can start your profile!  
 Here are some additional settings worth of seeing.  
@@ -65,6 +65,8 @@ Now is some part less important and you shouldn't have to change here anything.
 	WaitInLineTimeout: 60, // Seconds to wait before cancelling the 'Waiting in Line...' screen
 	GameDoesNotExistTimeout: 30 // Seconds to wait before cancelling the 'Game does not exist.' screen
 
+Now goes the most important part. Here we set which profile of leecher follows leaders profile. in this example our leader is profile named **LeaderKolton** and we have two profiles of leechers **LeecherDentist** and **ANYLeecher**.  
+ 
 
 
  
