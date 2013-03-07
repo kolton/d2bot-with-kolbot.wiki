@@ -126,6 +126,16 @@ In this example we will join channel **"KOLBOT"** and our first message will be 
 `FirstJoinMessage: "I'm from other dimension", // Message to say when first joining a channel, usually ".login"`  
 `ChatActionsDelay: 2, // Seconds to wait in lobby before entering a channel`  
 
+
+Now we have to set what games we are searching for example **"Kolbot Baal-"**   
+
+// D2BotChannel settings
+	Games: ["Kolbot-Baal-"], // List of games to look for. Example: Games: ["some baal-", "chaos run-"],
+	Passwords: [""], // List of game passwords. Each array in Games array should have a matching element in Passwords. Use "" for blank pw.
+	JoinDelay: 5, // Seconds to wait between announcement and clicking join
+	FriendListQuery: 0, // Seconds between "/f l" retries. 0 = disable
+
+	SwitchKeyDelay: 0, // Seconds to wait before switching a used/banned key or after realm down 
   
 - **D2BotMap.**  
      
