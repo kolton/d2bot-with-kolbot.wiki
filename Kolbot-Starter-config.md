@@ -96,7 +96,7 @@ If u have several leechers joining only **one** leader you can make it simplier 
     var JoinSettings = {
 	"LeaderKolton": ["all"]   
  
-###           BE careful Profile names are CaSe SeNsItIvE    ###
+###!!!   !!!    !!!      BE careful Profile names are CaSe SeNsItIvE   !!!   !!!   !!! ###
 
 
 - **D2BotChannel,**  
