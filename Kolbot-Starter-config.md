@@ -148,6 +148,33 @@ Then we have some settings that you don't have to change at all.
 	PleaseWaitTimeout: 10, // Seconds to wait before cancelling the 'Please Wait...' screen
 	WaitInLineTimeout: 60, // Seconds to wait before cancelling the 'Waiting in Line...' screen
 	GameDoesNotExistTimeout: 5 // Seconds to wait before cancelling the 'Game does not exist.' screen 
+
+And now is part for advanced users.  
+
+    // Advanced config - you don't have to edit this unless you need some of the features provided
+var AdvancedConfig = {
+	/* Features: Override channel for each profile, Override join delay for each profile
+
+	* Format *:
+		"Profile Name": {JoinDelay: number_of_seconds}
+	or
+		"Profile Name": {JoinChannel: "channel name"}
+	or
+		"Profile Name": {JoinChannel: "channel name", JoinDelay: number_of_seconds}
+
+	* Example * (don't edit this - it's just an example):
+
+		"MyProfile1": {JoinDelay: 3},
+		"MyProfile2": {JoinChannel: "some channel"},
+		"MyProfile3": {JoinChannel: "some other channel", JoinDelay: 11}
+
+	*/
+
+	// Put your lines under this one. Multiple entries are separated by commas. No comma after the last one.
+
+	"Test": {JoinChannel: "op nnqry", JoinDelay: 3}
+};
+
 - **D2BotMap.**  
      
 
