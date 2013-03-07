@@ -1,5 +1,5 @@
 #####There are currently 4 starters for you to choose from:#####
-1.**D2BotLead** is the starter that you use to create games. It can announce games in channels when used for public runs. You have to set **D2BotLead** for your profile as a entry script. Now edit starter with notepad++. First part of starer is self-explanatory. Default settings are sufficient, no need to change anything here. 
+1. **D2BotLead** is the starter that you use to create games. It can announce games in channels when used for public runs. You have to set **D2BotLead** for your profile as a entry script. Now edit starter with notepad++. First part of starer is self-explanatory. Default settings are sufficient, no need to change anything here. 
   
 `MinGameTime: 120, // Minimum game length in seconds. If a game is ended too soon, the rest of the time is waited in the lobby`    
 `PingQuitDelay: 30, // Time in seconds to wait in lobby after quitting due to high ping`    
@@ -45,7 +45,7 @@ Here starts part for more advanced users when few profiles that are creating gam
 		}  
 	
 
-2.**D2BotFollow,** is used to join games between players on the **same computer**. You have to add this file as a starter to your profile which is a **leecher**. Now you have to edit this file with notepad++. In this example we will set channel to **"KOLBOT"** exactly the same like for **D2BotLead** and a message **"I'm a leecher"**. Now channel for leecher and leader are the same.  
+2. **D2BotFollow,** is used to join games between players on the **same computer**. You have to add this file as a starter to your profile which is a **leecher**. Now you have to edit this file with notepad++. In this example we will set channel to **"KOLBOT"** exactly the same like for **D2BotLead** and a message **"I'm a leecher"**. Now channel for leecher and leader are the same.  
   
 	`JoinChannel: "KOLBOT", // Name of the channel to join`  
         `FirstJoinMessage: "I'm leecher", // Message to say when first joining a channel, usually ".login"`
@@ -117,7 +117,7 @@ Here are some additional setting for more experienced users.
     };
 
 
-3.**D2BotChannel,** is used to join games from both channel announcements and friend list announcements. That means that you can use this starter when want to join games that are runned on other computer. 
+3. **D2BotChannel,** is used to join games from both channel announcements and friend list announcements. That means that you can use this starter when want to join games that are runned on other computer. 
 In this example we will join channel **"KOLBOT"** and our first message will be **"I'm from other dimension"**.  
     
      
@@ -176,7 +176,7 @@ And now is part for advanced users.
 	"Test": {JoinChannel: "op nnqry", JoinDelay: 3}
     };
 
-4.**D2BotMap.** is a starter for manual play, you don't have to set anything.You have to manually login to account and create or join game. It gives you with some improvements like:  
+4. **D2BotMap.** is a starter for manual play, you don't have to set anything.You have to manually login to account and create or join game. It gives you with some improvements like:  
 
 - reveals map  
 - It loads chicken/potion/fastmod from character config  
