@@ -68,7 +68,7 @@ Now is some part less important and you shouldn't have to change here anything.
 Now goes the most important part. Here we set which profile of leecher follows leaders profile. In this example our leader is profile named **LeaderKolton** and we have two profiles of leechers **LeecherDentist** and **ANYLeecher**.  
 ![LEADER](http://strony.aster.pl/filipek/KOLBOT/Starter.jpg)  
 
-Find these lines and focus on "Leader": ["Leecher"] at the bottom. Follow the guide we must change now Leader/leecher names of our profiles.  
+Find these lines and focus on "Leader": ["Leecher"] at the bottom. Follow the guide we must change now Leader/leechers names of our profiles.  
 
         /* Join game settings
 	Format: "leader's profile": ["leecher 1 profile", "leecher 2 profile", ...]
@@ -85,6 +85,10 @@ Find these lines and focus on "Leader": ["Leecher"] at the bottom. Follow the gu
     var JoinSettings = {
 	"Leader": ["Leecher"]   
 
+According to our exampe it should be like this:  
+ 
+  var JoinSettings = {
+	"LeaderKolton": ["LeecherDentist", "ANYLeecher"]   
 
  
 - **D2BotChannel,**  
