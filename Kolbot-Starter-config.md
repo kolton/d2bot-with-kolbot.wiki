@@ -184,7 +184,8 @@ And now is part for advanced users.
 
 ***
 
-4. **D2BotMap.** is a starter for manual play, you don't have to set anything.You have to manually login to account and create or join game. It gives you with some improvements like:  
+4.
+    **D2BotMap.** is a starter for manual play, you don't have to set anything.You have to manually login to account and create or join game. It gives you with some improvements like:  
 
 - reveals map  
 - It loads chicken/potion/fastmod from character config  
