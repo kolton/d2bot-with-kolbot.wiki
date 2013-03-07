@@ -65,8 +65,10 @@ Now is some part less important and you shouldn't have to change here anything.
 	WaitInLineTimeout: 60, // Seconds to wait before cancelling the 'Waiting in Line...' screen
 	GameDoesNotExistTimeout: 30 // Seconds to wait before cancelling the 'Game does not exist.' screen
 
-Now goes the most important part. Here we set which profile of leecher follows leaders profile. in this example our leader is profile named **LeaderKolton** and we have two profiles of leechers **LeecherDentist** and **ANYLeecher**.  
+Now goes the most important part. Here we set which profile of leecher follows leaders profile. In this example our leader is profile named **LeaderKolton** and we have two profiles of leechers **LeecherDentist** and **ANYLeecher**.  
 ![LEADER](http://strony.aster.pl/filipek/KOLBOT/Starter.jpg)  
+
+Find these lines and focus on "Leader": ["Leecher"] at the bottom. Follow the guide we must change now Leader/leecher names of our profiles.  
 
         /* Join game settings
 	Format: "leader's profile": ["leecher 1 profile", "leecher 2 profile", ...]
