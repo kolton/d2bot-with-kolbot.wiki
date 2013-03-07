@@ -45,13 +45,8 @@ Here starts part for more advanced users when few profiles that are creating gam
 		}  
 	
 
-  
-
-
-   
-
-
 - **D2BotFollow,**  
+
 - **D2BotChannel,**  
 - **D2BotMap.**  
      
