@@ -45,7 +45,8 @@ Here starts part for more advanced users when few profiles that are creating gam
 		}  
 	
 
-- **D2BotFollow,** is used to join games between players on the **same computer**. You have to add this file as a starter to your profile which is a **leecher**. Now you have to edit this file with notepad++.  
+- **D2BotFollow,** is used to join games between players on the **same computer**. You have to add this file as a starter to your profile which is a **leecher**. Now you have to edit this file with notepad++. In this example we will set channel to **"KOLBOT"** exactly the same like for **D2BotLead** and a message **"I'm a leecher"**  
+  
 
 
 	`JoinChannel: "KOLBOT", // Name of the channel to join`  
