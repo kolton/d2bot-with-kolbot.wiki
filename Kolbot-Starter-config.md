@@ -32,11 +32,11 @@ Here are some additional settings worth of seeing.
 
 Here starts part for more advanced users when few profiles that are creating games join other channels and have seperate settings. You can also make a copy of **D2BotLead** and change only basic settings and add as  starter for other profile.  
 
-                 `"Profile 1": {`      
-			`JoinChannel: "my channel",`   
-			`FirstJoinMessage: ".login",`  
-			`AnnounceGames: true,`    
-			`AfterGameMessage: "follow my runs or die"`  
+                 `"Profile 1": {      
+			JoinChannel: "my channel",   
+			FirstJoinMessage: ".login",  
+			AnnounceGames: true,    
+			AfterGameMessage: "follow my runs or die"  
 		},  
 		"Profile 2": {  
 			JoinChannel: ["channel 1", "channel 2"],  
