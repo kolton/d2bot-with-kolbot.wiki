@@ -137,7 +137,17 @@ Now we have to set what games we are seeking, for example **"Kolbot Baal-"**. If
 	FriendListQuery: 0, // Seconds between "/f l" retries. 0 = disable
 
 	SwitchKeyDelay: 0, // Seconds to wait before switching a used/banned key or after realm down 
-  
+
+Then we have some settings that you don't have to change at all.  
+
+    CrashDelay: 60, // Seconds to wait after a d2 window crash
+	RealmDownDelay: 10, // Minutes to wait after getting Realm Down message
+	UnableToConnectDelay: 5, // Minutes to wait after Unable To Connect message
+	CDKeyInUseDelay: 5, // Minutes to wait before connecting again if CD-Key is in use. SwitchKeys overrides this!
+	ConnectingTimeout: 20, // Seconds to wait before cancelling the 'Connecting...' screen
+	PleaseWaitTimeout: 10, // Seconds to wait before cancelling the 'Please Wait...' screen
+	WaitInLineTimeout: 60, // Seconds to wait before cancelling the 'Waiting in Line...' screen
+	GameDoesNotExistTimeout: 5 // Seconds to wait before cancelling the 'Game does not exist.' screen 
 - **D2BotMap.**  
      
 
