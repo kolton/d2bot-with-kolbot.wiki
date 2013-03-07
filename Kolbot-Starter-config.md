@@ -46,7 +46,7 @@ Here starts part for more advanced users when few profiles that are creating gam
 	*/  
 	// Add your lines here    
 
-`};`  
+  
 
 
    
