@@ -47,6 +47,23 @@ Here starts part for more advanced users when few profiles that are creating gam
 
 - **D2BotFollow,** is used to join games between players on the **same computer**. You have to add this file as a starter to your profile which is a **leecher**. Now you have to edit this file with notepad++.
 
+var StarterConfig = {
+	JoinChannel: "KOLBOT", // Name of the channel to join
+	FirstJoinMessage: "I'm leecher", // Message to say when first joining a channel, usually ".login"
+	ChatActionsDelay: 2, // Seconds to wait in lobby before entering a channel
+
+	JoinRetryDelay: 15, // Time in seconds to wait before next join attempt
+	SwitchKeyDelay: 0, // Seconds to wait before switching a used/banned key or after realm down
+
+	CrashDelay: 0, // Seconds to wait after a d2 window crash
+	RealmDownDelay: 3, // Minutes to wait after getting Realm Down message
+	UnableToConnectDelay: 5, // Minutes to wait after Unable To Connect message
+	CDKeyInUseDelay: 5, // Minutes to wait before connecting again if CD-Key is in use. SwitchKeys overrides this!
+	ConnectingTimeout: 20, // Seconds to wait before cancelling the 'Connecting...' screen
+	PleaseWaitTimeout: 30, // Seconds to wait before cancelling the 'Please Wait...' screen
+	WaitInLineTimeout: 60, // Seconds to wait before cancelling the 'Waiting in Line...' screen
+	GameDoesNotExistTimeout: 30 // Seconds to wait before cancelling the 'Game does not exist.' screen
+};
  
 - **D2BotChannel,**  
 - **D2BotMap.**  
