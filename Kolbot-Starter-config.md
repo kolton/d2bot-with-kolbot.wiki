@@ -90,7 +90,15 @@ According to our exampe it should be like this:
     var JoinSettings = {
 	"LeaderKolton": ["LeecherDentist", "ANYLeecher"]   
 
+
+If u have several leechers joining only **one** leader you can make it simplier like that:
+
+    var JoinSettings = {
+	"LeaderKolton": ["all"]   
  
+ ###           BE careful Profile names are CaSe SeNsItIvE    ###
+
+
 - **D2BotChannel,**  
 - **D2BotMap.**  
      
