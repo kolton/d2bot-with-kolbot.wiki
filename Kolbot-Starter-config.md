@@ -32,26 +32,7 @@ Here are some additional settings worth of seeing.
 
 Here starts part for more advanced users when few profiles that are creating games join other channels and have seperate settings. You can also make a copy of **D2BotLead** and change only basic settings and add as  starter for other profile.  
 
-`var ChannelConfig = {
-	/* Override default values for JoinChannel, FirstJoinMessage, AnnounceGames and AfterGameMessage per profile
-		It's possible to override any number of these options (you don't have to put all of them)
-
-		**** DO NOT EDIT ANYTHING INSIDE THIS COMMENT BLOCK ***
-
-		Format:
-
-		"Profile Name": {
-			JoinChannel: "channel name", -OR- ["channel 1", "channel 2"],
-			FirstJoinMessage: "first message", -OR- ["join msg 1", "join msg 2"],
-			AnnounceGames: true,
-			AfterGameMessage: "message after a finished run" -OR- ["msg 1", msg 2"]
-		}
-
-		Multiple entries are separated by a comma
-
-		Examples:
-
-		"Profile 1": {
+`               "Profile 1": {
 			JoinChannel: "my channel",
 			FirstJoinMessage: ".login",
 			AnnounceGames: true,
