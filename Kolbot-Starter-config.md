@@ -127,9 +127,10 @@ In this example we will join channel **"KOLBOT"** and our first message will be 
 `ChatActionsDelay: 2, // Seconds to wait in lobby before entering a channel`  
 
 
-Now we have to set what games we are searching for example **"Kolbot Baal-"**   
+Now we have to set what games we are seeking, for example **"Kolbot Baal-"**. If games have password we need to supply it if not please leave it blank.  
+    
 
-// D2BotChannel settings
+    // D2BotChannel settings
 	Games: ["Kolbot-Baal-"], // List of games to look for. Example: Games: ["some baal-", "chaos run-"],
 	Passwords: [""], // List of game passwords. Each array in Games array should have a matching element in Passwords. Use "" for blank pw.
 	JoinDelay: 5, // Seconds to wait between announcement and clicking join
