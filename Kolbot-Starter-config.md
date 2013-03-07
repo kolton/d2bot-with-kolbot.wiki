@@ -176,7 +176,15 @@ And now is part for advanced users.
 	"Test": {JoinChannel: "op nnqry", JoinDelay: 3}
     };
 
-- **D2BotMap.**  
+- **D2BotMap.** is a starter for manual play with some improvements like:
+- reveals map  
+- It loads chicken/potion/fastmod from character config  
+- with numpad key 0 - goes to next area  
+- with numpad key 1 - goes to previous area  
+- with numpad key 2 - goes to wp and grab it (if possible)    
+- with numpad key 3 - goes to boss from quest(if possible)  
+- shows lines to exits 
+  
      
 
 
