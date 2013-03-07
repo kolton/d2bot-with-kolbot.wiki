@@ -66,7 +66,22 @@ Now is some part less important and you shouldn't have to change here anything.
 	GameDoesNotExistTimeout: 30 // Seconds to wait before cancelling the 'Game does not exist.' screen
 
 Now goes the most important part. Here we set which profile of leecher follows leaders profile. in this example our leader is profile named **LeaderKolton** and we have two profiles of leechers **LeecherDentist** and **ANYLeecher**.  
-![LEADER](http://strony.aster.pl/filipek/KOLBOT/Starter.jpg)   
+![LEADER](http://strony.aster.pl/filipek/KOLBOT/Starter.jpg)  
+
+/* Join game settings
+	Format: "leader's profile": ["leecher 1 profile", "leecher 2 profile", ...]
+	If you want everyone to join the same leader, use "leader's profile": ["all"]
+	NOTE: Use PROFILE names (profile matches window title), NOT character/account names
+	leader:leecher groups need to be divided by a comma
+	example:
+		var JoinSettings = {
+			"lead1": ["follow1", "follow2"],
+			"lead2": ["follow3", "follow4"]
+		};
+*/
+
+var JoinSettings = {
+	"Leader": ["Leecher"]   
 
 
  
