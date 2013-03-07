@@ -122,7 +122,8 @@ Here are some additional setting for more experienced users.
 
 ***
 
-3. **D2BotChannel,** is used to join games from both channel announcements and friend list announcements. That means that you can use this starter when want to join games that are runned on other computer. 
+3. 
+**D2BotChannel,** is used to join games from both channel announcements and friend list announcements. That means that you can use this starter when want to join games that are runned on other computer. 
 In this example we will join channel **"KOLBOT"** and our first message will be **"I'm from other dimension"**.  
     
      
