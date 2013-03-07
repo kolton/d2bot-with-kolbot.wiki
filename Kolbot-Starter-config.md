@@ -152,7 +152,7 @@ Then we have some settings that you don't have to change at all.
 And now is part for advanced users.  
 
     // Advanced config - you don't have to edit this unless you need some of the features provided
-var AdvancedConfig = {
+    var AdvancedConfig = {
 	/* Features: Override channel for each profile, Override join delay for each profile
 
 	* Format *:
@@ -173,7 +173,7 @@ var AdvancedConfig = {
 	// Put your lines under this one. Multiple entries are separated by commas. No comma after the last one.
 
 	"Test": {JoinChannel: "op nnqry", JoinDelay: 3}
-};
+    };
 
 - **D2BotMap.**  
      
