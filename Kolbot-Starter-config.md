@@ -78,9 +78,9 @@ Now goes the most important part. Here we set which profile of leecher follows l
 			"lead1": ["follow1", "follow2"],
 			"lead2": ["follow3", "follow4"]
 		};
-*/
+    */
 
-var JoinSettings = {
+    var JoinSettings = {
 	"Leader": ["Leecher"]   
 
 
