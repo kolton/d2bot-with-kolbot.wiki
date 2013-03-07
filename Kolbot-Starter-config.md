@@ -121,10 +121,10 @@ Here are some additional setting for more experienced users.
     
 
       
-    `var StarterConfig = {
-	JoinChannel: "", // Name of the channel to join
-	FirstJoinMessage: "", // Message to say when first joining a channel, usually ".login"
-	ChatActionsDelay: 2, // Seconds to wait in lobby before entering a channel`  
+    `var StarterConfig = {`  
+`JoinChannel: "", // Name of the channel to join`  
+`FirstJoinMessage: "", // Message to say when first joining a channel, usually ".login"`  
+`ChatActionsDelay: 2, // Seconds to wait in lobby before entering a channel`  
 
   
 - **D2BotMap.**  
