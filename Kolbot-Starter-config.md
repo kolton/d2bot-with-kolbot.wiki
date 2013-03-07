@@ -15,6 +15,19 @@ Second part is very crucial and the most important. In this example we will set 
 `FirstJoinMessage: "HELLO", // Default join message. Can be an array of messages`  
 `AnnounceGames: true, // Default value`  
 `AfterGameMessage: "One more game and i'm done", // Default message after a finished game. Can be an array of messages`  
+
+After these settings your starter for leader is already working. Here are some additional settings worth of seeing.  
+
+`SwitchKeyDelay: 0, // Seconds to wait before switching a used/banned key or after realm down`  
+`CrashDelay: 10, // Seconds to wait after a d2 window crash`  
+`FTJDelay: 60, // Seconds to wait after failing to create a game`  
+`RealmDownDelay: 3, // Minutes to wait after getting Realm Down message`  
+`UnableToConnectDelay: 5, // Minutes to wait after Unable To Connect message`  
+`CDKeyInUseDelay: 5, // Minutes to wait before connecting again if CD-Key is in use.`  
+`ConnectingTimeout: 20, // Seconds to wait before cancelling the 'Connecting...' screen`  
+`PleaseWaitTimeout: 10, // Seconds to wait before cancelling the 'Please Wait...' screen`  
+`WaitInLineTimeout: 60, // Seconds to wait before cancelling the 'Waiting in Line...' screen`  
+`GameDoesNotExistTimeout: 30 // Seconds to wait before cancelling the 'Game does not exist.' screen`  
   
 
 
