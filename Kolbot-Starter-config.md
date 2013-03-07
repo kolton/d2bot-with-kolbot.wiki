@@ -8,11 +8,11 @@
 `CharacterDifference: 99, // Character level difference. Set to false to disable character difference.`    
 `ChatActionsDelay: 2, // Seconds to wait in lobby before entering a channel`  
 
-Second part is very crucial and the most important.  
+Second part is very crucial and the most important. In this example we will set our channel to **"KOLBOT"** and our first message would be **"HELLO"** and our leader will announce his games and his last message after game is done will be **"One more game and i'm done"**.   
   
 `// ChannelConfig can override these options for individual profiles.`  
 `JoinChannel: "KOLBOT", // Default channel. Can be an array of channels - ["channel 1", "channel 2"]`
-`FirstJoinMessage: "HELO", // Default join message. Can be an array of messages`  
+`FirstJoinMessage: "HELLO", // Default join message. Can be an array of messages`  
 `AnnounceGames: true, // Default value`  
 `AfterGameMessage: "One more game and i'm done", // Default message after a finished game. Can be an array of messages`  
   
