@@ -87,7 +87,7 @@ Find these lines and focus on "Leader": ["Leecher"] at the bottom. Follow the gu
 
 According to our exampe it should be like this:  
  
-  var JoinSettings = {
+    var JoinSettings = {
 	"LeaderKolton": ["LeecherDentist", "ANYLeecher"]   
 
  
