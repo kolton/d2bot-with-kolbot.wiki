@@ -127,7 +127,7 @@ In this example we will join channel **"KOLBOT"** and our first message will be 
 `ChatActionsDelay: 2, // Seconds to wait in lobby before entering a channel`  
 
 
-Now we have to set what games we are seeking, for example **"Kolbot Baal-"**. If games have password we need to supply it if not please leave it blank.  
+Now we have to set what games we are seeking, for example **"Kolbot Baal-"**. If games have password we need to supply it if not please leave it blank. To use friend list you need to set a delay between retries in seconds, to disable it set to "0". 
     
 
     // D2BotChannel settings
