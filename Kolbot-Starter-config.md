@@ -114,7 +114,7 @@ Here are some additional setting for more experienced users.
 	*/
 
 	// Put your lines under this one. Multiple entries are separated by commas. No comma after the last one.
-};
+    };
 
 
 - **D2BotChannel,**  
