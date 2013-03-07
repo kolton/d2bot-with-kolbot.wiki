@@ -102,7 +102,7 @@ Now your basic settings are done and your Followers will join your Leader. You c
 Here are some additional setting for more experienced users.  
 
     // Advanced config - you don't have to edit this unless you need some of the features provided
-var AdvancedConfig = {
+    var AdvancedConfig = {
 	/* Features: Override join delay for each profile
 
 	* Format *:
