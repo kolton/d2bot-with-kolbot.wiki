@@ -45,8 +45,9 @@ Here starts part for more advanced users when few profiles that are creating gam
 		}  
 	
 
-- **D2BotFollow,**  
-D2BotFollow is used to join games between players on the **same computer**. You have to add this file as a starter to your profile which is a **leecher**. 
+- **D2BotFollow,** is used to join games between players on the **same computer**. You have to add this file as a starter to your profile which is a **leecher**. Now you have to edit this file with notepad++.
+
+ 
 - **D2BotChannel,**  
 - **D2BotMap.**  
      
