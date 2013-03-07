@@ -98,6 +98,24 @@ If u have several leechers joining only **one** leader you can make it simplier 
  
 ###!!!   !!!    !!!      BE careful Profile names are CaSe SeNsItIvE   !!!   !!!   !!! ###
 
+Now your basic settings are done and your Followers will join your Leader. You can start your bot.
+Here are some additional setting for more experienced users.  
+
+    // Advanced config - you don't have to edit this unless you need some of the features provided
+var AdvancedConfig = {
+	/* Features: Override join delay for each profile
+
+	* Format *:
+		"Profile Name": {JoinDelay: number_of_seconds}
+
+	* Example * (don't edit this - it's just an example):
+		"MyProfile1": {JoinDelay: 3},
+		"MyProfile2": {JoinDelay: 6}
+	*/
+
+	// Put your lines under this one. Multiple entries are separated by commas. No comma after the last one.
+};
+
 
 - **D2BotChannel,**  
 - **D2BotMap.**  
