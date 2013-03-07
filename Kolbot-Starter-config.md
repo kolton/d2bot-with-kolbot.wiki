@@ -30,7 +30,7 @@ Here are some additional settings worth of seeing.
 `WaitInLineTimeout: 60, // Seconds to wait before cancelling the 'Waiting in Line...' screen`  
 `GameDoesNotExistTimeout: 30 // Seconds to wait before cancelling the 'Game does not exist.' screen`  
 
-Here starts part for more advanced users when few profiles that are creating games join other channels and have seperate settings. You can also make a copy of **D2BotLead** and change only basic settings and add as  starter for other profile.  
+Here starts part for more advanced users when few profiles that are creating games join other channels and have seperate settings. You can also make a copy of **D2BotLead** and change only basic settings and add as  starter for other profile. **It's not obligatory!**    
 
                  "Profile 1": {      
 			JoinChannel: "my channel",   
