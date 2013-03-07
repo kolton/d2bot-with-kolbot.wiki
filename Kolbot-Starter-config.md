@@ -119,6 +119,8 @@ Here are some additional setting for more experienced users.
     };
 
 
+***
+
 3. **D2BotChannel,** is used to join games from both channel announcements and friend list announcements. That means that you can use this starter when want to join games that are runned on other computer. 
 In this example we will join channel **"KOLBOT"** and our first message will be **"I'm from other dimension"**.  
     
@@ -177,6 +179,8 @@ And now is part for advanced users.
 
 	"Test": {JoinChannel: "op nnqry", JoinDelay: 3}
     };
+
+***
 
 4. **D2BotMap.** is a starter for manual play, you don't have to set anything.You have to manually login to account and create or join game. It gives you with some improvements like:  
 
