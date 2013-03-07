@@ -1,5 +1,5 @@
 ####There are currently 4 starters for you to choose from:####
-1. *D2BotLead* is the starter that you use to create games. It can announce games in channels when used for public runs. You have to set **D2BotLead** for your profile as a entry script. Now edit starter with notepad++. First part of starer is self-explanatory. Default settings are sufficient, no need to change anything here. 
+1. ***D2BotLead*** is the starter that you use to create games. It can announce games in channels when used for public runs. You have to set **D2BotLead** for your profile as a entry script. Now edit starter with notepad++. First part of starer is self-explanatory. Default settings are sufficient, no need to change anything here. 
   
 `MinGameTime: 120, // Minimum game length in seconds. If a game is ended too soon, the rest of the time is waited in the lobby`    
 `PingQuitDelay: 30, // Time in seconds to wait in lobby after quitting due to high ping`    
