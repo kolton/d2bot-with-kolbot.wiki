@@ -1,34 +1,36 @@
 ####There are currently 4 starters for you to choose from:####
-1. **D2BotLead** is the starter that you use to create games. It can announce games in channels when used for public runs. You have to set **D2BotLead** for your profile as a entry script. Now edit starter with notepad++. First part of starer is self-explanatory. Default settings are sufficient, no need to change anything here. 
-  
-`MinGameTime: 120, // Minimum game length in seconds. If a game is ended too soon, the rest of the time is waited in the lobby`    
-`PingQuitDelay: 30, // Time in seconds to wait in lobby after quitting due to high ping`    
-`CreateGameDelay: 2, // Seconds to wait before creating a new game`  
-`ResetCount: 999, // Reset game count back to 1 every X games.`    
-`CharacterDifference: 99, // Character level difference. Set to false to disable character difference.`    
-`ChatActionsDelay: 2, // Seconds to wait in lobby before entering a channel`  
+1. **D2BotLead** is the starter that you use to create games. It can announce games in channels when used for public runs. You have to set **D2BotLead** for your profile as a entry script. Now edit starter with notepad++. First part of starer is self-explanatory. Default settings are sufficient, no need to change anything here.    
+
+        var StarterConfig = {
+        MinGameTime: 120, // Minimum game length in seconds. If a game is ended too soon, the rest of the time is waited in the lobby
+        PingQuitDelay: 30, // Time in seconds to wait in lobby after quitting due to high ping
+        CreateGameDelay: 10, // Seconds to wait before creating a new game
+        ResetCount: 999, // Reset game count back to 1 every X games.
+        CharacterDifference: 99, // Character level difference. Set to false to disable character difference.
+        ChatActionsDelay: 2, // Seconds to wait in lobby before entering a channel
+ 
 
 Second part is very crucial and the most important. In this example we will set our channel to **"KOLBOT"** and our first message would be **"HELLO"** and our leader will announce his games and his last message after game is done will be **"One more game and I'm done"**.   
   
-`// ChannelConfig can override these options for individual profiles.`  
-`JoinChannel: "KOLBOT", // Default channel. Can be an array of channels - ["channel 1", "channel 2"]`
-`FirstJoinMessage: "HELLO", // Default join message. Can be an array of messages`  
-`AnnounceGames: true, // Default value`  
-`AfterGameMessage: "One more game and I'm done", // Default message after a finished game. Can be an array of messages`  
+    // ChannelConfig can override these options for individual profiles.  
+    JoinChannel: "KOLBOT", // Default channel. Can be an array of channels - ["channel 1", "channel 2"]
+    FirstJoinMessage: "HELLO", // Default join message. Can be an array of messages  
+    AnnounceGames: true, // Default value  
+    AfterGameMessage: "One more game and I'm done", // Default message after a finished game. Can be an array of messages  
 
 After these settings your starter for leader is already working. You can start your profile!  
 Here are some additional settings worth of seeing.  
 
-`SwitchKeyDelay: 0, // Seconds to wait before switching a used/banned key or after realm down`  
-`CrashDelay: 10, // Seconds to wait after a d2 window crash`  
-`FTJDelay: 60, // Seconds to wait after failing to create a game`  
-`RealmDownDelay: 3, // Minutes to wait after getting Realm Down message`  
-`UnableToConnectDelay: 5, // Minutes to wait after Unable To Connect message`  
-`CDKeyInUseDelay: 5, // Minutes to wait before connecting again if CD-Key is in use.`  
-`ConnectingTimeout: 20, // Seconds to wait before cancelling the 'Connecting...' screen`  
-`PleaseWaitTimeout: 10, // Seconds to wait before cancelling the 'Please Wait...' screen`  
-`WaitInLineTimeout: 60, // Seconds to wait before cancelling the 'Waiting in Line...' screen`  
-`GameDoesNotExistTimeout: 30 // Seconds to wait before cancelling the 'Game does not exist.' screen`  
+    SwitchKeyDelay: 0, // Seconds to wait before switching a used/banned key or after realm down  
+    CrashDelay: 10, // Seconds to wait after a d2 window crash  
+    FTJDelay: 60, // Seconds to wait after failing to create a game  
+    RealmDownDelay: 3, // Minutes to wait after getting Realm Down message  
+    UnableToConnectDelay: 5, // Minutes to wait after Unable To Connect message  
+    CDKeyInUseDelay: 5, // Minutes to wait before connecting again if CD-Key is in use.  
+    ConnectingTimeout: 20, // Seconds to wait before cancelling the 'Connecting...' screen  
+    PleaseWaitTimeout: 10, // Seconds to wait before cancelling the 'Please Wait...' screen  
+    WaitInLineTimeout: 60, // Seconds to wait before cancelling the 'Waiting in Line...' screen  
+    GameDoesNotExistTimeout: 30 // Seconds to wait before cancelling the 'Game does not exist.' screen  
 
 Here starts part for more advanced users when few profiles that are creating games join other channels and have seperate settings. You can also make a copy of **D2BotLead** and change only basic settings and add as  starter for other profile. **It's not obligatory!**    
 
@@ -125,12 +127,12 @@ Here are some additional setting for more experienced users.
 3.
     **D2BotChannel,** is used to join games from both channel announcements and friend list announcements. That means that you can use this starter when want to join games that are runned on other computer. 
 In this example we will join channel **"KOLBOT"** and our first message will be **"I'm from other dimension"**.  
-    
-     
-    `var StarterConfig = {`  
-`JoinChannel: "KOLBOT", // Name of the channel to join`  
-`FirstJoinMessage: "I'm from other dimension", // Message to say when first joining a channel, usually ".login"`  
-`ChatActionsDelay: 2, // Seconds to wait in lobby before entering a channel`  
+
+  
+    var StarterConfig = {  
+    JoinChannel: "KOLBOT", // Name of the channel to join  
+    FirstJoinMessage: "I'm from other dimension", // Message to say when first joining a channel, usually ".login"  
+    ChatActionsDelay: 2, // Seconds to wait in lobby before entering a channel  
 
 
 Now we have to set what games we are seeking, for example **"Kolbot Baal-"**. If games have password we need to supply it if not please leave it blank. To use friend list you need to set a delay between retries in seconds, to disable it set to "0". 
