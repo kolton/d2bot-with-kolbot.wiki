@@ -187,15 +187,20 @@ And now is part for advanced users.
 ***
 
 4.
-    **D2BotMap.** is a starter for manual play, you don't have to set anything.You have to manually login to account and create or join game. It gives you with some improvements like:  
+    **D2BotMap.** is a starter for manual play, you don't have to set anything.You have to manually login to account and create or join game. It gives you some improvements like:  
 
-- reveals map  
+- It reveals map  
 - It loads chicken/potion/fastmod from character config  
+- shows ping  
+- shows game time  
+- displays IP
 - with numpad key 0 - goes to next area  
 - with numpad key 1 - goes to previous area  
 - with numpad key 2 - goes to wp and grab it (if possible)    
 - with numpad key 3 - goes to boss from quest(if possible)  
-- shows lines to exits 
+- with numpad key 7 - disables monsters  
+- with numpad key 8 - disables vectors  
+ 
 
 ![D2BotMap.jpg](http://strony.aster.pl/filipek/KOLBOT/D2BotMap.jpg)   
      
