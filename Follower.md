@@ -14,21 +14,24 @@ For Followers use D2BotFollow starter to join games. Wehn your ledaer ceates gam
 - c - get corpse  
 - p - pick items    
 - s - toggle stop  
-- <charname> s - toggle stop <charname>  
-2. Attack:
-*	a - attack toggle for all
-*	<charname> a - attack toggle for <charname>
-*	aon - attack on for all
-*	<charname> aon - attack on for <charname>
-*	aoff - attack off for all
-*	<charname> aoff - attack off for <charname>
-* Teleport: *** characters without teleport skill will ignore tele command ***
-*	tele - toggle teleport for all
-*	<charname> tele - toggle teleport for <charname>
-*	tele on - teleport on for all
-*	<charname> tele on -  teleport on for <charname>
-*	tele off - teleport off for all
-*	<charname> tele off - teleport off for <charname>
+- <charname> s - toggle stop <charname>
+
+2. Attack:  
+
+- a - attack toggle for all  
+- <charname> a - attack toggle for <charname>  
+- aon - attack on for all  
+- <charname> aon - attack on for <charname>  
+- aoff - attack off for all  
+- <charname> aoff - attack off for <charname>  
+
+3. Teleport: *** characters without teleport skill will ignore tele command ***  
+- tele - toggle teleport for all  
+- <charname> tele - toggle teleport for <charname>  
+- tele on - teleport on for all  
+- <charname> tele on -  teleport on for <charname>  
+- tele off - teleport off for all  
+- <charname> tele off - teleport off for <charname>  
 * Skills: *** refer to skills.txt ***
 *	all skill <skillid> - change skill for all. refer to skills.txt
 *	<charname> skill <skillid> - change skill for <charname>
