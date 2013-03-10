@@ -201,7 +201,10 @@ And now is part for advanced users.
 - with numpad key 3 - goes to boss from quest (if possible)  
 - with numpad key 7 - disables monsters  
 - with numpad key 8 - disables vectors  
+
+**To see all properly change resolution to 800x600 in game settings!!**
  
+
 
 ![D2BotMap.jpg](http://strony.aster.pl/filipek/KOLBOT/D2BotMap.jpg)   
      
