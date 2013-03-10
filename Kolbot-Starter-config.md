@@ -196,7 +196,8 @@ And now is part for advanced users.
 - with numpad key 2 - goes to wp and grab it (if possible)    
 - with numpad key 3 - goes to boss from quest(if possible)  
 - shows lines to exits 
-  
+
+![D2BotMap.jpg](http://strony.aster.pl/filipek/KOLBOT/D2BotMap.jpg)   
      
 
 
