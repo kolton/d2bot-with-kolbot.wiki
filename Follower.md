@@ -42,17 +42,17 @@ For Followers use D2BotFollow starter to join games. Wehn your ledaer ceates gam
 - **<charname> skill <skillid>** - change skill for <charname>  
 - **<class> skill <skillid>** - change skill for all characters of certain class *** any part of class name will do *** for example: "sorc skill 36", "zon skill 0", "din skill 106"  
 
-###Auras: *** refer to skills.txt ***###  
+###Auras: *** refer to skills.txt ***###
 
 - **all aura <skillid>** - change aura for all paladins  
 - **<charname> aura <skillid>** - change aura for <charname>  
 
-###Town:###  
+###Town:###
 
 - **a2-5** - move to appropriate act (after quest) !NOTE: Disable 'no sound' or game will crash!  
 - **talk <npc name>** - talk to a npc in town  
 
-###Misc.###  
+###Misc.###
 
 - **cow** - enter red cow portal  
 - **wp** - all players activate a nearby wp  
