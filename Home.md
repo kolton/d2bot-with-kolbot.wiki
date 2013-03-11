@@ -19,7 +19,7 @@
 - AutoBaal
 - Wakka
 - OrgTorch
-- Follower
+- [Follower](https://github.com/kolton/d2bot-with-kolbot/wiki/Follower)
 
 ## Misc guides
 - Using 3dfx glide wrapper with D2Bot & kolbot
