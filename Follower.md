@@ -8,7 +8,8 @@ Settings are very easy. You play as a leader for example as a starter you use D2
 
 For Followers use D2BotFollow starter to join games. Wehn your ledaer ceates game all followers will join it immediately and wait for your commands. Here is a list:  
 1.
-    Main Commands  
+    ####Main Commands####
+  
 - **1** - take leader's tp from town / move to leader's town  
 - **2** - take leader's tp to town  
 - **3** - town manager  
@@ -18,8 +19,8 @@ For Followers use D2BotFollow starter to join games. Wehn your ledaer ceates gam
 - **<charname> s** - toggle stop <charname>
 
 2. 
-   Attack:  
-
+   ####Attack:####
+ 
 - **a** - attack toggle for all  
 - **<charname> a** - attack toggle for <charname>  
 - **aon** - attack on for all  
