@@ -1,6 +1,8 @@
+A realm down is a temporary IP ban typically resulting from creating or joining too many games in a certain time.  
+
 ![Realm Down](http://strony.aster.pl/filipek/KOLBOT/RD.jpg)  
 
-Thanks to **Kolton** and **Destroyer** **Kolbot** has some special features preventing from getting banned from Realm. It's a:  
+Thanks to **Kolton** and **Destroyer** **Kolbot** has some special features preventing from getting banned from realm. It's a:  
 - **Realm down blocker**  prevents you from getting kicked off the realm after you get RD . When your keys are flagged you cannot join or create games it's time to change your key to a "fresh" one 
 - **Realm down remover** it removes your RD after 180 seconds and change your key to a new one. It works "like" an IP reset. No you can play again.
 
