@@ -1,4 +1,4 @@
-A realm down is a temporary IP ban typically resulting from creating or joining too many games in a certain time.  
+A **Realm down** is a temporary IP ban typically resulting from creating or joining too many games in a certain time.  
 
 ![Realm Down](http://strony.aster.pl/filipek/KOLBOT/RD.jpg)  
 
