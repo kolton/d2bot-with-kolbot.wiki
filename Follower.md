@@ -1,5 +1,5 @@
 This awesome script turns your bot into a puppet. As a puppet master :) you can force it to do any job.
-Settings are very easy. You play as a leader for example as a starter you use [D2BotMap](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Starter-config). Now you have to setup leecher or leechers. Edit config file and find **leeching section**, define your leader (for example -  SirDestroyer) and enable script.  
+Settings are very easy. You play as a leader for example as a starter you use [D2BotMap](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Starter-config). Now you have to setup leecher or leechers. Edit [Character config](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Character-config) file and find **leeching section**, define your leader (for example -  SirDestroyer) and enable script.  
 
     Config.Leader = "SirDestroyer"; // Leader's ingame character name. Leave blank to try auto-detection (works in AutoBaal, Wakka, MFHelper) 
 
@@ -17,48 +17,49 @@ For Followers use [D2BotFollow](https://github.com/kolton/d2bot-with-kolbot/wiki
 - **c** - get corpse  
 - **p** - pick items    
 - **s** - toggle stop  
-- **<charname> s** - toggle stop <charname>
+- **(charname) s** - toggle stop (charname)
 
 ###Attack:###
  
 - **a** - attack toggle for all  
-- **<charname> a** - attack toggle for <charname>  
+- **(charname) a** - attack toggle for (charname)  
 - **aon** - attack on for all  
-- **<charname> aon** - attack on for <charname>  
+- **(charname) aon** - attack on for (charname)  
 - **aoff** - attack off for all  
-- **<charname> aoff** - attack off for <charname>  
+- **(charname) aoff** - attack off for (charname)  
 
 ###Teleport:  characters without teleport skill will ignore tele command###
 
 - **tele** - toggle teleport for all  
-- **<charname> tele** - toggle teleport for <charname>  
+- **(charname) tele** - toggle teleport for (charname)  
 - **tele on** - teleport on for all  
-- **<charname> tele on** -  teleport on for <charname>  
+- **(charname) tele on** -  teleport on for (charname)  
 - **tele off** - teleport off for all  
-- **<charname> tele off** - teleport off for <charname>  
+- **(charname) tele off** - teleport off for (charname)  
+  
 
 ###Skills: *** refer to skills.txt ***###
-- **all skill <skillid>** - change skill for all. refer to skills.txt  
-- **<charname> skill <skillid>** - change skill for <charname>  
-- **<class> skill <skillid>** - change skill for all characters of certain class *** any part of class name will do *** for example: "sorc skill 36", "zon skill 0", "din skill 106"  
+- **all skill (skillid)** - change skill for all. refer to skills.txt  
+- **(charname) skill (skillid)** - change skill for (charname)  
+- **(class) skill (skillid)** - change skill for all characters of certain class *** any part of class name will do *** for example: "sorc skill 36", "zon skill 0", "din skill 106"  
 
 ###Auras: *** refer to skills.txt ***###
 
-- **all aura <skillid>** - change aura for all paladins  
-- **<charname> aura <skillid>** - change aura for <charname>  
+- **all aura (skillid)** - change aura for all paladins  
+- **(charname) aura (skillid)** - change aura for (charname)  
 
 ###Town:###
 
 - **a2-5** - move to appropriate act (after quest) !NOTE: Disable 'no sound' or game will crash!  
-- **talk <npc name>** - talk to a npc in town  
+- **talk (npc name)** - talk to a npc in town  
 
 ###Misc.###
 
 - **cow** - enter red cow portal  
 - **wp** - all players activate a nearby wp  
-- **<charname> wp** - <charname> activates a nearby wp  
+- **(charname) wp** - <charname> activates a nearby wp  
 - **bo** - barbarian precast  
-- **<charname> tp** - make a TP. Needs a TP tome if not using custom libs.  
+- **(charname) tp** - make a TP. Needs a TP tome if not using custom libs.  
 - **move** - move in a random direction (use if you're stuck by followers)  
 - **reload** - reload script. Use only in case of emergency, or after editing character config.  
 - **quit** - exit game  
