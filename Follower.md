@@ -8,7 +8,7 @@ Settings are very easy. You play as a leader for example as a starter you use D2
 
 For Followers use D2BotFollow starter to join games. Wehn your ledaer ceates game all followers will join it immediately and wait for your commands. Here is a list:  
 1.
- Main Commands  
+    Main Commands  
 - 1 - take leader's tp from town / move to leader's town  
 - 2 - take leader's tp to town  
 - 3 - town manager  
@@ -18,7 +18,7 @@ For Followers use D2BotFollow starter to join games. Wehn your ledaer ceates gam
 - <charname> s - toggle stop <charname>
 
 2. 
-Attack:  
+   Attack:  
 
 - a - attack toggle for all  
 - <charname> a - attack toggle for <charname>  
@@ -28,7 +28,7 @@ Attack:
 - <charname> aoff - attack off for <charname>  
 
 3. 
-Teleport: ** characters without teleport skill will ignore tele command **  
+    Teleport: ** characters without teleport skill will ignore tele command **  
 
 - tele - toggle teleport for all  
 - <charname> tele - toggle teleport for <charname>  
@@ -38,25 +38,25 @@ Teleport: ** characters without teleport skill will ignore tele command **
 - <charname> tele off - teleport off for <charname>  
 
 4. 
-Skills: *** refer to skills.txt ***
+    Skills: *** refer to skills.txt ***
 - all skill <skillid> - change skill for all. refer to skills.txt  
 - <charname> skill <skillid> - change skill for <charname>  
 - <class> skill <skillid> - change skill for all characters of certain class *** any part of class name will do *** for example: "sorc skill 36", "zon skill 0", "din skill 106"  
 
 5. 
-Auras: *** refer to skills.txt ***  
+    Auras: *** refer to skills.txt ***  
 
 - all aura <skillid> - change aura for all paladins  
 - <charname> aura <skillid> - change aura for <charname>  
 
 6. 
-Town:  
+    Town:  
 
 - a2-5 - move to appropriate act (after quest) !NOTE: Disable 'no sound' or game will crash!  
 - talk <npc name> - talk to a npc in town  
 
 7. 
-Misc.  
+    Misc.  
 
 - cow - enter red cow portal  
 - wp - all players activate a nearby wp  
