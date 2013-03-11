@@ -1,5 +1,7 @@
 This awesome script turns your bot into a puppet. As a puppet master :) you can force it to do any job.
-Settings are very easy. You play as a leader for example as a starter you use [D2BotMap](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Starter-config). Now you have to setup leecher or leechers. Edit [Character config](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Character-config) file and find **leeching section**, define your leader (for example -  SirDestroyer) and enable script.  
+Settings are very easy.  
+You play as a leader for example as a starter you use [D2BotMap](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Starter-config). Now you have to setup leecher or leechers.  
+Edit [Character config](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Character-config) file and find **leeching section**, define your leader (for example -  SirDestroyer) and enable script.  
 
     Config.Leader = "SirDestroyer"; // Leader's ingame character name. Leave blank to try auto-detection (works in AutoBaal, Wakka, MFHelper) 
 
