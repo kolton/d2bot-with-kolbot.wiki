@@ -1,0 +1,11 @@
+All pickit files are stored in d2bs/kolbot/pickit/ There are several files to choose, you can also create and add your own or just edit these files.  
+
+- classic.nip  
+- follower.nip  
+- gold.nip  
+- keyorg.nip  
+- kolton.nip  
+- LLD.nip  
+- pots.nip  
+- shopbot.nip  
+- test.nip  
