@@ -12,6 +12,6 @@ All pickit files are stored in **d2bs/kolbot/pickit/** There are several files t
 
 
 It is strongly recommended to use **notepad++** to edit files. Here is some useful plugin for **notepad++** that works as a [NIP CHECKER.](http://www.blizzhackers.cc/viewtopic.php?f=182&t=495129)  
-It's important to check if your **.*nip** file is without errors. If you like you can use [NIPPER](http://www.blizzhackers.cc/viewtopic.php?f=182&t=495003&p=4620780&hilit=nipper#p4620780) which works  for **KOLBOT** an ETAL.  
+It's important to check if your **.*nip** file is without errors. If you like you can use [NIPPER](http://www.blizzhackers.cc/viewtopic.php?f=182&t=495003) which works  for **KOLBOT** an ETAL.  
 
 Very often we hear some request for the best pickit. There is no such a thing because everybody needs different items. If u need examples here is a thread  about [D2BS pickit](http://www.blizzhackers.cc/viewtopic.php?f=204&t=494711) started by **Cariboulou89**.    
