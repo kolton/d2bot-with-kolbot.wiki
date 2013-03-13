@@ -9,3 +9,6 @@ All pickit files are stored in d2bs/kolbot/pickit/ There are several files to ch
 - pots.nip  
 - shopbot.nip  
 - test.nip  
+
+
+It is strongly recommended to use notepad++ to edit files. Here is some useful plugin that works as a [NIP CHECKER.](http://www.blizzhackers.cc/viewtopic.php?f=182&t=495129&p=4622860&hilit=nipcheck#p4622860) 
