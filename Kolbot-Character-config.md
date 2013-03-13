@@ -77,8 +77,9 @@ There are several files to choose, you can also create and add your own or just 
 - shopbot.nip  
 - test.nip  
 
-Link to some pickit that users want to share.
-Some info about pickit and it's compatibility
+Additional information about [Pickit](https://github.com/kolton/d2bot-with-kolbot/wiki/Pickit)  
+
+
  
 ##Item Identification Settings##
 If you don't want to use Id Tome you can always try with Cain to id your items.  
