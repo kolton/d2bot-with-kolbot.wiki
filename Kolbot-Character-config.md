@@ -65,7 +65,7 @@ Next very important part of your settings is Chicken that prevents your characte
 - If you don't change the default values, the bot won't stash items.       
 
 ##Pickit##
-All pickit files are stored in d2bs/kolbot/pickit/
+All pickit files are stored in **d2bs/kolbot/pickit/**
 There are several files to choose, you can also create and add your own or just edit these files.
 - classic.nip  
 - follower.nip  
