@@ -1,14 +1,15 @@
-All pickit files are stored in d2bs/kolbot/pickit/ There are several files to choose, you can also create and add your own or just edit these files.  
+All pickit files are stored in **d2bs/kolbot/pickit/** There are several files to choose, you can also create and add your own or just edit these files.  
 
-- classic.nip  
-- follower.nip  
-- gold.nip  
-- keyorg.nip  
-- kolton.nip  
-- LLD.nip  
-- pots.nip  
-- shopbot.nip  
-- test.nip  
+- **classic.nip**  
+- **follower.nip**  
+- **gold.nip**  
+- **keyorg.nip**  
+- **kolton.nip**  
+- **LLD.nip**  
+- **pots.nip**  
+- **shopbot.nip**  
+- **test.nip**  
 
 
-It is strongly recommended to use notepad++ to edit files. Here is some useful plugin that works as a [NIP CHECKER.](http://www.blizzhackers.cc/viewtopic.php?f=182&t=495129&p=4622860&hilit=nipcheck#p4622860) 
+It is strongly recommended to use **notepad++** to edit files. Here is some useful plugin for **notepad++** that works as a [NIP CHECKER.](http://www.blizzhackers.cc/viewtopic.php?f=182&t=495129&p=4622860&hilit=nipcheck#p4622860)  
+It's important to check if your **.*nip** file is without errors. Alternativly you can use [NIPPER](http://www.blizzhackers.cc/viewtopic.php?f=182&t=495003&p=4620780&hilit=nipper#p4620780) 
