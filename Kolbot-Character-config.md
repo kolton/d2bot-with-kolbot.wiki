@@ -1,6 +1,6 @@
 ##Basic Start##
 
-Your Character config file can be found in \d2bs\kolbot\libs\config\  
+Your Character config file can be found in **\d2bs\kolbot\libs\config\**  
 To edit file use notepad++ 
 
 ![Notepad](http://strony.aster.pl/filipek/KOLBOT/notepad.jpg)  
@@ -98,14 +98,14 @@ Now decide what you want to gamble and activate it.
 `Config.GambleItems.push(520); // Amulet` **ENABLED**  
 `//Config.GambleItems.push(522); // Ring` **DISABLED**  
   
-for more items check libs/NTItemAlias.dbl  
+for more items check **libs/NTItemAlias.dbl**  
 Don't set stop gold amount to low if you use MiniShopBot can fail buy.   
 Gambling can be used a Gambling System. More info about [Gambling System](link)  
 
   
 
 ##Cubing Config##
-All recipes are available in d2bs\kolbot\libs\config\Templates\Cubing.txt.    
+All recipes are available in **d2bs\kolbot\libs\config\Templates\Cubing.txt.**    
 To enable script make it true.  
 `Config.Cubing =true; // Set to true to enable cubing.`  
 
@@ -115,7 +115,7 @@ to
    
 `Config.Recipes.push([Recipe.Gem, 600]); // perfect skull`  
 
-All ingredients will be auto-picked, for classids check d2bs\kolbot\libs\NTItemAlias.dbl 
+All ingredients will be auto-picked, for classids check **d2bs\kolbot\libs\NTItemAlias.dbl** 
 
 
 ##Runeword Config##
@@ -123,7 +123,7 @@ All ingredients will be auto-picked, for classids check d2bs\kolbot\libs\NTItemA
 To enable script make it true.  
 `Config.MakeRunewords = true; // Set to true to enable runeword making/rerolling`  
   
-All recipes are available in d2bs\kolbot\libs\config\Templates\Runewords.txt.  
+All recipes are available in **d2bs\kolbot\libs\config\Templates\Runewords.txt.**  
 **!!!NOTE!!! enhanced damage and enhanced defense on runewords are broken in the core right now**  
 Keep lines follow pickit format and any given runeword is tested vs ALL lines so you don't need to repeat them.  
 
@@ -145,7 +145,7 @@ First condition is that bot will quit if your ping will be higher than 600 for 1
 Rest of settings are self-explanatory   
 
 ##Shrine Scanner##
-Shrine Scanner scans for shrines while moving. Put the shrine types in order of priority (from highest to lowest). For a list of types, see d2bs\kolbot\sdk\Shrines.txt  
+Shrine Scanner scans for shrines while moving. Put the shrine types in order of priority (from highest to lowest). For a list of types, see **d2bs\kolbot\sdk\Shrines.txt.**  
 example:  
 `Config.ScanShrines = [15,12,13,];`
 where  
@@ -180,7 +180,7 @@ You can also skip monsters with **"Aura"** and **"Enchant"**, with exactly simil
  
 ##Attack Config##
 Attack patterns depends on your build and type of character.   
-You can find some example settings in d2bs\kolbot\libs\config\Templates\Attacks.txt.  
+You can find some example settings in **d2bs\kolbot\libs\config\Templates\Attacks.txt.**  
 If you would like to attack Unique/SuperUnique monsters first when clearing you have to change this script to true.  
 `Config.BossPriority = true;`  
 
