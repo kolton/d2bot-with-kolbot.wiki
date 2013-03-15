@@ -5,7 +5,7 @@
 - [Basic Configuration](https://github.com/kolton/d2bot-with-kolbot/wiki/Basic-Configuration)
 
 ## Guides
-- D2Bot#
+- [D2Bot#](https://github.com/kolton/d2bot-with-kolbot/wiki/D2Bot%23)
 - [Kolbot Starter config](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Starter-config)
 - [Kolbot Character config](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Character-config)
 
