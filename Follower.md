@@ -8,7 +8,7 @@ Edit [Character config](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-
     Scripts.Follower = true; // Script that follows a manually played leader around like a merc. For a list of commands, see Follower.js  
 
 
-For Followers use [D2BotFollow](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Starter-config starter) to join games. Wehn your ledaer ceates game all followers will join it immediately and wait for your commands. Here is a list:  
+For Followers use [D2BotFollow](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Starter-config starter) to join games. When your leader creates game all followers will join it immediately and wait for your commands. Here is a list:  
 
 
 ###Main Commands###
