@@ -51,35 +51,29 @@ Example:
 
 ##Special Scripts##
 In **special scripts** section you can find additonal scripts with extra features like:  
-- WPGetter,  
-- OrgTorch,  
-- Rusher,  
-- CrushTele,  
-- Questing  
-- Gamble  
-- GhostBusters  
-- Enchant  
-- IPHunter  
-- ShopBot  
-- ChestMania  
+- **WPGetter**  
+- **OrgTorch**  
+- **Rusher**  
+- **CrushTele**  
+- **Questing**  
+- **Gamble**  
+- **GhostBusters**  
+- **Enchant**  
+- **IPHunter**  
+- **ShopBot**  
+- **ChestMania**  
 
 
 Take a closer look and check what you like. Remember that inside of each script you can find additional information. All scripts are stored in **d2bs\kolbot\libs\bots**. Here you can read more about [Gambling System](https://github.com/kolton/d2bot-with-kolbot/wiki/Gambling-System)  
 
 ##Guest scripts##
 
-Here is a place for scripts that you can add on your own. Who knows, maybe you can do some awesome script for us and share it!!  
+Here is a place for scripts that you can add on your own. Who knows, maybe you can do some awesome script for us and **share** it!!  
   
 ##Town Potion Settings##
 Town and Potion settings are easy to figure out, just read carefuly notes.
 ##Chicken##
 Next very important part of your settings is Chicken that prevents your character from death. Under  designated percent of life your player will exit game. Be careful lowest settings can be painful for your experience (XP) in hell, because chicken it's not always 100% safe due to many circumstances like poor servers,low life of character, etc.  
-
-Potion types for belt columns from left to right. **Rejuvenation potions must always be rightmost.** Supported potions are Healing ("hp"), Mana ("mp") and Rejuvenation ("rv")  
-    Config.BeltColumn[0] = "hp";
-	Config.BeltColumn[1] = "hp";
-	Config.BeltColumn[2] = "rv";
-	Config.BeltColumn[3] = "rv";  
 
 
 ##Inventory##
@@ -92,18 +86,33 @@ Potion types for belt columns from left to right. **Rejuvenation potions must al
 - 1 = item is unlocked and will be dropped, stashed or sold.  
 - If you don't change the default values, the bot won't stash items.       
 
+Potion types for belt columns from left to right. **Rejuvenation potions must always be rightmost.** Supported potions are Healing ("hp"), Mana ("mp") and Rejuvenation ("rv") example:  
+
+
+    Config.BeltColumn[0] = "hp";
+	Config.BeltColumn[1] = "mp";
+	Config.BeltColumn[2] = "rv";
+	Config.BeltColumn[3] = "rv";
+
+You can set minimum amount of potions. If we have less, bot goes to vendor to purchase more. **Set rejuvenation columns to 0, because they can't be bought!** eaxample:  
+
+	Config.MinColumn[0] = 3;
+	Config.MinColumn[1] = 3;
+	Config.MinColumn[2] = 0;
+	Config.MinColumn[3] = 0;
+
 ##Pickit##
 All pickit files are stored in **d2bs/kolbot/pickit/**
 There are several files to choose, you can also create and add your own or just edit these files.
-- classic.nip  
-- follower.nip  
-- gold.nip  
-- keyorg.nip  
-- kolton.nip  
-- LLD.nip  
-- pots.nip  
-- shopbot.nip  
-- test.nip  
+- **classic.nip**  
+- **follower.nip**  
+- **gold.nip**  
+- **keyorg.nip**  
+- **kolton.nip**  
+- **LLD.nip**  
+- **pots.nip**  
+- **shopbot.nip**  
+- **test.nip**  
 
 Additional information about [Pickit](https://github.com/kolton/d2bot-with-kolbot/wiki/Pickit)  
 
@@ -183,7 +192,7 @@ where
 When you want to swap a weapon for MF you have to set on what Boss life % to switch weapons at. Set to 0 to disable. You have also to set a MF weapon slot.  
 
 ##Fastmod Config##
-While warden is off it's safe to use fastmod or full packet casting. Using packet casting, it should technically cast as fast as possible by your connection, this means that fastmod would not affect you if you are using full packet casting.  
+While warden is off it's safe to use fastmod or full packet casting. Fast mod Using packet casting, it should technically cast as fast as possible by your connection, this means that fastmod would not affect you if you are using full packet casting.  
 Full packet casting removes animation form attacks and teleportations.  
 to enable it set to 2  
 `Config.PacketCasting = 2; // 0 = disable, 1 = packet teleport, 2 = full packet casting.`  
