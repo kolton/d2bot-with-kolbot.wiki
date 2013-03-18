@@ -77,10 +77,11 @@ Next very important part of your settings is Chicken that prevents your characte
 
 
 ##Inventory##
-`Config.Inventory[0] = [1,1,0,0,0,0,0,0,0,0];`  
-`Config.Inventory[1] = [1,1,0,0,0,0,0,0,0,0];`  
-`Config.Inventory[2] = [1,1,0,0,0,0,0,0,0,0];`  
-`Config.Inventory[3] = [1,1,0,0,0,0,0,0,0,0];`  
+
+    Config.Inventory[0] = [1,1,0,0,0,0,0,0,0,0];
+    Config.Inventory[1] = [1,1,0,0,0,0,0,0,0,0];
+    Config.Inventory[2] = [1,1,0,0,0,0,0,0,0,0];
+    Config.Inventory[3] = [1,1,0,0,0,0,0,0,0,0];  
 - 0 = item is locked and won't be moved. If item occupies more than one slot, ALL of those slots must be set to 0 to lock it in place.  
 - Put 0s where your torch, annihilus and everything else you want to KEEP is.  
 - 1 = item is unlocked and will be dropped, stashed or sold.  
@@ -192,7 +193,7 @@ where
 When you want to swap a weapon for MF you have to set on what Boss life % to switch weapons at. Set to 0 to disable. You have also to set a MF weapon slot.  
 
 ##Fastmod Config##
-While warden is off it's **safe** to use **fastmod** or full **packet casting**. Here are some technical explanations about differences between them.  
+While warden is off it's **safe** to use **fastmod** or full **packet casting**. Here are some technical explanations about differences between them.(by Destroyer)  
 - **Fastmod** is a player STAT spoofing method, basically when your items give you say 100 fcr, the server sends you (the d2 client) information saying hey you have 100 fcr so do animations such that they match the 100 fcr frame, by using packets we can spoof receiving this packet from the server and trick the diablo 2 client into believing that it can cast at some rate --- when it casts at a faster rate that information is again packets transmitted from diablo 2 to blizzard's servers -- however this still relies on the game's method of casting skills with animation frames.
 
 - **Packet casting** this bypasses all animation code in diablo 2, this directly sends to the blizzard server the information that the diablo 2 client is casting a skill the blizzard server does not strictly enforce your item stats and how fast you can attack, they rely on the animation delay to keep things in sync because of this, we can "spam" the cast packet and more than likely we will get more hits than normally with animation because the blizzard server allows the attack packets +- some threshold of what your gear should allow you to  
@@ -220,7 +221,11 @@ You enable script by setting to true.
 Now you have some possibilities depending on what you want like chicken to town, exit game or try to kill hostile player when spotted.  
   
 ##DClone Config##
+Bot goes to Palace Cellar level 3 and kills Diablo Clone.
 
+    Config.StopOnDClone = true; // Go to town and idle as soon as Diablo walks the Earth
+	Config.SoJWaitTime = 5; // Time in minutes to wait for another SoJ sale before leaving game. 0 = disabled
+	Config.KillDclone = false; // Go to Palace Cellar 3 and try to kill Diablo Clone. Pointless if you already have Annihilus.
 ##Monster Skip Config#
 Here you can set what kind of monster you would like to skip.  
 For example if you play classic cold sorceress, you have to skip all cold immunes.  
