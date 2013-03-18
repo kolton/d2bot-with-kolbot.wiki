@@ -1,3 +1,4 @@
-TO start your bot u need to do two things:
+To start your bot u need to do two things:
 - create profile in Kolbot manager  
-- set your character config file  
+Simply **Add profile** and fill all the gaps carefully reading [D2Bot#](https://github.com/kolton/d2bot-with-kolbot/wiki/D2Bot%23) before.    
+- set your [Character config](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Character-config) file  
