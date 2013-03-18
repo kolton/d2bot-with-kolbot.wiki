@@ -44,10 +44,12 @@ For magic finding team (MF) you can use MF Leader/Helper [more info here](https:
 If u want your character to finish game when other character exits you have to set Quit.List  
 Example:  
 `Config.QuitList = ["MySorc", "MyDin"];`  
-###Note that MySorc and MyDin are Character's names not Profile's names!### 
+!!!Note that **MySorc** and **MyDin** are **Character's names** not **Profile's** names!###
+
+
 
 ##Special Scripts##
-In **special scripts** section you can find additonal scripts with extra features like wp getter, gambling, questing, enchant etc. Take a closer look and check what you like.  
+In **special scripts** section you can find additonal scripts with extra features like wp getter, gambling, questing, enchant etc. Take a closer look and check what you like. More info about [Gambling System](https://github.com/kolton/d2bot-with-kolbot/wiki/Gambling-System)  
   
 ##Town Potion Settings##
 Town and Potion settings are easy to figure out, just read carefuly notes.
@@ -100,9 +102,7 @@ Now decide what you want to gamble and activate it.
   
 for more items check **libs/NTItemAlias.dbl**  
 Don't set stop gold amount to low if you use MiniShopBot can fail buy.   
-Gambling can be used a Gambling System. More info about [Gambling System](link)  
-
-  
+Gambling can be used a Gambling System. More info about [Gambling System](https://github.com/kolton/d2bot-with-kolbot/wiki/Gambling-System)  
 
 ##Cubing Config##
 All recipes are available in **d2bs\kolbot\libs\config\Templates\Cubing.txt.**    
