@@ -192,10 +192,25 @@ where
 When you want to swap a weapon for MF you have to set on what Boss life % to switch weapons at. Set to 0 to disable. You have also to set a MF weapon slot.  
 
 ##Fastmod Config##
-While warden is off it's safe to use fastmod or full packet casting. Fast mod Using packet casting, it should technically cast as fast as possible by your connection, this means that fastmod would not affect you if you are using full packet casting.  
-Full packet casting removes animation form attacks and teleportations.  
-to enable it set to 2  
-`Config.PacketCasting = 2; // 0 = disable, 1 = packet teleport, 2 = full packet casting.`  
+While warden is off it's **safe** to use **fastmod** or full **packet casting**. Here are some technical explanations about differences between them.  
+- **Fastmod** is a player STAT spoofing method, basically when your items give you say 100 fcr, the server sends you (the d2 client) information saying hey you have 100 fcr so do animations such that they match the 100 fcr frame, by using packets we can spoof receiving this packet from the server and trick the diablo 2 client into believing that it can cast at some rate --- when it casts at a faster rate that information is again packets transmitted from diablo 2 to blizzard's servers -- however this still relies on the game's method of casting skills with animation frames.
+
+- **Packet casting** this bypasses all animation code in diablo 2, this directly sends to the blizzard server the information that the diablo 2 client is casting a skill the blizzard server does not strictly enforce your item stats and how fast you can attack, they rely on the animation delay to keep things in sync because of this, we can "spam" the cast packet and more than likely we will get more hits than normally with animation because the blizzard server allows the attack packets +- some threshold of what your gear should allow you to  
+
+**Packet casting** does not alter your player stats, packet casting bypasses diablo 2 client code to cast skills by directly sending the request to blizzard d2gs servers.  
+
+**Fastmod** does not bypass the animation code of diablo 2 client, it spoofs the incomming packets to the diablo 2 client so that the client thinks it has better mods than it actually has based on the gear its using
+
+Some things that are contingent upon how effective **fastmod** or **packet casting can** be include but are not limited to your base stats, internet connection speed and internet latency (measured by ping)
+Using **packet casting**, it should technically cast as fast as possible by **your connection**, this means that **fastmod** would not affect you if you are using full **packet casting**.  
+
+Example of settings:
+  
+    Config.FCR = 255; // 0 - disable, 1 to 255 - set value of faster cast rate 
+	Config.FHR = 255; // 0 - disable, 1 to 255 - set value of faster hit recovery 
+	Config.FBR = 255; // 0 - disable, 1 to 255 - set value of faster block recovery 
+	Config.IAS = 255; // 0 - disable, 1 to 255 - set value of increased attack speed 
+	Config.PacketCasting = 2; // 0 = disable, 1 = packet teleport, 2 = full packet casting. 
   
   
 ##Anti-hostile Config##
@@ -226,6 +241,10 @@ You can decide what kind of monster you want to attack by Clear.Type.
 - 0x7 = champions/bosses,  
 - 0 = all  
 
+**Class specific config** is additoinal option for class only  
+- Amazon  
+    	Config.LightningFuryDelay = 10; // Lightning fury interval in seconds. LF is treated as timed skill.
+	Config.SummonValkyrie = true; // Summon Valkyrie
 # Advanced options
 
 ## Script-specific config override  
