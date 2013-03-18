@@ -225,7 +225,7 @@ Bot goes to Palace Cellar level 3 and kills Diablo Clone.
 
     Config.StopOnDClone = true; // Go to town and idle as soon as Diablo walks the Earth
 	Config.SoJWaitTime = 5; // Time in minutes to wait for another SoJ sale before leaving game. 0 = disabled
-	Config.KillDclone = false; // Go to Palace Cellar 3 and try to kill Diablo Clone. Pointless if you already have Annihilus.
+	Config.KillDclone = true; // Go to Palace Cellar 3 and try to kill Diablo Clone. Pointless if you already have Annihilus.
 ##Monster Skip Config#
 Here you can set what kind of monster you would like to skip.  
 For example if you play classic cold sorceress, you have to skip all cold immunes.  
