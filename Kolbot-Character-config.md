@@ -33,7 +33,7 @@ To run other scripts change them to **true**, read carefully all notes and follo
 ##Boss/Area Leader/Leecher Script Settings##
 As you probaly already noticed some scripts can be done with leader and leecher or even more leechers.  
 This very useful option gives you many possibilities how to run your bot.  
-For magic finding team (MF) you can use MF Leader/Helper [more info here](https://github.com/kolton/d2bot-with-kolbot/wiki/Team-MFing) or scripts with leader leecher option like for example Tristram, Travincal. All leechers option you can find in **leeching section**.To set it up properly your leader runs for example    
+For magic finding team (MF) you can use [MF Leader/Helper](https://github.com/kolton/d2bot-with-kolbot/wiki/Team-MFing) or scripts with leader leecher option like for example Tristram, Travincal. All leechers option you can find in **leeching section**. To set it up properly your leader runs for example    
 `Scripts.Tristram = true;`  
 `Config.Tristram.PortalLeech = true; // Set to true to open a portal for leechers.`  
 
@@ -62,7 +62,13 @@ In **special scripts** section you can find additonal scripts with extra feature
 - IPHunter  
 - ShopBot  
 - ChestMania  
-Take a closer look and check what you like.Remember that inside of each script you can find additional information. All scripts are stored in **d2bs\kolbot\libs\bots**. Here you can read more about [Gambling System](https://github.com/kolton/d2bot-with-kolbot/wiki/Gambling-System)  
+
+
+Take a closer look and check what you like. Remember that inside of each script you can find additional information. All scripts are stored in **d2bs\kolbot\libs\bots**. Here you can read more about [Gambling System](https://github.com/kolton/d2bot-with-kolbot/wiki/Gambling-System)  
+
+##Guest scripts##
+
+Here is a place for scripts that you can add on your own. Who knows, maybe you can do some awesome script for us and share it!!  
   
 ##Town Potion Settings##
 Town and Potion settings are easy to figure out, just read carefuly notes.
