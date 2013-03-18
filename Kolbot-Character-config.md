@@ -44,17 +44,25 @@ For magic finding team (MF) you can use MF Leader/Helper [more info here](https:
 If u want your character to finish game when other character exits you have to set Quit.List  
 Example:  
 `Config.QuitList = ["MySorc", "MyDin"];`  
-**!!!Note!!!** that **MySorc** and **MyDin** are **Character's names** not **Profile's** names!
+
+**!!! Note !!!** that **MySorc** and **MyDin** are **Character's names** not **Profile's** names!
 
 
 
 ##Special Scripts##
 In **special scripts** section you can find additonal scripts with extra features like:  
-- wp getter,  
-- gambling,  
-- questing,  
-- enchant etc.  
-Take a closer look and check what you like. More info about [Gambling System](https://github.com/kolton/d2bot-with-kolbot/wiki/Gambling-System)  
+- WPGetter,  
+- OrgTorch,  
+- Rusher,  
+- CrushTele,  
+- Questing  
+- Gamble  
+- GhostBusters  
+- Enchant  
+- IPHunter  
+- ShopBot  
+- ChestMania  
+Take a closer look and check what you like.Remember that inside of each script you can find additional information. All scripts are stored in **d2bs\kolbot\libs\bots**. Here you can read more about [Gambling System](https://github.com/kolton/d2bot-with-kolbot/wiki/Gambling-System)  
   
 ##Town Potion Settings##
 Town and Potion settings are easy to figure out, just read carefuly notes.
