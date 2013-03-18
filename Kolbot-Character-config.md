@@ -243,8 +243,21 @@ You can decide what kind of monster you want to attack by Clear.Type.
 
 **Class specific config** is additoinal option for class only  
 - Amazon  
-    	Config.LightningFuryDelay = 10; // Lightning fury interval in seconds. LF is treated as timed skill.
-	Config.SummonValkyrie = true; // Summon Valkyrie
+
+        Config.LightningFuryDelay = 10; // Lightning fury interval in seconds. LF is treated as timed skill.
+        Config.SummonValkyrie = true; // Summon Valkyrie  
+- Assassin  
+
+        Config.UseTraps = true; // Set to true to use traps
+        Config.Traps = [271, 271, 271, 276, 276]; // Skill IDs for traps to be cast on all mosters except act bosses.
+        Config.BossTraps = [271, 271, 271, 271, 271]; // Skill IDs for traps to be cast on act bosses.
+        Config.SummonShadow = "Master"; // 0 = don't summon, 1 or "Warrior" = summon Shadow Warrior, 2 or "Master" = summon Shadow Master
+        Config.UseFade = true; // Set to true to use Fade prebuff.
+        Config.UseBoS = false; // Set to true to use Burst of Speed prebuff. TODO: Casting in town + UseFade compatibility
+        Config.UseVenom = false; // Set to true to use Venom prebuff. Set to false if you don't have the skill and have Arachnid Mesh - it will cause connection drop otherwise.
+        Config.UseCloakofShadows = true; // Set to true to use Cloak of Shadows while fighting. Useful for blinding regular monsters/minions.
+
+
 # Advanced options
 
 ## Script-specific config override  
