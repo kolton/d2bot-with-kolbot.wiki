@@ -242,11 +242,11 @@ You can decide what kind of monster you want to attack by Clear.Type.
 - 0 = all  
 
 **Class specific config** is additoinal option for class only  
-- Amazon  
+- **Amazon**  
 
         Config.LightningFuryDelay = 10; // Lightning fury interval in seconds. LF is treated as timed skill.
         Config.SummonValkyrie = true; // Summon Valkyrie  
-- Assassin  
+- **Assassin**  
 
         Config.UseTraps = true; // Set to true to use traps
         Config.Traps = [271, 271, 271, 276, 276]; // Skill IDs for traps to be cast on all mosters except act bosses.
@@ -256,18 +256,18 @@ You can decide what kind of monster you want to attack by Clear.Type.
         Config.UseBoS = false; // Set to true to use Burst of Speed prebuff. TODO: Casting in town + UseFade compatibility
         Config.UseVenom = false; // Set to true to use Venom prebuff. Set to false if you don't have the skill and have Arachnid Mesh - it will cause connection drop otherwise.
         Config.UseCloakofShadows = true; // Set to true to use Cloak of Shadows while fighting. Useful for blinding regular monsters/minions.
-- Barbarian  
+- **Barbarian**  
 
         Config.BOSwitch = 0; // Precast weapon slot - 0 = slot I, 1 = slot II
         Config.FindItem = false; // Use Find Item skill on corpses after clearing.
         Config.FindItemSwitch = 0; // Find Item weapon slot - 0 = slot I, 1 = slot II
-- Druid  
+- **Druid**  
 
         Config.SummonRaven = true;
         Config.SummonAnimal = "Grizzly"; // 0 = disabled, 1 or "Spirit Wolf" = summon spirit wolf, 2 or "Dire Wolf" = summon dire wolf, 3 or "Grizzly" = summon grizzly
         Config.SummonSpirit = "Oak Sage"; // 0 = disabled, 1 / "Oak Sage", 2 / "Heart of Wolverine", 3 / "Spirit of Barbs"
         Config.SummonVine = "Poison Creeper"; // 0 = disabled, 1 / "Poison Creeper", 2 / "Carrion Vine", 3 / "Solar Creeper"
-- Necromancer  
+- **Necromancer**  
 
         Config.Curse[0] = 0; // Boss curse. Use skill number or set to 0 to disable.
         Config.Curse[1] = 0; // Other monsters curse. Use skill number or set to 0 to disable.
@@ -281,12 +281,12 @@ You can decide what kind of monster you want to attack by Clear.Type.
         Config.ActiveSummon = false; // Raise dead between each attack. If false, it will raise after clearing a spot.
         Config.ReviveUnstackable = true; // Revive monsters that can move freely after you teleport.
         Config.IronGolemChicken = 30; // Exit game if Iron Golem's life is less or equal to designated percent.
-- Paladin  
+- **Paladin**  
 
         Config.AvoidDolls = false; // Try to attack Soul Killers from a greater distance with hammerdins.
         Config.Vigor = true; // Swith to Vigor when running
         Config.Redemption = [50, 50]; // Switch to Redemption after clearing an area if under designated life or mana. Format: [lifepercent, manapercent]
-- Sorceress  
+- **Sorceress**  
  
         Config.CastStatic = 60; // Cast static until the target is at designated life percent. 100 = disabled.
         Config.StaticList = ["Diablo"]; // List of monster NAMES to static. Example: Config.StaticList = ["Andariel", "Diablo", "Baal"];
