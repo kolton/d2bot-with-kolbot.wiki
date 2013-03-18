@@ -43,7 +43,7 @@ For magic finding team (MF) you can use [MF Leader/Helper](https://github.com/ko
 
 If u want your character to finish game when other character exits you have to set Quit.List  
 Example:  
-`Config.QuitList = ["MySorc", "MyDin"];`  
+`Config.QuitList = ["MySorc", "MyDin"];` **(case sensitive)**  
 
 **!!! Note !!!** that **MySorc** and **MyDin** are **Character's names** not **Profile's** names!
 
@@ -74,7 +74,14 @@ Here is a place for scripts that you can add on your own. Who knows, maybe you c
 Town and Potion settings are easy to figure out, just read carefuly notes.
 ##Chicken##
 Next very important part of your settings is Chicken that prevents your character from death. Under  designated percent of life your player will exit game. Be careful lowest settings can be painful for your experience (XP) in hell, because chicken it's not always 100% safe due to many circumstances like poor servers,low life of character, etc.  
-  
+
+Potion types for belt columns from left to right. **Rejuvenation potions must always be rightmost.** Supported potions are Healing ("hp"), Mana ("mp") and Rejuvenation ("rv")  
+    Config.BeltColumn[0] = "hp";
+	Config.BeltColumn[1] = "hp";
+	Config.BeltColumn[2] = "rv";
+	Config.BeltColumn[3] = "rv";  
+
+
 ##Inventory##
 `Config.Inventory[0] = [1,1,0,0,0,0,0,0,0,0];`  
 `Config.Inventory[1] = [1,1,0,0,0,0,0,0,0,0];`  
