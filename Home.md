@@ -22,7 +22,7 @@
 - [Follower](https://github.com/kolton/d2bot-with-kolbot/wiki/Follower)
 
 ## Misc guides
-- Using 3dfx glide wrapper with D2Bot & kolbot
+- [Using 3dfx glide wrapper with D2Bot & kolbot](https://github.com/kolton/d2bot-with-kolbot/wiki/Using-3dfx-glide-wrapper-with-D2Bot-&-kolbot)
 - [Setting proxy server on your friends router](https://github.com/kolton/d2bot-with-kolbot/wiki/Setting-proxy-server-on-your-friends-router)  
 - [Realm Down](https://github.com/kolton/d2bot-with-kolbot/wiki/Realm-Down)  
 - [Pickit](https://github.com/kolton/d2bot-with-kolbot/wiki/Pickit)  
