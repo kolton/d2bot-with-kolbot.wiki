@@ -3,7 +3,7 @@ There is an option to run in windows mode (i.e.)
 
 `"c:\games\Diablo II\Diablo II.exe" -w -3dfx`  
 
-But here is no evidence that it improves **FPS**  
+But here is no evidence that it improves **FPS** in window mode.  
 Our recommandation is to **DON'T USE GLIDE AT ALL**
    
-[Resources](http://www.svenswrapper.de/english/index.html) 
+[3dfx Glide Wrapper ](http://www.svenswrapper.de/english/index.html) 
