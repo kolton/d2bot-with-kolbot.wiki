@@ -11,7 +11,7 @@ Simply **Add profile** and fill all the gaps carefully reading [D2Bot#](https://
 
 4. Set your **character** that you want to run **(CasE SENsitiVe)**  
 
-5. Choose a game name for your leader**(D2BotLead)** that creates games ( you can skip it for other entry script)  
+5. Choose a game name for your leader **(D2BotLead)** that creates games ( you can skip it for other entry script)  
 
 6. If you want to run public games leave password **empty**  
 
