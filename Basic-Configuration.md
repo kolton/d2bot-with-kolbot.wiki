@@ -18,8 +18,11 @@ Simply **Add profile** and fill all the gaps carefully reading [D2Bot#](https://
 
 7. You can make your window always visible and set always in the same location (great for recording)
 
-- set your key list properly  
+Now you have to set your keys list properly  
+
 ![Key](http://strony.aster.pl/filipek/KOLBOT/keylist.jpg)
+
+
 - set your [Character config](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Character-config) file  
 
 **Now you can enjoy KOLBOT!!!**  
