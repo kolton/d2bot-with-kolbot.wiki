@@ -16,7 +16,7 @@ For Followers use [D2BotFollow](https://github.com/kolton/d2bot-with-kolbot/wiki
 
         Config.PublicMode = 2; // 1 = invite, 2 = accept, 0 = disable. If Config.Leader is set, the bot will only accept invites from leader.  
 
-###Remember to set you "Attack config" properly for leecher(s)##
+**Remember to set you "Attack config" properly for leecher(s) in [Character config](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Character-config) **
 
 Here is a list of full commands:  
 
