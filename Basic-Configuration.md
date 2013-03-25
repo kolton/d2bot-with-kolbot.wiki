@@ -35,7 +35,7 @@ Half of settings are already done.
 
 12.In this gap you **must** provide path to your Diablo directory. When using [proxy](https://github.com/kolton/d2bot-with-kolbot/wiki/Setting-proxy-server-on-your-friends-router) you must have more game*.exe  
  
-13. **VERY** important part of settings. You must choose your **entry script** and set up your [Starter config](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Starter-config). **Read it carefully**  
+13.Very important part of settings. You must choose your **entry script** and set up your [Starter config](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Starter-config). **Read it carefully**  
 
 14.You can enable scheduler and define when you want to pause resume your bot.  
 
