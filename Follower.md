@@ -10,12 +10,15 @@ Edit [Character config](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-
 
 For Followers use [D2BotFollow](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Starter-config starter) to join games. When your leader creates game all followers will join it immediately and wait for your commands. If you don't want to manualy join all leechers to party(and switch between windows) you have to set your [Character config](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Character-config) file with:  
 - For leader(you)in "General config"
+
         Config.PublicMode = 1; // 1 = invite, 2 = accept, 0 = disable. If Config.Leader is set, the bot will only accept invites from leader.  
 - For leecher(s)
-        Config.PublicMode = 2; // 1 = invite, 2 = accept, 0 = disable. If Config.Leader is set, the bot will only accept invites from leader.  
- 
 
-Here is a list:  
+        Config.PublicMode = 2; // 1 = invite, 2 = accept, 0 = disable. If Config.Leader is set, the bot will only accept invites from leader.  
+
+###Remember to set you "Attack config" properly for leecher(s)##
+
+Here is a list of full commands:  
 
 
 ###Main Commands###
