@@ -27,27 +27,38 @@ Now you have to set your keys list properly
 
 ![Basic2](http://strony.aster.pl/filipek/KOLBOT/basic2.jpg)
 
-8.Here you ca set difficulty of created game( **D2BotLead** only) by profile that makes game  
+8.
+    Here you can set difficulty of created game( **D2BotLead** only) by profile that makes game  
 
-9.Simply choose your realm  
+9.
+    Simply choose your realm  
 
-10.Fill your mode (Battle.net by default)  
+10.
+    Fill your mode (Battle.net by default)  
  
-11.Here you can enter lot's of optional parameters. More info you can find here [D2Bot#](https://github.com/kolton/d2bot-with-kolbot/wiki/D2Bot%23)  
+11.
+    Here you can enter lot's of optional parameters. More info you can find here [D2Bot#](https://github.com/kolton/d2bot-with-kolbot/wiki/D2Bot%23)  
 
-12.In this gap you **must** provide path to your Diablo directory. When using [proxy](https://github.com/kolton/d2bot-with-kolbot/wiki/Setting-proxy-server-on-your-friends-router) you must have more game*.exe  
+12.
+    In this gap you **must** provide path to your Diablo directory. When using [proxy](https://github.com/kolton/d2bot-with-kolbot/wiki/Setting-proxy-server-on-your-friends-router) you must have more game*.exe  
  
-13.Very important part of settings. You must choose your **entry script** and set up your [Starter config](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Starter-config). **Read it carefully**  
+13.
+    **Very** important part of settings. You must choose your **entry script** and set up your [Starter config](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Starter-config). **Read it carefully**  
 
-14.You can enable scheduler and define when you want to pause resume your bot.  
+14.
+    You can enable scheduler and define when you want to pause resume your bot.  
 
-15.When limit memory is exceeded profile would be restarted (130MB is safe here).  
+15.
+    When limit memory is exceeded profile would be restarted (130MB is safe here).  
 
-16.Put your number of games after which key will be changed (i.e 7)  
+16.
+    Put your number of games after which key will be changed (i.e 7)  
 
-17.Enable RDBlocker to prevent your keys from getting flagged.( **TURN OFF FOR MULE PROFILE** )  
+17.
+    Enable RDBlocker to prevent your keys from getting flagged.( **TURN OFF FOR MULE PROFILE** )  
 
-18.Enable your scheduler for profile.  
+18.
+    Enable your scheduler for profile.  
 
 
 ###All done now apply all your settings###
