@@ -48,8 +48,8 @@ Half of settings are already done.
 18.Enable your scheduler for profile.  
 
 
-
+###All done now apply all your settings###
 
 - set your [Character config](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Character-config) file  
 
-**Now you can enjoy KOLBOT!!!**  
+###Now you can enjoy KOLBOT!!!###  
