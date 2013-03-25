@@ -1,4 +1,4 @@
-###To start your bot u need to :###
+###To start your bot you need to :###
 
 - create profile in Kolbot manager  
 
