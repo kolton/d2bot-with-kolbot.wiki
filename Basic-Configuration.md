@@ -22,7 +22,13 @@ Now you have to set your keys list properly
 
 ![Key](http://strony.aster.pl/filipek/KOLBOT/keylist.jpg)
 
+
+
 ![Basic2](http://strony.aster.pl/filipek/KOLBOT/basic2.jpg)  
+
+8. XXX
+
+9. ZZZ  
 
 
 - set your [Character config](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Character-config) file  
