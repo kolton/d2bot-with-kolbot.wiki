@@ -22,9 +22,9 @@ Now you have to set your keys list properly
 
 ![Key](http://strony.aster.pl/filipek/KOLBOT/keylist.jpg)
 
+Half of settings are already done. 
 
-
-![Basic2](http://strony.aster.pl/filipek/KOLBOT/basic2.jpg)  
+![Basic2](http://strony.aster.pl/filipek/KOLBOT/basic2.jpg)
 
 8. XXX  
 
