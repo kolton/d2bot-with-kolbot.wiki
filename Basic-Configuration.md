@@ -2,6 +2,7 @@ To start your bot u need to :
 - create profile in Kolbot manager  
 
 Simply **Add profile** and fill all the gaps carefully reading [D2Bot#](https://github.com/kolton/d2bot-with-kolbot/wiki/D2Bot%23) before.  
+
 ![Basic1](http://strony.aster.pl/filipek/KOLBOT/basic.jpg)  
 
 1. Click to add a profile  
@@ -21,7 +22,7 @@ Now you have to set your keys list properly
 
 ![Key](http://strony.aster.pl/filipek/KOLBOT/keylist.jpg)
 
-Half of settings are already done. 
+###Half of settings are already done.###
 
 ![Basic2](http://strony.aster.pl/filipek/KOLBOT/basic2.jpg)
 
@@ -52,4 +53,4 @@ Half of settings are already done.
 
 - set your [Character config](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Character-config) file  
 
-###Now you can enjoy KOLBOT!!!###  
+###Now you can enjoy KOLBOT!!!###
