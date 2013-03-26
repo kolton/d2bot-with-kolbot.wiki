@@ -1,5 +1,6 @@
 Rusher script. ALPHA VERSION  
-To run script go to special script section in your [Character config](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Character-config) and  
+To run script go to special script section in your [Character config](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Character-config) and
+
         Scripts.Rusher = true; // Rush bot alpha version (no questing yet, only rushing), for a list of commands, see Rusher.js 
 
 Chat commands:
