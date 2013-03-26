@@ -4,6 +4,8 @@ To run script go to **special script section** in your [Character config](https:
 
         Scripts.Rusher = true; // Rush bot alpha version (no questing yet, only rushing), for a list of commands, see Rusher.js 
 
+Now your rusher will follow your commands.
+
 Chat commands:
 - **master** - assigns player as master and listens to his commands
 - **release** - resets master
