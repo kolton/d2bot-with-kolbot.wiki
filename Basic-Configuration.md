@@ -19,7 +19,8 @@ Simply **Add profile** and fill all the gaps carefully reading [D2Bot#](https://
 6. If you want to run public games leave password **empty**  
 
 7. You can make your window always visible and set always in the same location (great for recording)  
-Now you have to set your keys list properly  
+
+###Now you have to set your keys list properly###
 
 ![Key](http://strony.aster.pl/filipek/KOLBOT/keylist.jpg)
 
