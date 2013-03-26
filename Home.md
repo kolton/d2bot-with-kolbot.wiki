@@ -20,7 +20,7 @@
 - Wakka
 - OrgTorch
 - [Follower](https://github.com/kolton/d2bot-with-kolbot/wiki/Follower)
-- Rusher
+- [Rusher](https://github.com/kolton/d2bot-with-kolbot/wiki/Rusher)
 
 ## Misc guides
 - [Using 3dfx glide wrapper with D2Bot & kolbot](https://github.com/kolton/d2bot-with-kolbot/wiki/Using-3dfx-glide-wrapper-with-D2Bot-&-kolbot)
