@@ -1,4 +1,4 @@
-###Rusher script. ALPHA VERSION###
+**Rusher script. ALPHA VERSION**  
 
 To run script go to special script section in your [Character config](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Character-config) and
 
