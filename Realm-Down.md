@@ -12,9 +12,8 @@ Remember that if you have to many **RD**, soon you will get **"Unable to connect
 
 ###How to prevent RD and UTC?###
 
-Well there is no easy answer for that because we don't know everything about it. Luckily ther are some hints that can help to prevent **RD** and **UTC**:
-- try to make games longer (the rule of 20 games per hours no longer works) 
+There are several things you can do to prevent getting restricted:
+- try to make games longer  
 - use more cdkeys per profile  
-- try to avoid chickens they also lead to **RD**  
-- change IP  
+- don't swap cd-keys too often
    
