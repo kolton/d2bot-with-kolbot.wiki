@@ -1,7 +1,7 @@
 *This wiki is still in early development.*
 
 ## Getting started
-- [FAQ]()
+- [FAQ](https://github.com/kolton/d2bot-with-kolbot/wiki/_new?wiki[name]=FAQ)
 - [Installing d2bot# with kolbot](https://github.com/kolton/d2bot-with-kolbot/wiki/Installing-d2bot%23-with-kolbot)
 - [Basic Configuration](https://github.com/kolton/d2bot-with-kolbot/wiki/Basic-Configuration)
 
