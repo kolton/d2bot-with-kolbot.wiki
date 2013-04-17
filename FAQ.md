@@ -8,7 +8,10 @@ You can use this site for new keys: http://www.cambiaresearch.com/articles/ ... 
 **A:**  
 
 - **Q:** trunk  
-**A:**  
+**A:**  trunk is the latest 'stable' version  
+branches/temp is the latest 'test' version  
+
+temp has the latest stuff  
 
 - **Q:** crashes  
 **A:**  
