@@ -19,8 +19,12 @@ You can use this site for new keys: http://www.cambiaresearch.com/articles/ ... 
 - **Q:** leecher  
 **A:**  
 
-- **Q:** my own script  
-**A:**  
+- **Q:** My own script  
+**A:**  3 things need to match in order for script to work
+
+Myownscript.js in bots folder
+function Myownscript() in the script
+Scripts.Myownscript = true; in char config  
 
 - **Q:** mpq or raw keys  
 **A:**  
@@ -42,4 +46,3 @@ You can use this site for new keys: http://www.cambiaresearch.com/articles/ ... 
 
 - **Q:**  
 **A:**  
-
