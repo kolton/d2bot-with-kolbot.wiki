@@ -13,7 +13,7 @@ You can use this site for new keys: http://www.cambiaresearch.com/articles/ ... 
 - **Q:** crashes  
 **A:**  
 
-- **Q:** win8 crash issue 
+- **Q:** win8 crash issue  
 **A:**  
 
 - **Q:** leecher  
