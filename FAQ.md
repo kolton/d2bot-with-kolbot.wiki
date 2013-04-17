@@ -13,7 +13,7 @@ You can use this site for new keys: http://www.cambiaresearch.com/articles/ ... 
 - **Q:** crashes  
 **A:**  
 
-- **Q:** win8  
+- **Q:** win8 crash issue 
 **A:**  
 
 - **Q:** leecher  
@@ -25,10 +25,10 @@ You can use this site for new keys: http://www.cambiaresearch.com/articles/ ... 
 - **Q:** mpq or raw keys  
 **A:**  
 
-- **Q:**  
+- **Q:**  still getting RD?  
 **A:**  
 
-- **Q:**  
+- **Q:**  Is it possible to run more bots then 4 in one game?  
 **A:**  
 
 - **Q:**  
