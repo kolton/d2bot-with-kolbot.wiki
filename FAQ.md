@@ -1,5 +1,4 @@
 - **Q:** I have a problem with my bot  
-
 **A:** Remember to pastebin your config and write your current bot version  
 
 - **Q:** Were I can change what my pause button is  
