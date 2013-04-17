@@ -19,8 +19,8 @@ temp has the latest stuff
 - **Q:** win8 crash issue  
 **A:**  
 
-- **Q:** leecher  
-**A:**  
+- **Q:** leeching from the same account  
+**A:**  Leeching from same account isn't supported, and it's a bad idea  
 
 - **Q:** My own script  
 **A:**  3 things need to match in order for script to work
@@ -38,13 +38,13 @@ Scripts.Myownscript = true; in char config
 - **Q:**  Is it possible to run more bots then 4 in one game?  
 **A:**  
 
-- **Q:**  
+- **Q:**  Fastmod config  
 **A:**  
 
-- **Q:**  
+- **Q:**  Sandboxie  
 **A:**  
 
-- **Q:**  
+- **Q:**  Nobody answers my questions  
 **A:**  
 
 - **Q:**  
