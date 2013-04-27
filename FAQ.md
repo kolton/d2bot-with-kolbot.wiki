@@ -5,7 +5,7 @@
 **A:** Please pastebin your config and write your current bot version. Explain all issues carefully. It's important to keep your bot up to date using latest version (every update fixes lot's of bugs).  
 
 - **Q:** Where can I change what my pause button is??  
-**A:** You can use this site for new [keys} (http://www.cambiaresearch.com/articles/15/javascript-char-codes-key-codes)  
+**A:** You can use this site for new [keys] (http://www.cambiaresearch.com/articles/15/javascript-char-codes-key-codes)  
 
 - **Q:** pickit  
 **A:**  
