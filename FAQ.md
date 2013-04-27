@@ -1,9 +1,12 @@
-- **Q:** I have a problem with my bot  
-**A:** Remember to pastebin your config and write your current bot version  
+- **Q:** I've posted a question on forum 5 minutes ago and i still haven't got any answer!!!   
+**A:** Remember that we spend our precious time to help you and it's very often impossible to do it immediately  
 
-- **Q:** Were I can change what my pause button is  
-oolsthread.js, I think I wrote the name of each keycode used in key event.
-You can use this site for new keys: http://www.cambiaresearch.com/articles/15/javascript-char-codes-key-codes    
+- **Q:** I have a problem with my bot. What should i do??  
+**A:** Please pastebin your config and write your current bot version. It's important to keep your bot up to date using latest version  
+
+- **Q:** Where can I change what my pause button is??  
+**A:** You can use this site for new keys: http://www.cambiaresearch.com/articles/15/javascript-char-codes-key-codes  
+
 - **Q:** pickit  
 **A:**  
 
