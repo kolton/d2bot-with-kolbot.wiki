@@ -10,11 +10,8 @@
 - **Q:**   I have a problem with my pickit.  
 **A:**   Please check this page about [pickit](https://github.com/kolton/d2bot-with-kolbot/wiki/Pickit)
 
-- **Q:**   Which version of Kolbot should i use ?? 
-**A:**    trunk is the latest 'stable' version  
-branches/temp is the latest 'test' version  
-
-temp has the latest stuff  
+- **Q:**   Which version of Kolbot should i use ??  
+**A:**    Trunk is the latest **stable** version, branches/temp is the latest **test** version. We recommend to use latest **test** version which has latest improvements and fixes and it's stable as well.  
 
 - **Q:** crashes  
 **A:**  
