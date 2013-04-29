@@ -38,7 +38,7 @@
 - **Q:**  Is it possible to run more bots then 4 in one game?  
 **A:**  Yes it is. There are several option to do it. [More info here]()
 
-- **Q:**  Fastmod config or packet casting. 
+- **Q:**  Fastmod config or packet casting.  
 **A:**  Read carefully explanations in [Character config] (https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Character-config#fastmod-config)  
 
 - **Q:**  Sandboxie  
