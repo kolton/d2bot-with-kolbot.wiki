@@ -25,9 +25,9 @@
 - **Q:** I want to run my own script.  
 **A:**  You need 3 things to match in order for script to work:
 
-- Myownscript.js in bots folder  
-- function Myownscript() in the script  
-- Scripts.Myownscript = true; in char config  
+-- Myownscript.js in bots folder  
+-- function Myownscript() in the script  
+-- Scripts.Myownscript = true; in char config  
 
 - **Q:** Can I use mpq or raw keys in profle manager?  
 **A:**  You can use them both i.e raw kays and mpq for the same list or profile.
