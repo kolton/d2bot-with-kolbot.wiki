@@ -1,10 +1,10 @@
 - **Q:**   I've posted a question on forum 5 minutes ago and I still haven't got any answer!!!   
-**A:**   Remember that we spend our precious time to help you and it's very often impossible to do it immediately. Please try to use search button and check if your question hasn't been answered before.  
+**A:**   Remember that we spend our precious time to help you and it's very often impossible to do it immediately. Please try to use search button and check if your question hasn't been answered before if not please wait **patiently**.  
 
 - **Q:**   I have a problem with my bot. What should i do??  
 **A:**   Please pastebin your config and write your current bot version. Explain all issues carefully. It's important to keep your bot up to date using latest version (every update fixes lot's of bugs).  
 
-- **Q:**   Where can I change what my pause button is??  
+- **Q:**   I don't have numeric keybord. Where can I change my pause button ??  
 **A:**   You can use this site for new [keys] (http://www.cambiaresearch.com/articles/15/javascript-char-codes-key-codes)  
 
 - **Q:**   I have a problem with my pickit.  
@@ -13,38 +13,38 @@
 - **Q:**   Which version of Kolbot should i use ??  
 **A:**    Trunk is the latest **stable** version, branches/temp is the latest **test** version. We recommend to use latest **test** version which has latest improvements and fixes and it's stable as well.  
 
-- **Q:** crashes  
-**A:**  
+- **Q:** I've noticed lot's of crashes. What can I do?    
+**A:**  Unfortunatelly due to d2bs dev inactivity not much can be done. 
 
 - **Q:** win8 crash issue  
 **A:**  
 
-- **Q:** leeching from the same account  
-**A:**  Leeching from same account isn't supported, and it's a bad idea  
+- **Q:** Leeching from the same account.  
+**A:**  Leeching from same account isn't supported, and it's a bad idea.  
 
-- **Q:** My own script  
-**A:**  3 things need to match in order for script to work
+- **Q:** I want to run my own script.  
+**A:**  You need 3 things to match in order for script to work:
 
-Myownscript.js in bots folder  
-function Myownscript() in the script  
-Scripts.Myownscript = true; in char config  
+- Myownscript.js in bots folder  
+- function Myownscript() in the script  
+- Scripts.Myownscript = true; in char config  
 
-- **Q:** mpq or raw keys  
-**A:**  
+- **Q:** Can I use mpq or raw keys in profle manager?  
+**A:**  You can use them both i.e raw kays and mpq for the same list or profile.
 
-- **Q:**  still getting RD?  
-**A:**  
+- **Q:**  I have activated RD remover and RD blocker but I'm still getting RD?  
+**A:**  Please read carefully more about [RD](https://github.com/kolton/d2bot-with-kolbot/wiki/Realm-Down) 
 
 - **Q:**  Is it possible to run more bots then 4 in one game?  
-**A:**  
+**A:**  Yes it is. There are several option to do it. [More info here]()
 
 - **Q:**  Fastmod config  
 **A:**  
 
 - **Q:**  Sandboxie  
-**A:**  
+**A:**  It's not working with Kolbot manager anymore.
 
-- **Q:**  Nobody answers my questions  
+- **Q:**  Other questions 
 **A:**  
 
 - **Q:**  
