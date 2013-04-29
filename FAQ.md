@@ -36,7 +36,7 @@
 **A:**  Please read carefully more about [RD](https://github.com/kolton/d2bot-with-kolbot/wiki/Realm-Down) 
 
 - **Q:**  Is it possible to run more bots then 4 in one game?  
-**A:**  Yes it is. There are several option to do it. [More info here]()
+**A:**  Yes it is. There are several option to do it. [More info here](https://github.com/kolton/d2bot-with-kolbot/wiki/Running-more-then-4-characters-in-the-same-game)
 
 - **Q:**  Fastmod config or packet casting.  
 **A:**  Read carefully explanations in [Character config] (https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Character-config#fastmod-config)  
