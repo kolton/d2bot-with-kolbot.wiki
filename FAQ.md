@@ -17,7 +17,7 @@
 **A:**  Unfortunatelly due to d2bs dev inactivity not much can be done. 
 
 - **Q:** win8 crash issue  
-**A:**  
+**A:**  You need to run d2bot# manager as admin and in compatibility mode. Windows 7 compatibility mode is tested and works. Try to either start hidden (tools menu) or start without minimizing (visible tick in profile editor). The win8 issue is with how the window is minimized.  
 
 - **Q:** Leeching from the same account.  
 **A:**  Leeching from same account isn't supported, and it's a bad idea.  
