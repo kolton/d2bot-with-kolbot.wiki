@@ -1,8 +1,9 @@
-In Kolbot we have two different starters for characters to join already created games.
+# In Kolbot we have two different starters for characters to join already created games.  
+- **D2BotFollow**  
+- **D2BotChannel**  
 
 
-
-1. D2BotFollow, is used to join games between players on the same computer. You have to add this file as a starter to your profile which is a leecher. Now you have to edit this file with notepad++. In this example we will set channel to "KOLBOT" exactly the same like for D2BotLead and a message "I'm a leecher". Now channel for leecher and leader are the same.
+1. **D2BotFollow**, is used to join games between players on the same computer. You have to add this file as a starter to your profile which is a leecher. Now you have to edit this file with notepad++. In this example we will set channel to "KOLBOT" exactly the same like for D2BotLead and a message "I'm a leecher". Now channel for leecher and leader are the same.
 
 `JoinChannel: "KOLBOT", // Name of the channel to join`  
     `FirstJoinMessage: "I'm leecher", // Message to say when first joining a channel, usually ".login"`
