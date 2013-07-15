@@ -1,11 +1,11 @@
-#### Using Kolbot we have two different starters for characters to join already created games. 
+##### Using Kolbot we have two different starters for characters to join already created games. 
 
 - **D2BotFollow**  
 - **D2BotChannel**  
 
 Before you start editing leecher starter, be sure to configure properly **D2BotLead**.  
 
-#### 1. **D2BotFollow**, is used to join games between players on the **same computer**. You have to add this file as a starter to your profile which is a leecher. In these example we have two leechers profiles  
+##### 1. **D2BotFollow**, is used to join games between players on the **same computer**. You have to add this file as a starter to your profile which is a leecher. In these example we have two leechers profiles  
 ![LEADER](http://strony.aster.pl/filipek/KOLBOT/Starter.jpg)  
 
 - Now you have to open and edit **D2BotFollow** file with **notepad++**. We will start with basic settings.  In this example we will set channel to **"KOLBOT"** exactly the same like for **D2BotLead** and a message **"I'm a leecher"**. Now channel for leecher and leader is the same.  
@@ -49,7 +49,7 @@ From line **36** to **48** we have an example.
 `"ANYLeecher": {JoinDelay:6}`
   
 Remember **not** to use coma at the end!    
-#### 2. **D2BotChannel**, is used to join games from both channel announcements and friend list announcements. That means that you can use this starter when want to join games that are runned on **other computer**. In this example we will join channel **"KOLBOT"** and our first message will be **"I'm from other dimension"**.  
+##### 2. **D2BotChannel**, is used to join games from both channel announcements and friend list announcements. That means that you can use this starter when want to join games that are runned on **other computer**. In this example we will join channel **"KOLBOT"** and our first message will be **"I'm from other dimension"**.  
 
 ![Channel](http://img706.imageshack.us/img706/5418/pmxx.jpg)  
 
