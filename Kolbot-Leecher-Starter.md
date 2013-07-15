@@ -1,4 +1,5 @@
-#### Using Kolbot we have two different starters for characters to join already created games. Before you start editing leecher starter, be sure to configurate properly D2BotLead.  
+#### Using Kolbot we have two different starters for characters to join already created games. 
+Before you start editing leecher starter, be sure to configure properly D2BotLead.  
 - **D2BotFollow**  
 - **D2BotChannel**  
 
@@ -23,14 +24,25 @@ We edit line **32** and focus on "Leader": ["Leecher"] at the bottom. Follow the
 
 !!! !!! !!! BE careful Profile names are CaSe SeNsItIvE !!! !!! !!!  
     
-"LeaderKolton": ["LeecherDentist", "ANYLeecher"]   
+`"LeaderKolton": ["LeecherDentist", "ANYLeecher"]`   
 If u have several leechers joining only one leader you can make it simplier like that:  
 
-var JoinSettings = {
-"LeaderKolton": ["all"]   
+`var JoinSettings = {
+"LeaderKolton": ["all"]`   
 
+If u have many leaders leechers it's not a problem you can set them all using coma between lines
 
-Now your basic settings are done and your Followers will join your Leader. You can start your bot. Here are some additional setting for more experienced users.
+`var JoinSettings = {
+"LeaderKolton": ["all"],
+"Leader2": ["leecher1","leecher2","leecher3"],  
+"Leader3": ["leecher4"]`  
+
+****Don't use coma at the end or if u have only one line settings****
+
+Now your basic settings are done and your Followers will join your Leader. You can start your bot.  
+Here are some additional setting for more experienced users. You can set join delay to your leechers.  
+From line **36** to **48** we hav an example.  
+To create advanced setting skip to line **49**
 
 // Advanced config - you don't have to edit this unless you need some of the features provided
 var AdvancedConfig = {
