@@ -1,12 +1,14 @@
-### Using Kolbot we have two different starters for characters to join already created games. Before you start editing leecher starter, be sure to configurate properly D2BotLead.  
+#### Using Kolbot we have two different starters for characters to join already created games. Before you start editing leecher starter, be sure to configurate properly D2BotLead.  
 - **D2BotFollow**  
 - **D2BotChannel**  
 
 
-1. **D2BotFollow**, is used to join games between players on the **same computer**. You have to add this file as a starter to your profile which is a leecher.  
+1. **D2BotFollow**, is used to join games between players on the **same computer**. You have to add this file as a starter to your profile which is a leecher. In these example we have two leechers profiles  
 ![LEADER](http://strony.aster.pl/filipek/KOLBOT/Starter.jpg)  
 
-Now you have to open and edit this file with notepad++. In this example we will set channel to "KOLBOT" exactly the same like for D2BotLead and a message "I'm a leecher". Now channel for leecher and leader are the same.
+Now you have to open and edit D2BotFollow file with notepad++. We will start with basic settings. In this example we will set channel to "KOLBOT" exactly the same like for D2BotLead and a message "I'm a leecher". Now channel for leecher and leader is the same.
+![Leecher](http://img849.imageshack.us/img849/7619/vxzw.jpg)
+
 
 `JoinChannel: "KOLBOT", // Name of the channel to join`  
     `FirstJoinMessage: "I'm leecher", // Message to say when first joining a channel, usually ".login"`
@@ -24,6 +26,7 @@ ConnectingTimeout: 20, // Seconds to wait before cancelling the 'Connecting...' 
 PleaseWaitTimeout: 30, // Seconds to wait before cancelling the 'Please Wait...' screen
 WaitInLineTimeout: 60, // Seconds to wait before cancelling the 'Waiting in Line...' screen
 GameDoesNotExistTimeout: 30 // Seconds to wait before cancelling the 'Game does not exist.' screen
+
 Now goes the most important part. Here we set which profile of leecher follows leaders profile. In this example our leader is profile named LeaderKolton and we have two profiles of leechers LeecherDentist and ANYLeecher.
 LEADER
 
