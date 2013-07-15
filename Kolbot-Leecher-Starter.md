@@ -32,10 +32,10 @@ If u have several leechers joining only one leader you can make it simplier like
 
 If u have many leaders leechers it's not a problem you can set them all using coma between lines
 
-`var JoinSettings = {
-"LeaderKolton": ["all"],
-"Leader2": ["leecher1","leecher2","leecher3"],  
-"Leader3": ["leecher4"]`  
+`var JoinSettings = {`  
+`"LeaderKolton": ["all"],`  
+`"Leader2": ["leecher1","leecher2","leecher3"],`  
+`"Leader3": ["leecher4"]`  
 
 ****Don't use coma at the end or if u have only one line settings****
 
@@ -44,9 +44,8 @@ Here are some additional setting for more experienced users. You can set join de
 From line **36** to **48** we hav an example.  
 To create advanced setting skip to line **49**
 
-`"LeecherDentist": {JoinDelay: 3},    
-
-"ANYLeecher": {JoinDelay:6}`
+`"LeecherDentist": {JoinDelay: 3},`  
+`"ANYLeecher": {JoinDelay:6}`
   
 Remember **not** to use coma at the end!
 
