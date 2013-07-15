@@ -1,8 +1,9 @@
 #### Using Kolbot we have two different starters for characters to join already created games. 
-Before you start editing leecher starter, be sure to configure properly **D2BotLead**.  
+
 - **D2BotFollow**  
 - **D2BotChannel**  
 
+Before you start editing leecher starter, be sure to configure properly **D2BotLead**.  
 
 1. **D2BotFollow**, is used to join games between players on the **same computer**. You have to add this file as a starter to your profile which is a leecher. In these example we have two leechers profiles  
 ![LEADER](http://strony.aster.pl/filipek/KOLBOT/Starter.jpg)  
