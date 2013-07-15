@@ -50,7 +50,9 @@ From line **36** to **48** we have an example.
 Remember **not** to use coma at the end!  
 
 
-2. D2BotChannel, is used to join games from both channel announcements and friend list announcements. That means that you can use this starter when want to join games that are runned on other computer. In this example we will join channel "KOLBOT" and our first message will be "I'm from other dimension".
+
+
+2. D2BotChannel, is used to join games from both channel announcements and friend list announcements. That means that you can use this starter when want to join games that are runned on **other computer**. In this example we will join channel "KOLBOT" and our first message will be "I'm from other dimension".
 
 var StarterConfig = {  
 JoinChannel: "KOLBOT", // Name of the channel to join  
