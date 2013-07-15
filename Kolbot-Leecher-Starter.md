@@ -51,14 +51,16 @@ From line **36** to **48** we have an example.
 Remember **not** to use coma at the end!    
 2. **D2BotChannel**, is used to join games from both channel announcements and friend list announcements. That means that you can use this starter when want to join games that are runned on **other computer**. In this example we will join channel **"KOLBOT"** and our first message will be **"I'm from other dimension"**.  
 
-![Channel](http://img69.imageshack.us/img69/5620/1qga.jpg)  
+![Channel](http://img706.imageshack.us/img706/5418/pmxx.jpg)  
 
+- Lines **2**, **3** , **4** are easy to setup.  
 
-var StarterConfig = {  
-JoinChannel: "KOLBOT", // Name of the channel to join  
-FirstJoinMessage: "I'm from other dimension", // Message to say when first joining a channel, usually ".login"  
-ChatActionsDelay: 2, // Seconds to wait in lobby before entering a channel  
-Now we have to set what games we are seeking, for example "Kolbot Baal-". If games have password we need to supply it if not please leave it blank. To use friend list you need to set a delay between retries in seconds, to disable it set to "0".
+`var StarterConfig = {`    
+`JoinChannel: "KOLBOT", // Name of the channel to join`    
+`FirstJoinMessage: "I'm from other dimension", // Message to say when first joining a channel, usually ".login"``  
+
+- Now we have to set what games we are seeking, for example "FASTBALL-" and . If games have password we need to supply it if not please leave it blank. 
+- To use friend list you need to set a delay between retries in seconds, to disable it set to "0".  
 
 // D2BotChannel settings
 Games: ["Kolbot-Baal-"], // List of games to look for. Example: Games: ["some baal-", "chaos run-"],
