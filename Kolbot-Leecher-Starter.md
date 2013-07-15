@@ -38,7 +38,7 @@ Now goes the most important part. Here we set which profile of leecher follows l
 `"Leader2": ["leecher1","leecher2","leecher3"],`  
 `"Leader3": ["leecher4"]`  
 
-**Don't use coma at the end or if u have only one line settings**
+**Don't use coma at last line or if u have only one line**
 
 - Now your basic settings are done and your Followers will join your Leader. You can start your bot.  
 Here are some additional setting for more experienced users. You can set join delay to your leechers.  
