@@ -6,17 +6,19 @@
 1. **D2BotFollow**, is used to join games between players on the **same computer**. You have to add this file as a starter to your profile which is a leecher. In these example we have two leechers profiles  
 ![LEADER](http://strony.aster.pl/filipek/KOLBOT/Starter.jpg)  
 
-Now you have to open and edit D2BotFollow file with notepad++. We will start with basic settings. In this example we will set channel to "KOLBOT" exactly the same like for D2BotLead and a message "I'm a leecher". Now channel for leecher and leader is the same.
+Now you have to open and edit **D2BotFollow** file with **notepad++**. We will start with basic settings.  In this example we will set channel to "KOLBOT" exactly the same like for **D2BotLead** and a message "I'm a leecher". Now channel for leecher and leader is the same.  
+
 ![Leecher](http://img849.imageshack.us/img849/7619/vxzw.jpg)
 
-Lines 2,3,4 are easy to setup.
+Lines 2,3,4 are easy to setup.  
+
 `JoinChannel: "KOLBOT", // Name of the channel to join`  
 `FirstJoinMessage: "I'm leecher", // Message to say when first joining a channel, usually ".login"`  
 `ChatActionsDelay: 2, // Seconds to wait in lobby before entering a channel`  
 
-Now from line 6 to 16 is some less important part and you shouldn't have to change here anything.
+Now from line 6 to 16 is some less important part and you shouldn't have to change here anything.  
 
-JoinRetryDelay: 15, // Time in seconds to wait before next join attempt
+`JoinRetryDelay: 15, // Time in seconds to wait before next join attempt
 SwitchKeyDelay: 0, // Seconds to wait before switching a used/banned key or after realm down
 
 CrashDelay: 0, // Seconds to wait after a d2 window crash
@@ -26,10 +28,10 @@ CDKeyInUseDelay: 5, // Minutes to wait before connecting again if CD-Key is in u
 ConnectingTimeout: 20, // Seconds to wait before cancelling the 'Connecting...' screen
 PleaseWaitTimeout: 30, // Seconds to wait before cancelling the 'Please Wait...' screen
 WaitInLineTimeout: 60, // Seconds to wait before cancelling the 'Waiting in Line...' screen
-GameDoesNotExistTimeout: 30 // Seconds to wait before cancelling the 'Game does not exist.' screen
+GameDoesNotExistTimeout: 30 // Seconds to wait before cancelling the 'Game does not exist.' screen`  
 
-Now goes the most important part. Here we set which profile of leecher follows leaders profile. In this example our leader is profile named LeaderKolton and we have two profiles of leechers LeecherDentist and ANYLeecher.
-LEADER
+Now goes the most important part. Here we set which profile of leecher follows leaders profile. In this example our leader is profile named **LeaderKolton** and we have two profiles of leechers **LeecherDentist** and **ANYLeecher**.
+
 
 Find these lines and focus on "Leader": ["Leecher"] at the bottom. Follow the guide we must change now Leader/leechers names of our profiles.
 
