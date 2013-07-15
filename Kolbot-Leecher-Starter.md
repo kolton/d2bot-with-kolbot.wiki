@@ -44,7 +44,8 @@ Here are some additional setting for more experienced users. You can set join de
 From line **36** to **48** we hav an example.  
 To create advanced setting skip to line **49**
 
-`"LeecherDentist": {JoinDelay: 3},  
+`"LeecherDentist": {JoinDelay: 3},    
+
 "ANYLeecher": {JoinDelay:6}`
   
 Remember **not** to use coma at the end!
