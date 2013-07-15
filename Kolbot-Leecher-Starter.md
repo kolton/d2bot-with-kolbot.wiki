@@ -9,11 +9,12 @@
 Now you have to open and edit D2BotFollow file with notepad++. We will start with basic settings. In this example we will set channel to "KOLBOT" exactly the same like for D2BotLead and a message "I'm a leecher". Now channel for leecher and leader is the same.
 ![Leecher](http://img849.imageshack.us/img849/7619/vxzw.jpg)
 
-
+Lines 2,3,4 are easy to setup.
 `JoinChannel: "KOLBOT", // Name of the channel to join`  
-    `FirstJoinMessage: "I'm leecher", // Message to say when first joining a channel, usually ".login"`
-    `ChatActionsDelay: 2, // Seconds to wait in lobby before entering a channel`  
-Now is some part less important and you shouldn't have to change here anything.
+`FirstJoinMessage: "I'm leecher", // Message to say when first joining a channel, usually ".login"`  
+`ChatActionsDelay: 2, // Seconds to wait in lobby before entering a channel`  
+
+Now from line 6 to 16 is some less important part and you shouldn't have to change here anything.
 
 JoinRetryDelay: 15, // Time in seconds to wait before next join attempt
 SwitchKeyDelay: 0, // Seconds to wait before switching a used/banned key or after realm down
