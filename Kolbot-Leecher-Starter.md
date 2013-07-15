@@ -11,7 +11,7 @@ Now you have to open and edit **D2BotFollow** file with **notepad++**. We will s
 
 ![Leecher](http://img849.imageshack.us/img849/7619/vxzw.jpg)
 
-Lines **2**,**3**,**4** are easy to setup.  
+Lines **2**, **3** , **4** are easy to setup.  
 
 `JoinChannel: **"KOLBOT"**, // Name of the channel to join`  
 `FirstJoinMessage: **"I'm leecher"**, // Message to say when first joining a channel, usually ".login"`  
@@ -27,8 +27,8 @@ We edit line **32** and focus on "Leader": ["Leecher"] at the bottom. Follow the
 `"LeaderKolton": ["LeecherDentist", "ANYLeecher"]`   
 If u have several leechers joining only one leader you can make it simplier like that:  
 
-`var JoinSettings = {
-"LeaderKolton": ["all"]`   
+`var JoinSettings = {`  
+`"LeaderKolton": ["all"]`   
 
 If u have many leaders leechers it's not a problem you can set them all using coma between lines
 
@@ -37,7 +37,7 @@ If u have many leaders leechers it's not a problem you can set them all using co
 `"Leader2": ["leecher1","leecher2","leecher3"],`  
 `"Leader3": ["leecher4"]`  
 
-****Don't use coma at the end or if u have only one line settings****
+**Don't use coma at the end or if u have only one line settings**
 
 Now your basic settings are done and your Followers will join your Leader. You can start your bot.  
 Here are some additional setting for more experienced users. You can set join delay to your leechers.  
