@@ -8,7 +8,7 @@
 
 ## Guides
 - [D2Bot#](https://github.com/kolton/d2bot-with-kolbot/wiki/D2Bot%23)
-- Stater Config
+- **Stater Config**
  - [Kolbot Leader config](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Leader-config)
  - [Kolbot Leecher config](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Leecher-Starter)
 - [Kolbot Character config](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Character-config)
