@@ -1,7 +1,13 @@
+### Step-by-step guide to Gambling System in kolbot  
 Allows lower level characters to get a steady income of gold to gamble LLD/VLLD items
 		Not recommended for rings/amulets because of their high price (unless you want 3 gold finders to supply one gambler)
 
-		Setting up:
+***
+
+## Gambling System
+1. Open and configure **Gambling.js** found in **kolbot/libs** folder
+![]()
+Setting up:
 
 		* goldFinders = PROFILE NAMES that will enter games and drop gold (profile names match window titles)
 			example: goldFinders: ["GF 1", "GF 2"], // don't remove the comma
@@ -23,3 +29,13 @@ Allows lower level characters to get a steady income of gold to gamble LLD/VLLD 
 	gambleGames: [""], // don't remove the comma
 
 	minGold: 200000, // don't remove the comma
+
+
+
+Save the changes.
+2. Open **D2Bot#** and click **Add Profile** icon ![]()
+3. Input _Profile Name_, _Diablo Path_ and use **D2BotLead.dbj** as _Entry Script_. Optionally add some CD Keys.
+![]()  
+Click OK. You're done.
+
+		
