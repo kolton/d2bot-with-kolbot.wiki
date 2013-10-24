@@ -14,7 +14,7 @@
 - [Kolbot Character config](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Character-config)
 
 ## Advanced systems
-- Gambling System
+- [Gambling System](https://github.com/kolton/d2bot-with-kolbot/wiki/Gambling-System)
 - Torch System
 - [AutoMule and TorchMule](https://github.com/kolton/d2bot-with-kolbot/wiki/AutoMule-and-TorchMule)
 
