@@ -10,39 +10,25 @@ Allows lower level characters to get a steady income of gold to gamble LLD/VLLD 
 ![Gambling](http://strony.aster.pl/filipek/KOLBOT/gambling.jpg)  
 Setting up:
 
-"Gamble Team 1": { // Put a unique team name here.
+* "Gamble Team 1" Put your disired name here **GOLD** in our example.
 
 * goldFinders = PROFILE NAMES that will enter games and drop gold (profile names match window titles)
-			example: goldFinders: ["GF 1", "GF 2"], // don't remove the comma
+		in our example: goldFinders: ["dr1","dr2","dr3","dr4","dr5","dr6","dr7","dr8","dr9"], 
 
 * gamblers = PROFILE NAMES that gamble and pick up gold dropped by gold finders
-			example: gamblers: ["Gamble 1", "Gamble 2"], // don't remove the comma
+		in our example: gamblers: ["drGambler"], 
 
 * gambleGames = games that gold finders will join, don't use numbers. NOTE: d2 always makes first letter of game name uppercase
-			example: gambleGames: ["Gamble1-", "Gamble2-"], // don't remove the comma
+		in our example: gambleGames: ["nogamblenofun-"], 
 
-* goldTrigger: 2500000, // Minimum amount of gold before giving it to gamblers.
+* goldTrigger: 2000000, // Minimum amount of gold before giving it to gamblers.
 
-* goldReserve: 200000 // Amount of gold to keep after dropping.
+* goldReserve: 100000 // Amount of gold to keep after dropping.
 			
-Once set up properly, the gold finders will run their own games and join gamblers' games when they're out of gold.
-	
+Once set up properly, the gold finders will run their own games and join gamblers' games when they're out of gold.  
+Save the changes.  
 
-"GOLD": {
-			goldFinders: ["dr1","dr2","dr3","dr4","dr5","dr6","dr7","dr8","dr9"],
-			gamblers: ["drGambler"],
-			gambleGames: ["nogamblenofun-"],
-
-			goldTrigger: 2000000,
-			goldReserve: 100000
-		}
-	
-
-
-
-
-Save the changes.
-2. Open **D2Bot#** and click **Add Profile** icon ![]()
+2. Open **D2Bot#** and click **Add Profile** icon and add your drGambler profle
 3. Input _Profile Name_, _Diablo Path_ and use **D2BotLead.dbj** as _Entry Script_. Optionally add some CD Keys.
 ![]()  
 Click OK. You're done.
