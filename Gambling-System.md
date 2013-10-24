@@ -7,7 +7,7 @@ Allows lower level characters to get a steady income of gold to gamble LLD/VLLD 
 
 ## Gambling System
 1. Open and configure **Gambling.js** found in **kolbot/libs** folder
-![]()
+![Gambling](http://strony.aster.pl/filipek/KOLBOT/gambling.jpg)  
 Setting up:
 
 "Gamble Team 1": { // Put a unique team name here.
