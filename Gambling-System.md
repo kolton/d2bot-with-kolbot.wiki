@@ -28,9 +28,9 @@ Setting up:
 Once set up properly, the gold finders will run their own games and join gamblers' games when they're out of gold.  
 Save the changes.  
 
-2. Open **D2Bot#** and click **Add Profile** icon and add your drGambler profle
-3. Input _Profile Name_, _Diablo Path_ and use **D2BotLead.dbj** as _Entry Script_. Optionally add some CD Keys.
-![]()  
+2. Open **D2Bot#** and click **Add Profile** icon and add your **drGambler** profle
+3. Input _Profile Name_, _Diablo Path_ and use **D2BotLead.dbj** as _Entry Script_ and add some CD Keys.
+4. Remember to add proper game name **nogamblenofun-** in your profile and add **password**!!!  
 Click OK. You're done.
 
 		
