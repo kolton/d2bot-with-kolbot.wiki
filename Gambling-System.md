@@ -1,5 +1,5 @@
 ### Step-by-step guide to Gambling System in kolbot  
-Allows lower level characters to get a steady income of gold to gamble LLD/VLLD items
+Allows lower level characters to get a steady income of gold to gamble **LLD/VLLD** items
 		Not recommended for rings/amulets because of their high price (unless you want 3 gold finders to supply one gambler).It's possible to have multiple teams of gamblers/gold finders. Individual entries are separated by commas.  
 
 
@@ -13,13 +13,13 @@ Setting up:
 * "Gamble Team 1" Put your disired name here **GOLD** in our example.
 
 * goldFinders = PROFILE NAMES that will enter games and drop gold (profile names match window titles)
-		in our **example**: goldFinders: ["dr1","dr2","dr3","dr4","dr5","dr6","dr7","dr8","dr9"], 
+		in our **example: goldFinders: ["dr1","dr2","dr3","dr4","dr5","dr6","dr7","dr8","dr9"],** 
 
 * gamblers = PROFILE NAMES that gamble and pick up gold dropped by gold finders
-		in our **example**: gamblers: ["drGambler"], 
+		in our **example: gamblers: ["drGambler"],** 
 
 * gambleGames = games that gold finders will join, don't use numbers. NOTE: d2 always makes first letter of game name uppercase
-		in our **example**: gambleGames: ["nogamblenofun-"], 
+		in our **example: gambleGames: ["nogamblenofun-"],** 
 
 * goldTrigger: 2000000, // Minimum amount of gold before giving it to gamblers.
 
