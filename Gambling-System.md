@@ -36,4 +36,15 @@ Save profile.
 THATS ALL ENJOY
 
 
+***  
+
+
+### Temporary fix for gambler not stashing properly  
+
+Just overwrite your gambler.js in d2bs\kolbot\libs\bots\gambler.js with this  
+
+http://pastebin.com/BkQ6QXF2  
+
+
+
 		
