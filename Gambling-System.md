@@ -43,7 +43,7 @@ THATS ALL ENJOY
 
 Just overwrite your gambler.js in d2bs\kolbot\libs\bots\gambler.js with this  
 
-http://pastebin.com/BkQ6QXF2  
+[Fixed Gambler.js](http://pastebin.com/BkQ6QXF2)  
 
 
 
