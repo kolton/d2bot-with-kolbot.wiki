@@ -41,9 +41,11 @@ THATS ALL ENJOY
 
 ### Temporary fix for gambler not stashing properly  
 
-Just overwrite **ALL** your gambler.js in d2bs\kolbot\libs\bots\gambler.js with this  
+Just overwrite your old **Gamble.js** in **d2bs\kolbot\libs\bots\** with this  
 
-[Fixed Gambler.js](http://pastebin.com/BkQ6QXF2)  
+[Fixed Gamble.js](http://pastebin.com/BkQ6QXF2)  
+
+**DON'T CHANGE Gambling.js in your \d2bs\kolbot\libs\**
 
 
 
