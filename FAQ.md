@@ -3,8 +3,11 @@
 
 - **Q:**   I have a problem with my bot. What should i do??  
 **A:**   Please pastebin your config and write your current bot version. Explain all issues carefully. It's important to keep your bot up to date using latest version (every update fixes lot's of bugs).  
-  Here you can find [latest Kolbot](https://github.com/kolton/d2bot-with-kolbot/tree/Temp)
+  **Here you can find [latest Kolbot](https://github.com/kolton/d2bot-with-kolbot/tree/Temp)**
 
+- **Q:**   I have the latest temp version installed. I still got lots of crashes what can i do??  
+**A:**  We encourage you to use latest core.   
+  **In this thread you can find more info about[latest Core](http://www.blizzhackers.cc/viewtopic.php?f=204&t=495817)**
 - **Q:**   I don't have numeric keybord. Where can I change my pause button ??  
 **A:**   You can use this site for new [keys] (http://www.cambiaresearch.com/articles/15/javascript-char-codes-key-codes)  
 
