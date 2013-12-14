@@ -7,7 +7,7 @@
 
 - **Q:**   I have the latest temp version installed. I still got lots of crashes what can i do??  
 **A:**  We encourage you to use latest core.   
-  **In this thread you can find more info about[latest Core](http://www.blizzhackers.cc/viewtopic.php?f=204&t=495817)**
+  **In this thread you can find more info about [latest Core](http://www.blizzhackers.cc/viewtopic.php?f=204&t=495817)**
 - **Q:**   I don't have numeric keybord. Where can I change my pause button ??  
 **A:**   You can use this site for new [keys] (http://www.cambiaresearch.com/articles/15/javascript-char-codes-key-codes)  
 
