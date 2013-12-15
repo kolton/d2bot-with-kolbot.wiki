@@ -10,15 +10,13 @@
   **In this thread you can find more info about [latest Core](http://www.blizzhackers.cc/viewtopic.php?f=204&t=495817)**
 - **Q:**   I don't have numeric keybord. Where can I change my pause button ??  
 **A:**   You can use this site for new [keys] (http://www.cambiaresearch.com/articles/15/javascript-char-codes-key-codes)  
+Now edit tools/toolsthread.js and find thius.keyEvent function.  
 
 - **Q:**   I have a problem with my pickit.  
 **A:**   Please check this page about [pickit](https://github.com/kolton/d2bot-with-kolbot/wiki/Pickit)
 
 - **Q:**   Which version of Kolbot should i use ??  
 **A:**    Trunk is the latest **stable** version, branches/temp is the latest **test** version. We recommend to use latest **test** version which has latest improvements and fixes and it's stable as well.  
-
-- **Q:** I've noticed lot's of crashes. What can I do?    
-**A:**  Unfortunatelly due to d2bs dev inactivity not much can be done. 
 
 - **Q:** win8 crash issue  
 **A:**  You need to run d2bot# manager as admin and in compatibility mode. Windows 7 compatibility mode is tested and works. Try to either start hidden (tools menu) or start without minimizing (visible tick in profile editor). The win8 issue is with how the window is minimized.  
