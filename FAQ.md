@@ -10,7 +10,7 @@
   **In this thread you can find more info about [latest Core](http://www.blizzhackers.cc/viewtopic.php?f=204&t=495817)**
 - **Q:**   I don't have numeric keybord. Where can I change my pause button ??  
 **A:**   You can use this site for new [keys] (http://www.cambiaresearch.com/articles/15/javascript-char-codes-key-codes)  
-Now edit tools/toolsthread.js and find thius.keyEvent function.  
+Now edit tools/toolsthread.js and find this.keyEvent function.  
 
 - **Q:**   I have a problem with my pickit.  
 **A:**   Please check this page about [pickit](https://github.com/kolton/d2bot-with-kolbot/wiki/Pickit)
