@@ -4,7 +4,7 @@
 
 Simply **Add profile** and fill all the gaps carefully reading [D2Bot#](https://github.com/kolton/d2bot-with-kolbot/wiki/D2Bot%23) before.  
 
-![Basic1](http://imageshack.com/a/img268/6568/co3w.jpg)  
+![Basic1](http://imageshack.com/a/img839/2671/b7gp.jpg)  
 
 1. Click to add a profile  
 
