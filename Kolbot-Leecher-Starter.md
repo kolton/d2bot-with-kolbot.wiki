@@ -6,7 +6,7 @@
 Before you start editing leecher starter, be sure to configure properly **D2BotLead**.  
 
 ##### 1. **D2BotFollow**, is used to join games between players on the **same computer**. You have to add this file as a starter to your profile which is a leecher. In these example we have two leechers profiles  
-![LEADER](http://strony.aster.pl/filipek/KOLBOT/Starter.jpg)  
+![LEADER](http://imageshack.com/a/img856/562/aubo.jpg)  
 
 - Now you have to open and edit **D2BotFollow** file with **notepad++**. We will start with basic settings.  In this example we will set channel to **"KOLBOT"** exactly the same like for **D2BotLead** and a message **"I'm a leecher"**. Now channel for leecher and leader is the same.  
 
