@@ -4,7 +4,7 @@
 
 Simply **Add profile** and fill all the gaps carefully reading [D2Bot#](https://github.com/kolton/d2bot-with-kolbot/wiki/D2Bot%23) before.  
 
-![Basic1](http://strony.aster.pl/filipek/KOLBOT/basic.jpg)  
+![Basic1](http://imageshack.com/a/img268/6568/co3w.jpg)  
 
 1. Click to add a profile  
 
@@ -21,9 +21,9 @@ Simply **Add profile** and fill all the gaps carefully reading [D2Bot#](https://
 7. You can make your window always visible and set always in the same location (great for recording)
 
   ###Now you have to set your keys list properly  
-  ![Key](http://strony.aster.pl/filipek/KOLBOT/keylist.jpg)  
+  ![Key](http://imageshack.com/a/img191/8541/5x9u.jpg)  
   ###Half of settings are already done.  
-  ![Basic2](http://strony.aster.pl/filipek/KOLBOT/basic2.jpg)  
+  ![Basic2](http://imageshack.com/a/img703/6940/55o9.jpg)  
 
 8. Here you can set difficulty of created game( **D2BotLead** only) by profile that makes game
 
