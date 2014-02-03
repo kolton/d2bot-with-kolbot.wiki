@@ -67,7 +67,7 @@ Here starts part for more advanced users when few profiles that are creating gam
  
 
 
-![D2BotMap.jpg](http://strony.aster.pl/filipek/KOLBOT/D2BotMap.jpg)   
+![D2BotMap.jpg](http://imageshack.com/a/img542/2706/ybvx.jpg)   
      
 
 
