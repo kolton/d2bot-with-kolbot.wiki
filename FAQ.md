@@ -3,7 +3,7 @@
 
 - **Q:**   I have a problem with my bot. What should i do??  
 **A:**   Please pastebin your config and write your current bot version. Explain all issues carefully. It's important to keep your bot up to date using latest version (every update fixes lot's of bugs).  
-  **Here you can find [latest Kolbot](https://github.com/kolton/d2bot-with-kolbot/tree/Temp)**
+  **Here you can find [latest Kolbot](https://github.com/kolton/d2bot-with-kolbot/)**
 
 - **Q:**   I have the latest temp version installed. I still got lots of crashes what can i do??  
 **A:**  We encourage you to use latest core.   
