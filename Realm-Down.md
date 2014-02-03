@@ -8,7 +8,7 @@ D2Bot# has some special features preventing from getting restricted from realm. 
 
 If you login too often (this comes from swapping cd-keys too often or crashing) or continue getting Realm Down, you will get **"Unable to connect" (UTC)**. There are no known workarounds other than IP change. A typical UTC restriction lasts between 1 and 12 hours.
  
-![Unable to connect](http://strony.aster.pl/filipek/KOLBOT/UTC.jpg) 
+![Unable to connect](http://imageshack.com/a/img534/8476/dt63.jpg) 
 
 ###How to prevent RD and UTC?###
 
