@@ -1,6 +1,6 @@
 A **Realm down (RD)** is a temporary IP ban typically resulting from creating or joining too many games in a certain time.  
 
-![Realm Down](http://strony.aster.pl/filipek/KOLBOT/RD.jpg)  
+![Realm Down](http://imageshack.com/a/img822/5444/9uo2.jpg)  
 
 D2Bot# has some special features preventing from getting restricted from realm. It's a:  
 - **Realm down blocker**  prevents you from getting kicked off the realm after you get RD. When your keys are flagged you cannot join or create games it's time to change your key to a "fresh" one.  
