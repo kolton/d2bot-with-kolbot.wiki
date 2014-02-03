@@ -3,7 +3,7 @@
 Your Character config file can be found in **\d2bs\kolbot\libs\config\**  
 To edit file use notepad++ 
 
-![Notepad](http://strony.aster.pl/filipek/KOLBOT/notepad.jpg)  
+![Notepad](http://imageshack.com/a/img842/279/9gv2.jpg)  
 
 ###NOTE: To set up everything correctly  you need to understand two simple commands used to configure!!!###
 - first is **true** or **false** (case sensitive)  
