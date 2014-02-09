@@ -19,7 +19,7 @@ After you download file you have 4 more steps to do :
   
 Enjoy Tomato
 
-![TOMATO](http://strony.aster.pl/filipek/KOLBOT/Tomato.jpg)
+![TOMATO](http://imageshack.com/a/img600/7031/5qig.jpg)
   
 
 Now we will install srelay to run our proxy    
@@ -38,7 +38,7 @@ iptables -I INPUT -i vlan1 -s xx.xxx.xx.xx/32 -p tcp --dport 2020 -j ACCEPT
 ### **!!!It's for your protection that only you can access your proxy!!!  **
 
   
-![TOMATO2](http://strony.aster.pl/filipek/KOLBOT/Tomato2.jpg)
+![TOMATO2](http://imageshack.com/a/img546/4977/t650.jpg)
   
     
 Now it's just a piece of cake.  
@@ -47,20 +47,20 @@ Run proxifier and add proxy server port number depends on what you set.
 In this example it's 2020     
 
   
-![TOMATO3](http://strony.aster.pl/filipek/KOLBOT/proxy.jpg)  
+![TOMATO3](http://imageshack.com/a/img855/5898/8bln.jpg)  
  
    
 Now you need to add some rules.  
 For example game.exe must be run directly and game1.exe via proxy.  
 
     
-![TOMATO6](http://strony.aster.pl/filipek/KOLBOT/proxy2.jpg)
+![TOMATO6](http://imageshack.com/a/img819/146/vk0y.jpg)
 
   
 And last thing to do is to change in kolbot manager Diablo path from game.exe to game1.exe( if you want this profile to be run via proxy)  
 
 
-![TOMATO5](http://strony.aster.pl/filipek/KOLBOT/kolbot.jpg)
+![TOMATO5](http://imageshack.com/a/img834/2939/dx41.jpg)
   
   
 #That's all now you can enjoy your proxy!  
