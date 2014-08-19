@@ -53,7 +53,7 @@ Supported parameters:
 -direct -txt = Load custom Diablo 2 mods from Data folder in Diablo 2 folder.  
 **-L = Loader mode. This prevents scripts from running.**  
 **-ftj = Lowers the time before Failed to Join message is displayed.**  
-**Don't use -skiptobnet parameter because it interferes with CD-Key loading**
+**Don't use -skiptobnet parameter because it interferes with CD-Key loading.**
 
 15. Set a Diablo 2 Path to Game.exe  
 Different executable names like Game2.exe are accepted.
