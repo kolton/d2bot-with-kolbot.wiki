@@ -1,5 +1,3 @@
-## D2Bot# Manager Quick Start Guide
-
 **Main D2Bot# Screen**  
 Click the add profile button:
 
