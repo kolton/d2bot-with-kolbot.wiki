@@ -1,56 +1,81 @@
-###To start your bot you need to :###
+## D2Bot# Manager Quick Start Guide
 
-- create profile in Kolbot manager  
+**Main D2Bot# Screen**  
+Click the add profile button:
 
-Simply **Add profile** and fill all the gaps carefully reading [D2Bot#](https://github.com/kolton/d2bot-with-kolbot/wiki/D2Bot%23) before.  
+![IMG1](http://i.imgur.com/UtEG1gM.png)  
 
-![Basic1](http://imageshack.com/a/img839/2671/b7gp.jpg)  
+**Profile Configuration Screen**  
+![IMG2](http://i.imgur.com/yeIpgp1.png)  
 
-1. Click to add a profile  
+1. Enter a profile name. Should be 4-14 characters long.  
+**Don't put any special characters like * < > etc. or the bot won't load.**  
+**Diablo II window title will be renamed to profile name.**  
 
-2. Choose a name of your profile, it will be also the name of your **window**  
+2. Enter Account Name.  
 
-3. Fill your account name and password  
+3. Enter Account Password.  
 
-4. Set your **character** that you want to run **(CasE SENsitiVe)**  
+4. Enter Character Name.  
 
-5. Choose a game name for your leader **(D2BotLead)** that creates games ( you can skip it for other entry script)  
+5. Enter Game Name. Numbers will be added at the end automatically.  
 
-6. If you want to run public games leave password **empty**  
+6. Enter Game Password. Leave Blank to make public games.  
 
-7. You can make your window always visible and set always in the same location (great for recording)
+7. Check to show the game window upon loading. Uncheck to load minimized.  
 
-  ###Now you have to set your keys list properly  
-  ![Key](http://imageshack.com/a/img191/8541/5x9u.jpg)  
-  ###Half of settings are already done.  
-  ![Basic2](http://imageshack.com/a/img703/6940/55o9.jpg)  
+8. Check and set screen coordinates where to display the game window.  
+**Required Visible to be checked.**  
 
-8. Here you can set difficulty of created game( **D2BotLead** only) by profile that makes game
+9. Enter a Key List Name to create a new CD-Key List.  
+**You must enter a name in order for the list to be saved.**  
+Leave blank if you only want to use installed CD-Key.  
 
-9. Simply choose your realm  
+10. CD-Keys.    
+**When using .mpq files:**  
+The .mpq file must be in Diablo 2 installation folder.  
+Do not put anything in Classic/Expansion fields.    
+**When using raw CD-Key input:**  
+The Key Name must not contain ".mpq".  
+Put Classic CD-Key in the Classic field and LoD CD-Key in the Expansion field.  
+The CD-Keys in Classic/Expansion fields must not have any dashes or spaces.  
+Supports both 16-digit and 26-digit CD-Keys, but you can not mix 16-digit Classic with 26-digit Expansion and vice versa.  
 
-10. Fill your mode (Battle.net by default)  
- 
-11. Here you can enter lot's of optional parameters. More info you can find here [D2Bot#](https://github.com/kolton/d2bot-with-kolbot/wiki/D2Bot%23)  
+11. Set Game Difficulty.
 
-12. In this gap you **must** provide path to your Diablo directory. When using [proxy](https://github.com/kolton/d2bot-with-kolbot/wiki/Setting-proxy-server-on-your-friends-router) you must have more game*.exe  
- 
-13. **Very** important part of settings. You must choose your **entry script** and set up your [Starter config](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Starter-config). **Read it carefully**  
+12. Set Game Realm.
 
-14. You can enable scheduler and define when you want to pause resume your bot.  
+13. Set Game Mode - Single Player or Battle.net.
 
-15. When limit memory is exceeded profile would be restarted (200MB is safe here).  
+14. Enter Command-Line Parameters.
+Supported parameters:  
+-w = Windowed mode  
+-ns = No Sound  
+-lq = Low Graphics Quality  
+-direct -txt = Load custom Diablo 2 mods from Data folder in Diablo 2 folder.  
+**-L = Loader mode. This prevents scripts from running.**  
+**-ftj = Lowers the time before Failed to Join message is displayed.**  
+**Don't use -skiptobnet parameter because it interferes with CD-Key loading**
 
-16. Put your number of games after which key will be changed (i.e 7)  
+15. Set a Diablo 2 Path to Game.exe  
+Different executable names like Game2.exe are accepted.
 
-17. Enable RDBlocker to prevent getting kicked from Battle.net when Realm Down is triggered.  
-  **(TURN OFF FOR MULE PROFILE)**
+16. Set an Entry Script (also known as Starter)  
+D2BotLead.dbj is used to make games.  
+D2BotFollow.dbj is used to join other profiles' games on the same computer.  
+D2BotChannel.dbj is used to join friend list and channel announcements.  
+D2BotMuleLog.dbj is used to run the Mule Logger.  
+D2BotMule.dbj is used on the Mule profile.  
+D2BotBlank.dbj is used to manually login and make/join games. In-game scripts will still load once you enter a game.
 
-18. Enable your scheduler for profile. Format is HH:MM.  
+17. Check to enable RD-Blocker  
+Prevents getting kicked from lobby when you get a Realm Down.  
+This works by preventing disconnection from the MCP server.  
+Because the connection to MCP is always alive, it's not possible to change accounts.  
+Do not use on mule profile.  
+Reference link: http://www.blizzhackers.cc/viewtopic.php?t=455452
 
-
-###All done! Now apply all your settings###
-
-- set your [Character config](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Character-config) file  
-
-###Now you can enjoy KOLBOT!!!###
+## Notes
+You can make any number of profiles.  
+You can use the same CD-Key list on different profiles or make one for each.  
+Installation CD-Key is ignored when using Key List. You will have to add that CD-Key to the list.
