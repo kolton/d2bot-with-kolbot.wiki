@@ -22,7 +22,7 @@ Click the add profile button:
 
 7. Check to show the game window upon loading. Uncheck to load minimized.  
 
-8. Check and set screen coordinates where to display the game window.  
+8. Set the screen coordinates where to display the game window.  
 **Required Visible to be checked.**  
 
 9. Enter a Key List Name to create a new CD-Key List.  
