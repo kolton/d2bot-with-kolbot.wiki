@@ -73,6 +73,8 @@ Because the connection to MCP is always alive, it's not possible to change accou
 Do not use on mule profile.  
 Reference link: http://www.blizzhackers.cc/viewtopic.php?t=455452
 
+Press OK to save profile.
+
 ## Notes
 You can make any number of profiles.  
 You can use the same CD-Key list on different profiles or make one for each.  
