@@ -4,7 +4,7 @@
 - [FAQ](https://github.com/kolton/d2bot-with-kolbot/wiki/FAQ)
 - [Installing d2bot# with kolbot](https://github.com/kolton/d2bot-with-kolbot/wiki/Installing-d2bot%23-with-kolbot)
 - [.dbj .dbl syntax highlighting](https://github.com/kolton/d2bot-with-kolbot/wiki/.dbj-.dbl-syntax-highlighting)
-- [D2Bot# Quick Start](https://github.com/kolton/d2bot-with-kolbot/wiki/Basic-Configuration)
+- [D2Bot# Quick Start](https://github.com/kolton/d2bot-with-kolbot/wiki/D2Bot%23-Manager-Quick-Start-Guide)
 
 ## Guides
 - [D2Bot#](https://github.com/kolton/d2bot-with-kolbot/wiki/D2Bot%23)
