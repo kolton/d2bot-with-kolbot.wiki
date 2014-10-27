@@ -1,6 +1,6 @@
 # Step 1.
 Update manager to latest version:
-[Oficial link](https://www.assembla.com/spaces/d2bs/documents/dLp8yE4FWr47Jcdmr6bg7m/download/dLp8yE4FWr47Jcdmr6bg7m)
+[Official link](https://www.assembla.com/spaces/d2bs/documents/dLp8yE4FWr47Jcdmr6bg7m/download/dLp8yE4FWr47Jcdmr6bg7m)
 
 # Step 2.
 Add irc profile. (red frame)
