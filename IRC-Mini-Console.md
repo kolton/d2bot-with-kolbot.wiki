@@ -7,7 +7,7 @@ Add irc profile. (red frame)
 
 ![](http://i.imgur.com/fYNiFQu.png)
 
-1. Profile name
+1. profile name
 
 2. server adres and port
 
@@ -21,7 +21,7 @@ Add irc profile. (red frame)
 
 7. our secret password
 
-8. our secter prefix
+8. our secret prefix
 
 *msg channel
 
@@ -46,16 +46,18 @@ you should get msg from ircbot:
 
 ` from console     - You have been Identified`
 
-now u can use all command.
+now you can use all commands.
 
-# Command List
+# Commands List
+`.identify "password"` login
+
 `.stop profilename` stop profile
 
-`.stop all` stop all profiles (!IRC profile will be stopped too)
+`.stop all` stop all profiles (**including IRC profile**)
 
 `.start profilename/all` start one profile / all profiles
 
-`.mule profilename/all` send mule request for profile / all profiles
+`.mule profilename/all` send mule request for profile / all profiles (don't work :|)
 
 `.status profilename/all` list current profile status/list all running profiles
 
