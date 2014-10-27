@@ -31,6 +31,8 @@
 - [Setting proxy server on your friends router](https://github.com/kolton/d2bot-with-kolbot/wiki/Setting-proxy-server-on-your-friends-router)  
 - [Realm Down](https://github.com/kolton/d2bot-with-kolbot/wiki/Realm-Down)  
 - [Pickit](https://github.com/kolton/d2bot-with-kolbot/wiki/Pickit)  
+- [IRC Mini Console](https://github.com/kolton/d2bot-with-kolbot/wiki/IRC-Mini-Console)
+
 
 ## About
 - D2Bot# features
