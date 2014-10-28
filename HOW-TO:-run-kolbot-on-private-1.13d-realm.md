@@ -25,3 +25,9 @@ Have fun and good luck
 
 # NOTES
 If you want disable that, just remove or comment line (#) in `hosts` file
+
+Realm addresses:
+- europe.battle.net
+- uswest.battle.net
+- useast.battle.net
+- asia.battle.net
