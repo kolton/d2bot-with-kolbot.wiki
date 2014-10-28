@@ -33,6 +33,7 @@
 - [Pickit](https://github.com/kolton/d2bot-with-kolbot/wiki/Pickit)  
 - [IRC Bot: standard](https://github.com/kolton/d2bot-with-kolbot/wiki/IRC-bot:-standard)
 - IRC Bot: advanced
+- [Run kolbot on private 1.13d server](https://github.com/kolton/d2bot-with-kolbot/wiki/HOW-TO:-run-kolbot-on-private-1.13d-realm)
 
 
 ## About
