@@ -5,6 +5,7 @@
 - [Installing d2bot# with kolbot](https://github.com/kolton/d2bot-with-kolbot/wiki/Installing-d2bot%23-with-kolbot)
 - [.dbj .dbl syntax highlighting](https://github.com/kolton/d2bot-with-kolbot/wiki/.dbj-.dbl-syntax-highlighting)
 - [D2Bot# Quick Start](https://github.com/kolton/d2bot-with-kolbot/wiki/D2Bot%23-Manager-Quick-Start-Guide)
+- [Update Links](https://github.com/kolton/d2bot-with-kolbot/wiki/Update-links)
 
 ## Guides
 - [D2Bot#](https://github.com/kolton/d2bot-with-kolbot/wiki/D2Bot%23)
