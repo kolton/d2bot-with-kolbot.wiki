@@ -81,7 +81,7 @@ New D2Bot support one big list of your keys for every profile what you have (rec
  2. Hide all Diablo2 windows
  3. If you have slow PC you can increase response time to avoid crashes
  4. Delay for loading scripts. Usefull for slow PC.
- 5. Automaticly hide all starting profiles (Visible from profile config owerwrite that)
+ 5. Automaticly hide all starting profiles (Visible from profile config overwrite that)
  6. Show mule account and mule name on item image in Char Viewer
  7. If you moved old mule files and you dont see them in manager use that to reload.
  8. Kill all game.exe. Very usefull if you have issues with keys used by your self
