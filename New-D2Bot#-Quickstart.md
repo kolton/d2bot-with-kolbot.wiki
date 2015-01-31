@@ -75,3 +75,18 @@ New D2Bot support one big list of your keys for every profile what you have (rec
  17. if you want use your schedule plan enable this
  18. if enabled window dont hide automaticly with "start hidden" option
  19. prevent disconnecting from realm
+
+## Scheduler
+ That is optional and no needed to get your bots working
+
+![Scheduler](http://i.imgur.com/3MkOoP5.png)
+ 1. Type in schedule name (MUST)
+ 2. Follow example from sshot to set timeframes.
+  - format is HH:MM:SS and use 24h format
+  - in this case any profile what use this schedule plan will:
+   - start at 8:00AM and stop at 9:00AM
+   - start at 10:00AM and stop at 11:23AM
+   - start at 6:00PM and stop at 11:48PM
+
+What that do ?
+ - If you enable sheduler in profile config D2Bot will automaticly start bots if current local time is beetween Start Time and End Time
