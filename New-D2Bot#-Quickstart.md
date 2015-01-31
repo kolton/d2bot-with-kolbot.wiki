@@ -1,7 +1,6 @@
 ##  Before start
 * Before you start please be sure you run D2Bot.exe in Administrator mode (and Windows 7 Compatibility mode if you are Windows 8/8.1 user)
 * Be sure you have installed:
- - Microsoft Visual C++ 2005 Redistributable
  - Microsoft Visual C++ 2008 Redistributable
  - Microsoft Visual C++ 2010 Redistributable
  - Microsoft .NET Framework 4.5 (or higher)
@@ -57,13 +56,13 @@ New D2Bot support one big list of your keys for every profile what you have (rec
  7. realm
  8. mode: Single playr or Battle.net
  9. parameters.
-  - **-F** use it for 1.5 core
-  - **-w** windows mode
-  - **-lq** lowquality
-  - **-ns** no sound
-  - **-L** loader. use it if you want start more Diablo w/o running any script
- 10. patch to game.exe (or any copy of game.exe if you use proxys)
- 11. entry point select one from **kolbot** folder
+  - **-F** does not load unnecessary libraries
+  - **-w** windows mode (this option is must. D2BS dont work in ful screen mode)
+  - **-lq** lowquality (use it for low quality gfx)
+  - **-ns** disable sound in game
+  - **-L** loader mode. use it if you want start more Diablo w/o running any script
+ 10. path to game.exe (or any copy of game.exe if you use proxys)
+ 11. entry point - select one from **kolbot** folder
   - **D2BotLead.dbj** start as leader/singe mf char
   - **D2BotFollow.dbj** start as follower. join defined leader. Must be set inside file.
   - **D2BotMap.dbj** manual play with maphack
@@ -75,6 +74,18 @@ New D2Bot support one big list of your keys for every profile what you have (rec
  17. if you want use your schedule plan enable this
  18. if enabled window dont hide automaticly with "start hidden" option
  19. prevent disconnecting from realm
+
+## Tools Menu
+ ![](http://i.imgur.com/U20n5E9.png)
+ 1. Show all hidden Diablo2 windows
+ 2. Hide all Diablo2 windows
+ 3. If you have slow PC you can increase response time to avoid crashes
+ 4. Delay for loading scripts. Usefull for slow PC.
+ 5. Automaticly hide all starting profiles (Visible from profile config owerwrite that)
+ 6. Show mule account and mule name on item image in Char Viewer
+ 7. If you moved old mule files and you dont see them in manager use that to reload.
+ 8. Kill all game.exe. Very usefull if you have issues with keys used by your self
+ 9. If you dont know what it is dont use it.
 
 ## Scheduler
  That is optional and no needed to get your bots working
