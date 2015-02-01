@@ -38,7 +38,7 @@ that is your bot manager.
 
 New D2Bot support one big list of your keys for every profile what you have (recommended)
  - **Type you keylist name in RED FRAME (if you skip this your keys wont save)**
- - add your keys to list (dont mix Raw16 keys with Raw24 keys!)
+ - add your keys to list (dont mix Raw16 keys with Raw26 keys!)
   - for mpq files just type filename with extension. mpq files must be in diablo folder
   - for raw keys you must type unique name in first column. classic key in second and lod key in 3rd. 
  - click OK
