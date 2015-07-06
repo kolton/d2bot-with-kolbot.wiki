@@ -53,7 +53,7 @@ now you can use all commands.
 
 `.stop profilename` stop profile
 
-`.stop all` stop all profiles (**including IRC profile**)
+`.stop all` stop all profiles (excluding IRC profile)
 
 `.start profilename/all` start one profile / all profiles
 
