@@ -6,6 +6,7 @@
 - [.dbj .dbl syntax highlighting](https://github.com/kolton/d2bot-with-kolbot/wiki/.dbj-.dbl-syntax-highlighting)
 - [D2Bot# Quick Start](https://github.com/kolton/d2bot-with-kolbot/wiki/D2Bot%23-Manager-Quick-Start-Guide)
  - [New D2Bot# Overview](https://github.com/kolton/d2bot-with-kolbot/wiki/New-D2Bot%23)
+- [Version Hack Install (how to bot on 1.14d)](https://github.com/DetectiveSquirrel/Version-Hack-Guide-1.14d/blob/master/README.md)
 
 ## Guides
 - [D2Bot#](https://github.com/kolton/d2bot-with-kolbot/wiki/D2Bot%23)
