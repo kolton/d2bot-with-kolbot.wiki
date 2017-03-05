@@ -37,7 +37,7 @@ Do not put anything in Classic/Expansion fields.
 The Key Name must not contain ".mpq".  
 Put Classic CD-Key in the Classic field and LoD CD-Key in the Expansion field.  
 **The CD-Keys in Classic/Expansion fields must not have any dashes or spaces.**  
-Supports both 16-digit and 26-digit CD-Keys, but you can not mix 16-digit Classic with 26-digit Expansion and vice versa.  
+Supports both 16-digit and 26-digit CD-Keys, and you can mix 16-digit Classic with 26-digit Expansion and vice versa.  
 
 11. Set Game Difficulty.
 
