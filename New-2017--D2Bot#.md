@@ -66,14 +66,15 @@ New D2Bot support one big list of your keys for every profile what you have (rec
   - **D2BotLead.dbj** start as leader/singe mf char
   - **D2BotFollow.dbj** start as follower. join defined leader. Must be set inside file.
   - **D2BotMap.dbj** manual play with maphack
+etc
  12. select your keylist. if you dont do that bot load with key from instalation
  13. optional select scheduler
- 14. set how many runs you want do per key. **most optimal and recommender value is 19 runs per key**
+ 14. set how many runs you want do per key. **most optimal and recommender value is 0 runs per key NOW**
  15. overwrite window location if you use Visible (18) option
- 16. NOT IMPLEMENTED FUNCTION
+ 16. for advanced scripts function
  17. if you want use your schedule plan enable this
- 18. if enabled window dont hide automaticly with "start hidden" option
- 19. prevent disconnecting from realm
+ 18. option to make window visable 
+ 19. prevent disconnecting from realm **NOT WORKING ANYMORE**
 
 ## Tools Menu
  ![](http://i.imgur.com/U20n5E9.png)
