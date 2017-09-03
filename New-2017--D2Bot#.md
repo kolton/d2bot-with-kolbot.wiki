@@ -7,7 +7,7 @@
 
 ## start your bot
 Run your bot with double click on D2Bot.exe icon
-![](http://i.imgur.com/XrC6eVs.png)
+
 
 ##1st start
 that is your bot manager.
@@ -35,7 +35,7 @@ that is your bot manager.
 ![Key Manager](https://i.imgur.com/jh7SJlB.png)
 
 New D2Bot support one big list of your keys for every profile what you have (recommended)
-- **You can fast add your keylist in *.csv file format.Simply choose Add button,find your file in filename box (if you don't have key list in *.csv just add manualy)**
+- You can fast add your keylist in *.csv file format.Simply choose Add button,find your file in filename box (if you don't have key list in *.csv just add manualy)
 - **To put keys manualy  click Add ,type your keylist name in filename box (if you skip this you won't be able to add keys  )**
  - add your keys to list 
   - for mpq files just type filename with extension. mpq files must be in diablo folder
