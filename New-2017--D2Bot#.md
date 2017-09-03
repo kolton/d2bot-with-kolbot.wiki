@@ -41,7 +41,7 @@ New D2Bot support one big list of your keys for every profile what you have (rec
   - for mpq files just type filename with extension. mpq files must be in diablo folder
   - for raw keys you must type unique name in first column, classic key in second and lod key in 3rd. 
  - click OK
-
+[keymanager](https://i.imgur.com/wJxUbdn.png)
 
 ## Add profiles
  Click on yellow starred folder to add new profile
