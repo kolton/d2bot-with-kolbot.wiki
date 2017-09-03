@@ -29,8 +29,8 @@ that is your bot manager.
  15. Char Viewer - list of items on mule accounts
  16. Key Wizard - show detailed info about keys
 
-## Add CDKeys
- Click on Yellow Key icon.
+## Adding D2 CDKeys
+ Click on  Keys icon.![KEYS](https://i.imgur.com/shphys0.png)
 
 ![Key Manager](http://i.imgur.com/dGE7wfG.png)
 
