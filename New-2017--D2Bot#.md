@@ -32,14 +32,16 @@ that is your bot manager.
 ## Adding D2 CDKeys
  Click on  Keys icon.![KEYS](https://i.imgur.com/shphys0.png)
 
-![Key Manager](https://i.imgur.com/OSTV7bf.png)
+![Key Manager](https://i.imgur.com/jh7SJlB.png)
 
 New D2Bot support one big list of your keys for every profile what you have (recommended)
- - **Type you keylist name in RED FRAME (if you skip this your keys wont save)**
- - add your keys to list (dont mix Raw16 keys with Raw26 keys!)
+- **You can fast add your keylist in *.csv file format.Simply choose Add button,find your file in filename box (if you don't have key list in *.csv just add manualy  )**
+- **To put keys manualy  click Add ,type your keylist name in filename box (if you skip this you won't be able to add keys  )**
+ - add your keys to list 
   - for mpq files just type filename with extension. mpq files must be in diablo folder
-  - for raw keys you must type unique name in first column. classic key in second and lod key in 3rd. 
+  - for raw keys you must type unique name in first column, classic key in second and lod key in 3rd. 
  - click OK
+
 
 ## Add profiles
  Click on yellow starred folder to add new profile
