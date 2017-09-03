@@ -11,7 +11,7 @@ Run your bot with double click on D2Bot.exe icon
 
 ##1st start
 that is your bot manager.
-![](http://i.imgur.com/FkAAlqx.png)
+![]https://i.imgur.com/C1dllN0.png)
  1. Start selected profile
  2. Stop selected profile
  3. Add new profile
