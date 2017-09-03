@@ -76,17 +76,26 @@ etc
  18. option to make window visable 
  19. prevent disconnecting from realm **NOT WORKING ANYMORE**
 
-## Tools Menu
- ![](http://i.imgur.com/U20n5E9.png)
- 1. Show all hidden Diablo2 windows
- 2. Hide all Diablo2 windows
- 3. If you have slow PC you can increase response time to avoid crashes
- 4. Delay for loading scripts. Usefull for slow PC.
- 5. Automaticly hide all starting profiles (Visible from profile config overwrite that)
- 6. Show mule account and mule name on item image in Char Viewer
- 7. If you moved old mule files and you dont see them in manager use that to reload.
- 8. Kill all game.exe. Very usefull if you have issues with keys used by your self
- 9. If you dont know what it is dont use it.
+## Menu
+ ![Menu](https://i.imgur.com/1NvrWHy.png)
+ 1. Start all profiles **DONT RUN TOO MANY**
+ 2. Stop all profiles
+ 3. Show all running windows
+ 4. Hide all running windows
+ 5. Save your settings
+ 6. Exit
+ 7. Manager is hidden to tray
+
+## Settings
+ ![Settings](https://i.imgur.com/cAjYiT2.png)
+ 1. D2 Version - use 1.13d when u got version hack otherwise 1.14d 
+ 2. For slower computers higher response time is better(better if you run many profiles)
+ 3. You set here delay between runing another profile
+ 4. Hide all running windows at start
+ 5. Show item header like acc name and character of mule
+ 6. To refresh character viewer
+ 7. Close all instances of Game.exe (Good if you crash sometimes)
+ 8. Developer mode
 
 ## Scheduler
  That is optional and no needed to get your bots working
