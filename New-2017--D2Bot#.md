@@ -11,25 +11,23 @@ Run your bot with double click on D2Bot.exe icon
 
 ##1st start
 that is your bot manager.
-![](https://i.imgur.com/ceiy58Z.png)
+![](https://i.imgur.com/GzuCxRV.png)
  1. Start selected profile
  2. Stop selected profile
- 3. Add new profile
- 4. Delete selected profile
- 5. Edit selected profile
- 6. Add IRC profile (irc bot)
- 7. Scheduler menu
- 8. Keys menu
- 9. Show Diablo2 icon
- 10. Hide Diablo2 icon
- 11. Duplicate profile (add extra number to new one)
+ 3. Show D2 window
+ 4. Hide D2 window
+ 5. Add profile
+ 6. Delete profile 
+ 7. Edit profile
+ 8. Clone profile
+ 9. Add IRC Profile (IRC Bot)
+ 10. D2 Key Manager
+ 11. Scheduler
  12. Save current config
- 13. About menu
- 14. List of your profiles
- 15. Console output
- 16. Item Viewer - list of items found in game
- 17. Char Viewer - list of items on mule accounts
- 18. Key Wizard - show detailed info about keys
+ 13. About manager and update
+ 14. Console output
+ 15. Char Viewer - list of items on mule accounts
+ 16. Key Wizard - show detailed info about keys
 
 ## Add CDKeys
  Click on Yellow Key icon.
