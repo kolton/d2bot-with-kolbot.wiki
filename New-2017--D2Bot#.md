@@ -44,9 +44,9 @@ New D2Bot support one big list of your keys for every profile what you have (rec
 ![keymanager](https://i.imgur.com/wJxUbdn.png)
 
 ## Add profiles
- Click on yellow starred folder to add new profile
+ Click on button to add new profile
 
-![Add Profile](http://i.imgur.com/IIREqRH.png)
+![Add Profile](https://i.imgur.com/8e196Pi.png)
  1. profile name (use something simple. try avoid long names. dont use names like "bot1 2")
  2. login
  3. password
