@@ -32,7 +32,7 @@ that is your bot manager.
 ## Adding D2 CDKeys
  Click on  Keys icon.![KEYS](https://i.imgur.com/shphys0.png)
 
-![Key Manager](http://i.imgur.com/dGE7wfG.png)
+![Key Manager](https://i.imgur.com/OSTV7bf.png)
 
 New D2Bot support one big list of your keys for every profile what you have (recommended)
  - **Type you keylist name in RED FRAME (if you skip this your keys wont save)**
