@@ -98,10 +98,10 @@ etc
  8. Developer mode
 
 ## Scheduler
- That is optional and no needed to get your bots working
+ That is optional for long games and no needed to get your bots working
 
-![Scheduler](http://i.imgur.com/3MkOoP5.png)
- 1. Type in schedule name (MUST)
+![Scheduler](https://i.imgur.com/074FHVB.png)
+ 1. Type in schedule name (MUST) or open from csv file
  2. Follow example from sshot to set timeframes.
   - format is HH:MM:SS and use 24h format
   - in this case any profile what use this schedule plan will:
