@@ -89,6 +89,7 @@ etc
 ## Settings
  ![Settings](https://i.imgur.com/cAjYiT2.png)
  1. D2 Version - use 1.13d when u got version hack otherwise 1.14d 
+    - To use version hack with 1.13d, you must use d2bs.dll from 1.13d and d2m.dll (neither are included in the master branch).
  2. For slower computers higher response time is better(better if you run many profiles)
  3. You set here delay between runing another profile
  4. Hide all running windows at start
