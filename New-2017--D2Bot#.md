@@ -109,5 +109,5 @@ etc
    - start at 10:00AM and stop at 11:23AM
    - start at 6:00PM and stop at 11:48PM
 
-What that do ?
+What it does ?
  - If you enable sheduler in profile config D2Bot will automaticly start bots if current local time is beetween Start Time and End Time
