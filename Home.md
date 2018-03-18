@@ -1,5 +1,9 @@
 *This wiki is still in early development.*
 
+## Install Dependencies
+- [Microsoft Visual C++ 2010 Redistributable Package (x86)](https://www.microsoft.com/en-us/download/details.aspx?id=5555)
+- [Microsoft .NET Framework 4.0 (or higher)](https://www.microsoft.com/net/download/Windows/run)
+
 ## Getting started
 - [FAQ](https://github.com/kolton/d2bot-with-kolbot/wiki/FAQ)
 - [D2Bot # Manager Setup](https://github.com/kolton/d2bot-with-kolbot/wiki/D2Bot-%23-Manager-Setup)
