@@ -11,7 +11,6 @@
 - [.dbj .dbl syntax highlighting](https://github.com/kolton/d2bot-with-kolbot/wiki/.dbj-.dbl-syntax-highlighting)
 
 ## Guides
-- [D2Bot#](https://github.com/kolton/d2bot-with-kolbot/wiki/D2Bot%23)
 - **Starter Config**
  - [Kolbot Leader config](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Leader-config)
  - [Kolbot Leecher config](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Leecher-Starter)
