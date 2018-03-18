@@ -1,6 +1,6 @@
 *This wiki is still in early development.*
 
-## Install Dependencies
+## Install Dependencies - DO THIS FIRST!
 - [Microsoft Visual C++ 2010 Redistributable Package (x86)](https://www.microsoft.com/en-us/download/details.aspx?id=5555)
 - [Microsoft .NET Framework 4.0 (or higher)](https://www.microsoft.com/net/download/Windows/run)
 
