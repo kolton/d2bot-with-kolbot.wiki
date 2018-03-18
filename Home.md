@@ -5,10 +5,10 @@
 - [Microsoft .NET Framework 4.0 (or higher)](https://www.microsoft.com/net/download/Windows/run)
 
 ## Getting started
-- [FAQ](https://github.com/kolton/d2bot-with-kolbot/wiki/FAQ)
 - [D2Bot # Manager Setup](https://github.com/kolton/d2bot-with-kolbot/wiki/D2Bot-%23-Manager-Setup)
 - [Installing D2Bot # with Kolbot](https://github.com/kolton/d2bot-with-kolbot/wiki/Installing-d2bot%23-with-kolbot)
 - [.dbj .dbl syntax highlighting](https://github.com/kolton/d2bot-with-kolbot/wiki/.dbj-.dbl-syntax-highlighting)
+- [FAQ](https://github.com/kolton/d2bot-with-kolbot/wiki/FAQ)
 
 ## Guides
 **Starter Config**
