@@ -12,8 +12,8 @@
 
 ## Guides
 **Lime Drop**
-- [Lime Drop Install](https://github.com/kolton/d2bot-with-kolbot/wiki/Lime Drop Install)
-- [Lime Drop Use](https://github.com/kolton/d2bot-with-kolbot/wiki/Lime Drop Use)
+- [Lime Drop Install](https://github.com/kolton/d2bot-with-kolbot/wiki/Lime-Drop-Install)
+- [Lime Drop Use](https://github.com/kolton/d2bot-with-kolbot/wiki/Lime-Drop-Use)
 **Starter Config**
 - [Kolbot Leader config](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Leader-config)
 - [Kolbot Leecher config](https://github.com/kolton/d2bot-with-kolbot/wiki/Kolbot-Leecher-Starter)
