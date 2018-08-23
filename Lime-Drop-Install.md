@@ -12,6 +12,7 @@ We also have user "test" with same pass as name and with flag 1 so can drop.
 For searching our items base and dropping we use web browser 
 by default its set to localhost:8080 so we can loggin as a test with same pass and use dropper !
 ![](https://i.imgur.com/yUL2KMW.png)
+4. Enjoy
 
   
  
