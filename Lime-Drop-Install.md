@@ -6,5 +6,14 @@ It should use D2BotGameAction.dbj as a starter ![](https://i.imgur.com/uuSBTFF.p
 3. Now edit server.json (its in DATA folder, same with profiles and keys)
 Now you set profile name that will drop items(GameAction is default)
 ![](https://i.imgur.com/u88DVWE.png)
+You can also edit users: their names ,pass and possibility to drop "flag":1 or  just see items "flag":0
+By default we have user "public" which has same password and flag 0 so can see items but cant drop.
+We also have user "test" with same pass as name and with flag 1 so can drop.
+For searching our items base and dropping we use web browser 
+by default its set to localhost:8080 so we can loggin as a test with same pass and use dropper !
+![](https://i.imgur.com/yUL2KMW.png)
+
+  
+ 
    
 
