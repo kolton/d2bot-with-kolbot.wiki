@@ -12,6 +12,7 @@
 
 ## Guides
 **Lime Drop**
+- [Lime Drop Documentation](https://github.com/kolton/d2bot-with-kolbot/wiki/Lime-Drop-Documentation)
 - [Lime Drop Install](https://github.com/kolton/d2bot-with-kolbot/wiki/Lime-Drop-Install)
 - [Lime Drop Use](https://github.com/kolton/d2bot-with-kolbot/wiki/Lime-Drop-Use)
 
