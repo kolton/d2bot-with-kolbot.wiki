@@ -1,4 +1,4 @@
-# Limedrop Guide
+# Limedrop Guide by Doc on Discord
 ### [About Limedrop](#about-limedrop)
 ### [Set-up](#set-up)
 ### [Usage](#using-limedrop)
