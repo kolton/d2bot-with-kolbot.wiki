@@ -16,10 +16,9 @@ Branches will be merged with master once they're tested and stable enough for ge
 ![](https://raw.github.com/wiki/kolton/d2bot-with-kolbot/images/inst3.png)
 
 
-**The following runtimes are required for the bot to run properly**:  
-* [Microsoft Visual C++ 2008 SP1 Redistributable Package (x86)](http://www.microsoft.com/en-us/download/details.aspx?id=5582)
-* [Microsoft .NET Framework 3.5](http://www.microsoft.com/en-us/download/details.aspx?id=21)
-* [Microsoft .NET Framework 4 (Web Installer)](http://www.microsoft.com/en-us/download/details.aspx?id=17851)
+**The following runtimes are required for the bot to run properly**:
+* [Microsoft Visual C++ 2010 Redistributable Package (x86)](https://www.microsoft.com/en-us/download/details.aspx?id=5555)
+* [Microsoft .NET Framework 4.0 (or higher)](https://www.microsoft.com/net/download/Windows/run)
 
 ## Updating D2Bot# with kolbot
 * Right click on your d2bot-with-kolbot folder and select _SVN Update_ ![](https://raw.github.com/wiki/kolton/d2bot-with-kolbot/images/inst4.png)
