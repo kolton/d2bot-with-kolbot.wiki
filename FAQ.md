@@ -48,7 +48,7 @@ Now edit tools/toolsthread.js and find this.keyEvent function.
 
 - **Q:**  i get all the time "D2BS is not responding... starting profile"  
 **A:** Update D2BS and D2BotSharp to latest ver.  
-Check install guide (VC++ 2005, 2008, 2010 and .NET Framework 3.5, 4 or higher installed)  
+Check install guide (VC++ 2010 and .NET Framework 4 or higher installed)  
 If you have TeamViewer installed and you have **<->** icon. click ok it and disable.  
 If that dont helps join #d2bs on irc.synirc.net and ask for help.  
 
